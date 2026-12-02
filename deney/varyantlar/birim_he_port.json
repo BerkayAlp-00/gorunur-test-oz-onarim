@@ -1,0 +1,198 @@
+{
+  "kontroller": [
+    {
+      "ad": "A0 HumanEval gorev sayisi",
+      "gecti": true,
+      "ayrinti": "164"
+    },
+    {
+      "ad": "A1 her gorevde check(); gizli-assertsiz gorevlerin tum assert'leri gorunur",
+      "gecti": true,
+      "ayrinti": "163/164 gizli assertli; bos ['HumanEval/34']"
+    },
+    {
+      "ad": "A2 gizli assert gomulu mesaj -> sizinti >= 1",
+      "gecti": true,
+      "ayrinti": "953/953"
+    },
+    {
+      "ad": "A3 gorunur assert'ler gomulu mesaj -> sizinti 0",
+      "gecti": true,
+      "ayrinti": "129 mesaj, toplam 0"
+    },
+    {
+      "ad": "A4 gercek akis geri besleme mesajlari -> sizinti 0",
+      "gecti": true,
+      "ayrinti": "{\"mesaj\": 1102, \"sizinti\": 0, \"sinif\": {\"assertion_fail\": 246, \"runtime_error\": 141, \"syntax_error\": 164, \"timeout\": 0}, \"deger_denenen\": 246, \"deger_eklendi\": 246}"
+    },
+    {
+      "ad": "B MBPP sizinti_say eskiyle ayni",
+      "gecti": true,
+      "ayrinti": "1033 mesaj, fark 0"
+    },
+    {
+      "ad": "C1 test_idx>=1 vakasi var",
+      "gecti": true,
+      "ayrinti": "103"
+    },
+    {
+      "ad": "C2 bilgi.deger_test_idx == basarisiz assert idx",
+      "gecti": true,
+      "ayrinti": "[]"
+    },
+    {
+      "ad": "C3 deger satiri basarisiz assert'in cagrisini tasiyor",
+      "gecti": true,
+      "ayrinti": "[]"
+    },
+    {
+      "ad": "C4 ayirt edici vakalarda assert 0 cagrisi mesajda yok",
+      "gecti": true,
+      "ayrinti": "103 vaka"
+    },
+    {
+      "ad": "C5 MBPP'de deger_test_idx yok, test_idx 0",
+      "gecti": true,
+      "ayrinti": "36/36"
+    },
+    {
+      "ad": "D1 MBPP literal listesi eskiyle ayni",
+      "gecti": true,
+      "ayrinti": "fark 0/257"
+    },
+    {
+      "ad": "D2 ikinci assert literali yakalanir",
+      "gecti": true,
+      "ayrinti": ""
+    },
+    {
+      "ad": "E1 test metrics.json'da skor anahtari yok",
+      "gecti": true,
+      "ayrinti": "[]"
+    },
+    {
+      "ad": "E2 mek_* = §4 listesi",
+      "gecti": true,
+      "ayrinti": "['mek_butce_asimi_sayisi', 'mek_ek_cagri_sayisi', 'mek_geri_besleme_gizli_sizinti_sayisi', 'mek_h02_deger_kapsami', 'mek_ilk_pas_istek_eslesme_orani']"
+    },
+    {
+      "ad": "E3 farkli sicaklikta eslesme ayri anahtar",
+      "gecti": true,
+      "ayrinti": ""
+    },
+    {
+      "ad": "E4 skorlar test_kilitli'de, hata_ozeti'nde gizli yok",
+      "gecti": true,
+      "ayrinti": ""
+    },
+    {
+      "ad": "E5 val kipi eski bicim",
+      "gecti": true,
+      "ayrinti": ""
+    },
+    {
+      "ad": "F1 kilitsiz -> rc 4",
+      "gecti": true,
+      "ayrinti": "{'rc': 4, 'son': ['DURDU: HumanEval TEST kumesi KILITLI (yalniz K5): --kume test VE --test-kilidi-ac gerekir'], 'cagrilar_var': False, 'kilitli_var': False, 'metrics_var': False}"
+    },
+    {
+      "ad": "F2 repl_k5_baseline_yok -> rc 2 (K5-baseline)",
+      "gecti": true,
+      "ayrinti": "{'rc': 2, 'son': [\"HATA: --kume test icin 'K5-baseline' tam kosumu (seed 0, rc=0) runs/ altinda bulunamadi; once k5-a kuyrugu\"], 'cagrilar_var': False, 'kilitli_var': False, 'metrics_var': False}"
+    },
+    {
+      "ad": "F2 resample_k5_baseline_yok -> rc 2 (K5-baseline)",
+      "gecti": true,
+      "ayrinti": "{'rc': 2, 'son': [\"HATA: --kume test icin 'K5-baseline' tam kosumu (seed 0, rc=0) runs/ altinda bulunamadi; once k5-a kuyrugu\"], 'cagrilar_var': False, 'kilitli_var': False, 'metrics_var': False}"
+    },
+    {
+      "ad": "F3 oracle + test -> argparse hatasi",
+      "gecti": true,
+      "ayrinti": "{'rc': 2, 'son': ['oracle_kos.py: error: --test-kaynagi oracle --kume test ile kullanilmaz (O01 kurali 2; k5-plani.md §1)'], 'cagrilar_var': False, 'kilitli_var': False, 'metrics_var': False}"
+    },
+    {
+      "ad": "F4 hicbir CLI yolunda LLM istemcisi / test_kilitli / metrics yok",
+      "gecti": true,
+      "ayrinti": ""
+    },
+    {
+      "ad": "F5 T-2 val eslemesi degismedi",
+      "gecti": true,
+      "ayrinti": "20261016-212910_baseline_s0"
+    },
+    {
+      "ad": "G1 anlik pass anahtari yalniz `if not gizli_kume:` altinda",
+      "gecti": true,
+      "ayrinti": "anlik satir [633], kosul [970, 632]"
+    }
+  ],
+  "A1": {
+    "gizli_assert_toplam": 953,
+    "gizli_assertli_gorev": 163,
+    "gorunur_olarak_dusulen_dahil_check_bulunan": 164,
+    "gizli_assertsiz_gorev": [
+      "HumanEval/34"
+    ]
+  },
+  "A4": {
+    "mesaj": 1102,
+    "sizinti": 0,
+    "sinif": {
+      "assertion_fail": 246,
+      "runtime_error": 141,
+      "syntax_error": 164,
+      "timeout": 0
+    },
+    "deger_denenen": 246,
+    "deger_eklendi": 246
+  },
+  "C": {
+    "gorunur_>=2_gorev": 105,
+    "test_idx>=1_vaka": 103,
+    "deger_eklendi": 103,
+    "ayirt_edici_vaka": 103
+  },
+  "F": {
+    "kilitsiz": {
+      "rc": 4,
+      "son": [
+        "DURDU: HumanEval TEST kumesi KILITLI (yalniz K5): --kume test VE --test-kilidi-ac gerekir"
+      ],
+      "cagrilar_var": false,
+      "kilitli_var": false,
+      "metrics_var": false
+    },
+    "repl_k5_baseline_yok": {
+      "rc": 2,
+      "son": [
+        "HATA: --kume test icin 'K5-baseline' tam kosumu (seed 0, rc=0) runs/ altinda bulunamadi; once k5-a kuyrugu"
+      ],
+      "cagrilar_var": false,
+      "kilitli_var": false,
+      "metrics_var": false
+    },
+    "resample_k5_baseline_yok": {
+      "rc": 2,
+      "son": [
+        "HATA: --kume test icin 'K5-baseline' tam kosumu (seed 0, rc=0) runs/ altinda bulunamadi; once k5-a kuyrugu"
+      ],
+      "cagrilar_var": false,
+      "kilitli_var": false,
+      "metrics_var": false
+    },
+    "oracle_test": {
+      "rc": 2,
+      "son": [
+        "oracle_kos.py: error: --test-kaynagi oracle --kume test ile kullanilmaz (O01 kurali 2; k5-plani.md §1)"
+      ],
+      "cagrilar_var": false,
+      "kilitli_var": false,
+      "metrics_var": false
+    }
+  },
+  "ozet": {
+    "kontrol": 25,
+    "gecti": 25,
+    "hatalar": []
+  }
+}

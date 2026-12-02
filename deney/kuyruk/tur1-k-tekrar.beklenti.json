@@ -1,0 +1,76 @@
+{
+ "_aciklama": "ÖN-KAYIT KOPYASI (şef, 2026-10-18, tur1-k-tekrar başlamadan): tur1-k.beklenti.json aşama 3 kuralları DEĞİŞTİRİLMEDEN; tur1-k bellek yetersizliğiyle durdu (H03_repl_k5_s0 rc=96 yetim), bu kuyruk yalnız H03_repl_k5 s0-s4 tam koşumlarını yeniden koşar. Aşama-3 kapısı şef tarafından iki kuyruğun koşumları birlikte (baseline_resample6 tur1-k'dan) sınanır. Orijinal: ÖN-KAYIT (deney-yurutucu, 2026-10-17; tur1-k kuyruğu başlamadan önce, kart mtime'ından sonra). Kurallar hipotezler/SIRALAMA.md §3b'den birebir; yalnız '<K3 baseline-onucus ort ± 0.0005>' yer tutucusu dolduruldu: runs/20261016-212756_baseline-onucus_s0 (0.8), 20261016-212818_baseline-onucus_s1 (0.783333), 20261016-212844_baseline-onucus_s2 (0.75) val_pass1 ortalaması 0.7777777 → [0.777278, 0.778278]. Koşum sonrası değiştirilmez.",
+ "metrik": "val_pass1",
+ "yon": "max",
+ "asama": {
+  "3": {
+   "aciklama": "TAM 257 x s0-4",
+   "kurallar": [
+    {
+     "tur": "sonlu"
+    },
+    {
+     "tur": "farkli_seedler_farkli"
+    },
+    {
+     "tur": "kollar_farkli"
+    },
+    {
+     "tur": "min_kosum",
+     "n": 10
+    },
+    {
+     "tur": "aralik",
+     "varyant": "baseline_resample6",
+     "alt": 0.755,
+     "ust": 0.792,
+     "kaynak": "hata-analizi §2: filtre@5 = 0.7702 (ölçülen), @6 tahmini 0.773-0.775; üst = pass@5 oracle 0.786 + ~1.5 SE"
+    },
+    {
+     "tur": "aralik",
+     "varyant": "H03_repl_k5",
+     "alt": 0.729,
+     "ust": 0.878,
+     "kaynak": "alt: yapı gereği ≥ baseline (K3 0.72916); üst: r_tavan 0.55 x 0.2708"
+    },
+    {
+     "tur": "tavan",
+     "varyant": "H03_repl_k5",
+     "referans": "baseline_resample6",
+     "en_cok": 0.08,
+     "kaynak": "literatur-cipa §4.M M3b"
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "cagri_per_problem",
+     "alt": 1.0,
+     "ust": 2.4
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_ek_cagri_sayisi",
+     "alt": 1,
+     "ust": 100000
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_geri_besleme_gizli_sizinti_sayisi",
+     "alt": 0,
+     "ust": 0
+    },
+    {
+     "tur": "ikincil_aralik",
+     "metrik": "val_ilk_pas_eslesme_orani",
+     "alt": 0.99,
+     "ust": 1.0
+    }
+   ]
+  }
+ }
+}

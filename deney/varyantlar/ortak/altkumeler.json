@@ -1,0 +1,73 @@
+{
+  "_aciklama": "Kosumdan ONCE donduruldu (H01 karti uygulama notu). Degistirilmez.",
+  "hep_gorunur_fail39": {
+    "kaynak": "K3 baseline s0..s4 problemler.jsonl: 5 ornegin hicbiri gorunur testi gecmiyor",
+    "kosumlar": [
+      "20261016-212910_baseline_s0",
+      "20261016-213034_baseline_s1",
+      "20261016-213159_baseline_s2",
+      "20261016-213322_baseline_s3",
+      "20261016-213507_baseline_s4"
+    ],
+    "n": 39,
+    "task_ids": [
+      "MBPP/59",
+      "MBPP/79",
+      "MBPP/83",
+      "MBPP/102",
+      "MBPP/103",
+      "MBPP/108",
+      "MBPP/115",
+      "MBPP/124",
+      "MBPP/125",
+      "MBPP/126",
+      "MBPP/137",
+      "MBPP/138",
+      "MBPP/229",
+      "MBPP/233",
+      "MBPP/235",
+      "MBPP/237",
+      "MBPP/245",
+      "MBPP/247",
+      "MBPP/248",
+      "MBPP/251",
+      "MBPP/260",
+      "MBPP/264",
+      "MBPP/279",
+      "MBPP/295",
+      "MBPP/306",
+      "MBPP/310",
+      "MBPP/311",
+      "MBPP/400",
+      "MBPP/411",
+      "MBPP/415",
+      "MBPP/417",
+      "MBPP/430",
+      "MBPP/442",
+      "MBPP/443",
+      "MBPP/448",
+      "MBPP/450",
+      "MBPP/461",
+      "MBPP/462",
+      "MBPP/468"
+    ]
+  },
+  "veri_kusuru11": {
+    "kaynak": "sonuclar/hata-analizi.md §3 'Veri seti kusuru' satiri",
+    "n": 11,
+    "task_ids": [
+      "MBPP/102",
+      "MBPP/143",
+      "MBPP/229",
+      "MBPP/248",
+      "MBPP/260",
+      "MBPP/411",
+      "MBPP/430",
+      "MBPP/438",
+      "MBPP/443",
+      "MBPP/461",
+      "MBPP/468"
+    ],
+    "kesisim_hep_gorunur_fail39": 9
+  }
+}

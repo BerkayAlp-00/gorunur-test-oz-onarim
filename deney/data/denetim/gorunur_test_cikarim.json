@@ -1,0 +1,3076 @@
+{
+ "humaneval_cikarilan_hatali": [
+  {
+   "task_id": "HumanEval/32",
+   "assert": "assert abs(round(find_zero([1, 2]), 2) # f(x) = 1 + 2x - -0.5) < 1e-6",
+   "origin": "doctest",
+   "line": "round(find_zero([1, 2]), 2) # f(x) = 1 + 2x -> -0.5",
+   "hata": "SyntaxError: '(' was never closed (<string>, line 1)"
+  },
+  {
+   "task_id": "HumanEval/32",
+   "assert": "assert abs(round(find_zero([-6, 11, -6, 1]), 2) # (x - 1) * (x - 2) * (x - 3) = -6 + 11x - 6x^2 + x^3 - 1.0) < 1e-6",
+   "origin": "doctest",
+   "line": "round(find_zero([-6, 11, -6, 1]), 2) # (x - 1) * (x - 2) * (x - 3) = -6 + 11x - 6x^2 + x^3 -> 1.0",
+   "hata": "SyntaxError: '(' was never closed (<string>, line 1)"
+  },
+  {
+   "task_id": "HumanEval/47",
+   "assert": "assert abs(median([-10, 4, 6, 1000, 10, 20]) - 15.0) < 1e-6",
+   "origin": "doctest",
+   "line": "median([-10, 4, 6, 1000, 10, 20]) -> 15.0",
+   "hata": "AssertionError: "
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(1, 4) == true",
+   "origin": "pattern",
+   "line": "is_simple_power(1, 4) => true",
+   "hata": "NameError: name 'true' is not defined"
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(2, 2) == true",
+   "origin": "pattern",
+   "line": "is_simple_power(2, 2) => true",
+   "hata": "NameError: name 'true' is not defined"
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(8, 2) == true",
+   "origin": "pattern",
+   "line": "is_simple_power(8, 2) => true",
+   "hata": "NameError: name 'true' is not defined"
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(3, 2) == false",
+   "origin": "pattern",
+   "line": "is_simple_power(3, 2) => false",
+   "hata": "NameError: name 'false' is not defined"
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(3, 1) == false",
+   "origin": "pattern",
+   "line": "is_simple_power(3, 1) => false",
+   "hata": "NameError: name 'false' is not defined"
+  },
+  {
+   "task_id": "HumanEval/76",
+   "assert": "assert is_simple_power(5, 3) == false",
+   "origin": "pattern",
+   "line": "is_simple_power(5, 3) => false",
+   "hata": "NameError: name 'false' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(a) == False",
+   "origin": "pattern",
+   "line": "is_happy(a) => False",
+   "hata": "NameError: name 'a' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(aa) == False",
+   "origin": "pattern",
+   "line": "is_happy(aa) => False",
+   "hata": "NameError: name 'aa' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(abcd) == True",
+   "origin": "pattern",
+   "line": "is_happy(abcd) => True",
+   "hata": "NameError: name 'abcd' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(aabb) == False",
+   "origin": "pattern",
+   "line": "is_happy(aabb) => False",
+   "hata": "NameError: name 'aabb' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(adb) == True",
+   "origin": "pattern",
+   "line": "is_happy(adb) => True",
+   "hata": "NameError: name 'adb' is not defined"
+  },
+  {
+   "task_id": "HumanEval/80",
+   "assert": "assert is_happy(xyy) == False",
+   "origin": "pattern",
+   "line": "is_happy(xyy) => False",
+   "hata": "NameError: name 'xyy' is not defined"
+  },
+  {
+   "task_id": "HumanEval/130",
+   "assert": "assert tri(1) == 3",
+   "origin": "pattern",
+   "line": "tri(1) = 3",
+   "hata": "AssertionError: "
+  },
+  {
+   "task_id": "HumanEval/130",
+   "assert": "assert tri(4) == 3",
+   "origin": "pattern",
+   "line": "tri(4) = 3",
+   "hata": "AssertionError: "
+  },
+  {
+   "task_id": "HumanEval/148",
+   "assert": "assert bf(\"Earth\", \"Mercury\") == (\"Venus\")",
+   "origin": "pattern",
+   "line": "bf(\"Earth\", \"Mercury\") ==> (\"Venus\")",
+   "hata": "AssertionError: "
+  }
+ ],
+ "mbpp_cikarilan_hatali": [],
+ "humaneval_sifir_gorunur": [
+  "HumanEval/32",
+  "HumanEval/38",
+  "HumanEval/41",
+  "HumanEval/50",
+  "HumanEval/51",
+  "HumanEval/67",
+  "HumanEval/68",
+  "HumanEval/76",
+  "HumanEval/78",
+  "HumanEval/79",
+  "HumanEval/80",
+  "HumanEval/81",
+  "HumanEval/83",
+  "HumanEval/84",
+  "HumanEval/94",
+  "HumanEval/105",
+  "HumanEval/107",
+  "HumanEval/108",
+  "HumanEval/112",
+  "HumanEval/115",
+  "HumanEval/116",
+  "HumanEval/120",
+  "HumanEval/122",
+  "HumanEval/128",
+  "HumanEval/129",
+  "HumanEval/133",
+  "HumanEval/141",
+  "HumanEval/142",
+  "HumanEval/143",
+  "HumanEval/145",
+  "HumanEval/147",
+  "HumanEval/149",
+  "HumanEval/156",
+  "HumanEval/160",
+  "HumanEval/162"
+ ],
+ "per_problem": {
+  "humaneval": {
+   "HumanEval/0": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/1": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/2": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/3": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/4": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/5": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/6": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/7": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/8": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/9": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/10": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/11": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/12": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "longest([])",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/13": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/14": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/15": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/16": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/17": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/18": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/19": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/20": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/21": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/22": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/23": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/24": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/25": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/26": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/27": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/28": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/29": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/30": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/31": {
+    "aday": 7,
+    "kalan": 7,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/32": {
+    "aday": 2,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/33": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/34": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/35": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/36": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/37": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/38": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/39": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/40": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/41": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/42": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/43": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/44": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/45": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/46": {
+    "aday": 7,
+    "kalan": 7,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fib4(n) -> fib4(n-1) + fib4(n-2) + fib4(n-3) + fib4(n-4).",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/47": {
+    "aday": 2,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/48": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/49": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/50": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/51": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "<doctest parse>",
+      "neden": "line 5 of the docstring for <string> has inconsistent leading whitespace: 'ghijklm\")'"
+     }
+    ]
+   },
+   "HumanEval/52": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/53": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/54": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/55": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/56": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/57": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/58": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/59": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/60": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/61": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/62": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/63": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/64": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/65": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/66": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/67": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "fruit_distribution(\"5 apples and 6 oranges\", 19) ->19 - 5 - 6 = 8",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fruit_distribution(\"0 apples and 1 oranges\",3) -> 3 - 0 - 1 = 2",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fruit_distribution(\"2 apples and 3 oranges\", 100) -> 100 - 2 - 3 = 95",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "fruit_distribution(\"100 apples and 1 oranges\",120) -> 120 - 100 - 1 = 19",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/68": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/69": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/70": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/71": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/72": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/73": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/74": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/75": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/76": {
+    "aday": 6,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/77": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/78": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/79": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "decimal_to_binary(15)   # returns \"db1111db\"",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "decimal_to_binary(32)   # returns \"db100000db\"",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/80": {
+    "aday": 6,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/81": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/82": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/83": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/84": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/85": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/86": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/87": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/88": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/89": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/90": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": [
+     {
+      "line": "Write a function next_smallest() that returns the 2nd smallest element of the list.",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/91": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/92": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/93": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/94": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/95": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/96": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/97": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/98": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/99": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "farthest from zero. For example closest_integer(\"14.5\") should",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/100": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/101": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/102": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/103": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/104": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/105": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/106": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/107": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/108": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "count_nums([]) == 0",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "count_nums([-1, 11, -11]) == 1",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "count_nums([1, 1, 2]) == 3",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/109": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/110": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/111": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/112": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/113": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/114": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/115": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/116": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "sort_array([1, 5, 2, 3, 4]) == [1, 2, 3, 4, 5]",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "sort_array([-2, -3, -4, -5, -6]) == [-6, -5, -4, -3, -2]",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "sort_array([1, 0, 2, 3, 4]) [0, 1, 2, 3, 4]",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/117": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/118": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/119": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/120": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/121": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/122": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/123": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/124": {
+    "aday": 5,
+    "kalan": 5,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/125": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/126": {
+    "aday": 8,
+    "kalan": 8,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/127": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/128": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "prod_signs([1, 2, 2, -4]) == -9",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "prod_signs([0, 1]) == 0",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "prod_signs([]) == None",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/129": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/130": {
+    "aday": 3,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "tri(n) = 1 + n / 2, if n is even.",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), if n is odd.",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), if n is odd.",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), if n is odd.",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(n) =  tri(n - 1) + tri(n - 2) + tri(n + 1), if n is odd.",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(2) = 1 + (2 / 2) = 2",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(3) = tri(2) + tri(1) + tri(4)",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(3) = tri(2) + tri(1) + tri(4)",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(3) = tri(2) + tri(1) + tri(4)",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "tri(3) = tri(2) + tri(1) + tri(4)",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/131": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/132": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/133": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/134": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/135": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/136": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/137": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/138": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/139": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/140": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/141": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "file_name_check(\"example.txt\") # => 'Yes'",
+      "neden": "beklenen deger bulunamadi"
+     },
+     {
+      "line": "file_name_check(\"1example.dll\") # => 'No' (the name should start with a latin alphapet letter)",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/142": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/143": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/144": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/145": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "order_by_points([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "order_by_points([]) == []",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/146": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/147": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/148": {
+    "aday": 3,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/149": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/150": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/151": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": [
+     {
+      "line": "double_the_difference([1, 3, 2, 0]) == 1 + 9 + 0 + 0 = 10",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/152": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/153": {
+    "aday": 1,
+    "kalan": 1,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/154": {
+    "aday": 6,
+    "kalan": 6,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/155": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/156": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "int_to_mini_roman(19) == 'xix'",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "int_to_mini_roman(152) == 'clii'",
+      "neden": "beklenen cikti yok"
+     },
+     {
+      "line": "int_to_mini_roman(426) == 'cdxxvi'",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/157": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/158": {
+    "aday": 2,
+    "kalan": 2,
+    "ornek_ipucu": false,
+    "atlanan_satirlar": [
+     {
+      "line": "find_max([\"aaaaaaa\", \"bb\" ,\"cc\"]) == \"\"aaaaaaa\"",
+      "neden": "beklenen deger bulunamadi"
+     }
+    ]
+   },
+   "HumanEval/159": {
+    "aday": 4,
+    "kalan": 4,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/160": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/161": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   },
+   "HumanEval/162": {
+    "aday": 0,
+    "kalan": 0,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": [
+     {
+      "line": "string_to_md5('Hello world') == '3e25960a79dbc69b674cd4ec67a72c62'",
+      "neden": "beklenen cikti yok"
+     }
+    ]
+   },
+   "HumanEval/163": {
+    "aday": 3,
+    "kalan": 3,
+    "ornek_ipucu": true,
+    "atlanan_satirlar": []
+   }
+  },
+  "mbpp": {
+   "MBPP/2": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/3": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/4": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/6": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/7": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/8": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/9": {
+    "split": "prompt",
+    "kalan": 1
+   },
+   "MBPP/602": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/603": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/604": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/605": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/606": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/607": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/608": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/610": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/611": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/612": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/614": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/615": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/616": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/617": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/618": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/619": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/620": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/622": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/623": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/624": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/625": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/626": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/627": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/628": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/629": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/630": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/631": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/632": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/633": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/635": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/637": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/638": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/639": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/640": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/641": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/643": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/644": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/720": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/721": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/722": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/723": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/724": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/725": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/726": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/728": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/730": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/731": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/732": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/733": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/734": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/735": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/736": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/737": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/738": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/739": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/740": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/741": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/742": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/743": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/744": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/745": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/746": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/747": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/748": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/749": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/750": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/751": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/752": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/753": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/754": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/755": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/756": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/757": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/758": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/759": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/760": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/762": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/763": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/764": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/765": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/766": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/767": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/769": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/770": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/771": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/772": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/773": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/775": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/776": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/777": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/778": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/779": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/780": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/781": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/782": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/783": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/784": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/785": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/786": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/787": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/788": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/790": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/791": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/792": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/793": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/794": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/796": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/797": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/798": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/799": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/800": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/801": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/802": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/803": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/804": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/805": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/806": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/807": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/808": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/809": {
+    "split": "train",
+    "kalan": 1
+   },
+   "MBPP/554": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/555": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/556": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/557": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/558": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/559": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/560": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/562": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/563": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/564": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/565": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/566": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/567": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/568": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/569": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/572": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/573": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/574": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/576": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/577": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/578": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/579": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/580": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/581": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/582": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/583": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/584": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/585": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/586": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/587": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/588": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/589": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/590": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/591": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/592": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/593": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/594": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/595": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/596": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/597": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/598": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/599": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/600": {
+    "split": "validation",
+    "kalan": 1
+   },
+   "MBPP/11": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/12": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/14": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/16": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/17": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/18": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/19": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/20": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/56": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/57": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/58": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/59": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/61": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/62": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/63": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/64": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/65": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/66": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/67": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/68": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/69": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/70": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/71": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/72": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/74": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/75": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/77": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/79": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/80": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/82": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/83": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/84": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/85": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/86": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/87": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/88": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/89": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/90": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/91": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/92": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/93": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/94": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/95": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/96": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/97": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/98": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/99": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/100": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/101": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/102": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/103": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/104": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/105": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/106": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/108": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/109": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/111": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/113": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/115": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/116": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/117": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/118": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/119": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/120": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/123": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/124": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/125": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/126": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/127": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/128": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/129": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/130": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/131": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/132": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/133": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/135": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/137": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/138": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/139": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/140": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/141": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/142": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/143": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/145": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/160": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/161": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/162": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/163": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/164": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/165": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/166": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/167": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/168": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/170": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/171": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/172": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/222": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/223": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/224": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/226": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/227": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/228": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/229": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/230": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/232": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/233": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/234": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/235": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/237": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/238": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/239": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/240": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/242": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/244": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/245": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/246": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/247": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/248": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/249": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/250": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/251": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/252": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/253": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/255": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/256": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/257": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/259": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/260": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/261": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/262": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/264": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/265": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/266": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/267": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/268": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/269": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/270": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/271": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/272": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/273": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/274": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/276": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/277": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/278": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/279": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/280": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/281": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/282": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/283": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/284": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/285": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/286": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/287": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/290": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/291": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/292": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/293": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/294": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/295": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/296": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/297": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/299": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/300": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/301": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/304": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/305": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/306": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/307": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/308": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/309": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/310": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/311": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/312": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/388": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/389": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/390": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/391": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/392": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/393": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/394": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/395": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/396": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/397": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/398": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/399": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/400": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/401": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/404": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/405": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/406": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/407": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/408": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/409": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/410": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/411": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/412": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/413": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/414": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/415": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/417": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/418": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/419": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/420": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/421": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/422": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/424": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/425": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/426": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/427": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/428": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/429": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/430": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/431": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/432": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/433": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/434": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/435": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/436": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/437": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/438": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/439": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/440": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/441": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/442": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/443": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/444": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/445": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/446": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/447": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/448": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/450": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/451": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/452": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/453": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/454": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/455": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/456": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/457": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/458": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/459": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/460": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/461": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/462": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/463": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/464": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/465": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/468": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/470": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/471": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/472": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/473": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/474": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/475": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/476": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/477": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/478": {
+    "split": "test",
+    "kalan": 1
+   },
+   "MBPP/479": {
+    "split": "test",
+    "kalan": 1
+   }
+  }
+ }
+}

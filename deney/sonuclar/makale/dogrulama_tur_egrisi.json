@@ -1,0 +1,664 @@
+{
+ "betik": "tur_egrisi",
+ "kaldi": 0,
+ "toplam": 40,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "kuyrugu bilinmeyen damgali kosum",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "config.json -> kuyruk"
+  },
+  {
+   "kontrol": "damgali kosum sayisi (manifest: 213)",
+   "olculen": 213,
+   "beklenen": 213,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "software_manifest Genel Bakis"
+  },
+  {
+   "kontrol": "tur 0-3 kosum duvar saati toplami (sa) 1.94 [gunluk ~4.3 sa = ajan suresi dahil kaba tahmin; ayni buyukluk degil]",
+   "olculen": 1.9,
+   "beklenen": 4.3,
+   "tolerans": 0.3,
+   "durum": "BILGI-FARKLI",
+   "kaynak": "deney-gunlugu.md Butce sayaci (~4.3 sa)"
+  },
+  {
+   "kontrol": "val baseline pass1 ort",
+   "olculen": 0.7291828,
+   "beklenen": "0.7292",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.72e-05,
+   "olculen_kaynak_basamagina": 0.7292,
+   "seedler": [
+    0.7393,
+    0.723735,
+    0.731518,
+    0.727626,
+    0.723735
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.72916,
+   "s0": 0.7393
+  },
+  {
+   "kontrol": "val baseline pass1 std",
+   "olculen": 0.0065113664234168,
+   "beklenen": "0.0065",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.14e-05,
+   "olculen_kaynak_basamagina": 0.0065
+  },
+  {
+   "kontrol": "val baseline_resample pass1 ort",
+   "olculen": 0.7517512,
+   "beklenen": "0.7518",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.88e-05,
+   "olculen_kaynak_basamagina": 0.7518,
+   "seedler": [
+    0.758755,
+    0.754864,
+    0.750973,
+    0.747082,
+    0.747082
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.75178,
+   "s0": 0.758755
+  },
+  {
+   "kontrol": "val baseline_resample pass1 std",
+   "olculen": 0.005073243311728672,
+   "beklenen": "0.0051",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 2.68e-05,
+   "olculen_kaynak_basamagina": 0.0051
+  },
+  {
+   "kontrol": "val H01 pass1 ort",
+   "olculen": 0.7821009999999999,
+   "beklenen": "0.7821",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1e-06,
+   "olculen_kaynak_basamagina": 0.7821,
+   "seedler": [
+    0.789883,
+    0.774319,
+    0.789883,
+    0.77821,
+    0.77821
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7821,
+   "s0": 0.789883
+  },
+  {
+   "kontrol": "val H01 pass1 std",
+   "olculen": 0.007279394445968721,
+   "beklenen": "0.0073",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 2.06e-05,
+   "olculen_kaynak_basamagina": 0.0073
+  },
+  {
+   "kontrol": "val H01 - baseline (pp)",
+   "olculen": 5.291819999999999,
+   "beklenen": "5.29",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00182,
+   "olculen_kaynak_basamagina": 5.29,
+   "seedler": [
+    5.0583,
+    5.0584,
+    5.8365,
+    5.0584,
+    5.4475
+   ],
+   "yuvarlanmis_seedlerin_ort": 5.294,
+   "s0": 5.0583
+  },
+  {
+   "kontrol": "val H02 pass1 ort",
+   "olculen": 0.796887,
+   "beklenen": "0.7969",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.3e-05,
+   "olculen_kaynak_basamagina": 0.7969,
+   "seedler": [
+    0.797665,
+    0.793774,
+    0.809339,
+    0.789883,
+    0.793774
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7969,
+   "s0": 0.797665
+  },
+  {
+   "kontrol": "val H02 pass1 std",
+   "olculen": 0.0074849038403976996,
+   "beklenen": "0.0075",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.51e-05,
+   "olculen_kaynak_basamagina": 0.0075
+  },
+  {
+   "kontrol": "val H02 - H01 (pp)",
+   "olculen": 1.478600000000001,
+   "beklenen": "1.48",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.0014,
+   "olculen_kaynak_basamagina": 1.48,
+   "seedler": [
+    0.7782,
+    1.9455,
+    1.9456,
+    1.1673,
+    1.5564
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.482,
+   "s0": 0.7782
+  },
+  {
+   "kontrol": "val baseline_resample6 pass1 ort",
+   "olculen": 0.762646,
+   "beklenen": "0.7626",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.6e-05,
+   "olculen_kaynak_basamagina": 0.7626,
+   "seedler": [
+    0.766537,
+    0.758755,
+    0.762646,
+    0.758755,
+    0.766537
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.76264,
+   "s0": 0.766537
+  },
+  {
+   "kontrol": "val baseline_resample6 pass1 std",
+   "olculen": 0.0038910000000000333,
+   "beklenen": "0.0039",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 9e-06,
+   "olculen_kaynak_basamagina": 0.0039
+  },
+  {
+   "kontrol": "val H03 pass1 ort",
+   "olculen": 0.8155644,
+   "beklenen": "0.8156",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 3.56e-05,
+   "olculen_kaynak_basamagina": 0.8156,
+   "seedler": [
+    0.828794,
+    0.797665,
+    0.828794,
+    0.809339,
+    0.81323
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81556,
+   "s0": 0.828794
+  },
+  {
+   "kontrol": "val H03 pass1 std",
+   "olculen": 0.013366358715072729,
+   "beklenen": "0.0134",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 3.36e-05,
+   "olculen_kaynak_basamagina": 0.0134
+  },
+  {
+   "kontrol": "val H03 - H01 (pp)",
+   "olculen": 3.346340000000003,
+   "beklenen": "3.35",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00366,
+   "olculen_kaynak_basamagina": 3.35,
+   "seedler": [
+    3.8911,
+    2.3346,
+    3.8911,
+    3.1129,
+    3.502
+   ],
+   "yuvarlanmis_seedlerin_ort": 3.344,
+   "s0": 3.8911
+  },
+  {
+   "kontrol": "val T08@6 pass1 ort",
+   "olculen": 0.7875484,
+   "beklenen": "0.7875",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.84e-05,
+   "olculen_kaynak_basamagina": 0.7875,
+   "seedler": [
+    0.793774,
+    0.782101,
+    0.801556,
+    0.77821,
+    0.782101
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.78756,
+   "s0": 0.793774
+  },
+  {
+   "kontrol": "val T08@6 pass1 std",
+   "olculen": 0.009766332489732275,
+   "beklenen": "0.0098",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 3.37e-05,
+   "olculen_kaynak_basamagina": 0.0098
+  },
+  {
+   "kontrol": "val H04 pass1 ort",
+   "olculen": 0.8389106000000001,
+   "beklenen": "0.8389",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.06e-05,
+   "olculen_kaynak_basamagina": 0.8389,
+   "seedler": [
+    0.848249,
+    0.836576,
+    0.844358,
+    0.824903,
+    0.840467
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83892,
+   "s0": 0.848249
+  },
+  {
+   "kontrol": "val H04 pass1 std",
+   "olculen": 0.00895775470193284,
+   "beklenen": "0.0090",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.22e-05,
+   "olculen_kaynak_basamagina": 0.009
+  },
+  {
+   "kontrol": "val H04 - H03 (pp)",
+   "olculen": 2.3346200000000006,
+   "beklenen": "2.34",
+   "tolerans": 0.005,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00538,
+   "olculen_kaynak_basamagina": 2.33,
+   "seedler": [
+    1.9455,
+    3.8911,
+    1.5564,
+    1.5564,
+    2.7237
+   ],
+   "yuvarlanmis_seedlerin_ort": 2.336,
+   "s0": 1.9455
+  },
+  {
+   "kontrol": "val H05 pass1 ort",
+   "olculen": 0.810895,
+   "beklenen": "0.8109",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 5e-06,
+   "olculen_kaynak_basamagina": 0.8109,
+   "seedler": [
+    0.821012,
+    0.801556,
+    0.81323,
+    0.817121,
+    0.801556
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8109,
+   "s0": 0.821012
+  },
+  {
+   "kontrol": "val H05 pass1 std",
+   "olculen": 0.008958275950203775,
+   "beklenen": "0.0090",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.17e-05,
+   "olculen_kaynak_basamagina": 0.009
+  },
+  {
+   "kontrol": "val H05 - H03 (pp)",
+   "olculen": -0.46694000000000013,
+   "beklenen": "-0.47",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00306,
+   "olculen_kaynak_basamagina": -0.47,
+   "seedler": [
+    -0.7782,
+    0.3891,
+    -1.5564,
+    0.7782,
+    -1.1674
+   ],
+   "yuvarlanmis_seedlerin_ort": -0.468,
+   "s0": -0.7782
+  },
+  {
+   "kontrol": "val H06 pass1 ort",
+   "olculen": 0.8350196,
+   "beklenen": "0.8350",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.835,
+   "seedler": [
+    0.844358,
+    0.840467,
+    0.832685,
+    0.836576,
+    0.821012
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83504,
+   "s0": 0.844358
+  },
+  {
+   "kontrol": "val H06 pass1 std",
+   "olculen": 0.008957754701932866,
+   "beklenen": "0.0090",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 4.22e-05,
+   "olculen_kaynak_basamagina": 0.009
+  },
+  {
+   "kontrol": "val H06 - H04 (pp)",
+   "olculen": -0.3891000000000022,
+   "beklenen": "-0.39",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.0009,
+   "olculen_kaynak_basamagina": -0.39,
+   "seedler": [
+    -0.3891,
+    0.3891,
+    -1.1673,
+    1.1673,
+    -1.9455
+   ],
+   "yuvarlanmis_seedlerin_ort": -0.39,
+   "s0": -0.3891
+  },
+  {
+   "kontrol": "val O01 pass1 ort",
+   "olculen": 0.8902726,
+   "beklenen": "0.8903",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 2.74e-05,
+   "olculen_kaynak_basamagina": 0.8903,
+   "seedler": [
+    0.902724,
+    0.894942,
+    0.88716,
+    0.879377,
+    0.88716
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.89028,
+   "s0": 0.902724
+  },
+  {
+   "kontrol": "val O01 pass1 std",
+   "olculen": 0.008873152134388333,
+   "beklenen": "0.0089",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 2.68e-05,
+   "olculen_kaynak_basamagina": 0.0089
+  },
+  {
+   "kontrol": "val O01 - H04 (pp)",
+   "olculen": 5.136199999999995,
+   "beklenen": "5.14",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.0038,
+   "olculen_kaynak_basamagina": 5.14,
+   "seedler": [
+    5.4475,
+    5.8366,
+    4.2802,
+    5.4474,
+    4.6693
+   ],
+   "yuvarlanmis_seedlerin_ort": 5.138,
+   "s0": 5.4475
+  },
+  {
+   "kontrol": "test baseline pass1 ort",
+   "olculen": 0.8243904,
+   "beklenen": "0.8244",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 9.6e-06,
+   "olculen_kaynak_basamagina": 0.8244,
+   "seedler": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.82442,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test baseline pass1 std",
+   "olculen": 0.006679613521754095,
+   "beklenen": "0.0067",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / manifest",
+   "kaynak_basamak": 4,
+   "fark": 2.04e-05,
+   "olculen_kaynak_basamagina": 0.0067
+  },
+  {
+   "kontrol": "test H02 (=H04@k1) - H01 (=H03@k1) (pp)",
+   "olculen": 0.24387999999999854,
+   "beklenen": "0.24",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00388,
+   "olculen_kaynak_basamagina": 0.24,
+   "seedler": [
+    1.2195,
+    0.6097,
+    -0.6098,
+    0.0,
+    0.0
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.244,
+   "s0": 1.2195
+  },
+  {
+   "kontrol": "test H03 - H01 (=H03@k1) (pp)",
+   "olculen": 2.3170800000000003,
+   "beklenen": "2.32",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00292,
+   "olculen_kaynak_basamagina": 2.32,
+   "seedler": [
+    2.439,
+    3.0488,
+    3.0488,
+    1.8293,
+    1.2195
+   ],
+   "yuvarlanmis_seedlerin_ort": 2.318,
+   "s0": 2.439
+  },
+  {
+   "kontrol": "test H04 - H03 (pp)",
+   "olculen": 0.9756199999999993,
+   "beklenen": "0.98",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.00438,
+   "olculen_kaynak_basamagina": 0.98,
+   "seedler": [
+    1.8293,
+    1.2195,
+    -1.2195,
+    0.6098,
+    2.439
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.976,
+   "s0": 1.8293
+  },
+  {
+   "kontrol": "test H04 - baseline (pp)",
+   "olculen": 4.756099999999998,
+   "beklenen": "4.76",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.0039,
+   "olculen_kaynak_basamagina": 4.76,
+   "seedler": [
+    4.2683,
+    5.4878,
+    3.6586,
+    4.2683,
+    6.0975
+   ],
+   "yuvarlanmis_seedlerin_ort": 4.758,
+   "s0": 4.2683
+  },
+  {
+   "kontrol": "test R6@6 - baseline (pp)",
+   "olculen": 2.438999999999998,
+   "beklenen": "2.44",
+   "tolerans": 0.005,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / k5-istatistik.json",
+   "kaynak_basamak": 2,
+   "fark": 0.001,
+   "olculen_kaynak_basamagina": 2.44,
+   "seedler": [
+    1.8292,
+    2.439,
+    3.0488,
+    1.8292,
+    3.0488
+   ],
+   "yuvarlanmis_seedlerin_ort": 2.44,
+   "s0": 1.8292
+  },
+  {
+   "kontrol": "test p0 (test baseline)",
+   "olculen": 0.8243904,
+   "beklenen": "0.8244",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §0",
+   "kaynak_basamak": 4,
+   "fark": 9.6e-06,
+   "olculen_kaynak_basamagina": 0.8244,
+   "seedler": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.82442,
+   "s0": 0.823171
+  }
+ ]
+}

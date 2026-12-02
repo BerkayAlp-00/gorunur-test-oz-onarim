@@ -1,0 +1,544 @@
+{
+ "betik": "r_ayristirma",
+ "kaldi": 0,
+ "toplam": 64,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "val baseline p0 vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val baseline bir_eksi_p0 vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val baseline havuz_oran vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val baseline pi vs karar.md (YAKIN (havuzlanmis 0.7931; seed_ort 0.7935))",
+   "olculen": "YAKIN",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "BILGI-FARKLI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val baseline gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "val H01 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H01 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "val H01 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "val H01 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "val H01 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "val H02 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H02 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "val H02 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "val H02 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "val H02 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "val H03 q vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H03 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H03 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "val H03 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "val H03 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "val H03 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "val H04 q vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H04 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H04 q_carpi_pi vs karar.md (YAKIN (havuzlanmis 0.4052; seed_ort 0.4053))",
+   "olculen": "YAKIN",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "BILGI-FARKLI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val H04 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": -0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "val H04 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "val H04 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "val H04 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "val T08@6 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "val T08@6 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test baseline p0 vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test baseline bir_eksi_p0 vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test baseline havuz_oran vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test baseline pi vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test baseline havuz_n seed",
+   "olculen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "beklenen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "test baseline gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test H01 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H01 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "test H01 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "test H01 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "test H01 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test H02 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H02 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "test H02 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "test H02 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "test H02 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test H03 q vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H03 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H03 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "test H03 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "test H03 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "test H03 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test H04 q vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H04 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test H04 onarilan_n seed",
+   "olculen": [
+    7,
+    9,
+    6,
+    7,
+    10
+   ],
+   "beklenen": [
+    7,
+    9,
+    6,
+    7,
+    10
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "test H04 artik r-q*pi (havuzlanmis) = 0",
+   "olculen": 0.0,
+   "beklenen": 0.0,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "ozdeslik (karar.md §4.3)"
+  },
+  {
+   "kontrol": "test H04 bozulan dogru toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "test H04 ilk pas uyusmaz toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ilk pas = baseline (karar.md §1.1)"
+  },
+  {
+   "kontrol": "test H04 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "test T08@6 r vs karar.md (EVET (havuzlanmis))",
+   "olculen": "EVET",
+   "beklenen": "EVET",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3/§2 (yuvarlanmis)"
+  },
+  {
+   "kontrol": "test T08@6 gorunur-fail&gizli-pass (baseline) toplam",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "pi test/val (0.4728)",
+   "olculen": 0.47,
+   "beklenen": 0.47,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "q(H04) test/val (1.4137)",
+   "olculen": 1.41,
+   "beklenen": 1.41,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "r(H04) test/val yuvarlanmis r'lerden (kesin oran 0.6684)",
+   "olculen": 0.669,
+   "beklenen": 0.669,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §0/§4.1"
+  }
+ ]
+}

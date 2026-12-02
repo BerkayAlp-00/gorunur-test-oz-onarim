@@ -1,0 +1,80 @@
+satir_tipi,kume,blok,ad,geri_besleme,k,n,T,pass1_ort,pass1_seed_s0_s4,r,delta_vs_baseline_pp,p_seed_t,p_holm,ga95_alt_pp,ga95_ust_pp,boot_alt_pp,boot_ust_pp,saglam,test_bolu_val,cagri_per_problem,token_per_problem,kaynak
+kol,val,referans,baseline (tek-pas),-,0,1,0.2,0.7292,0.7393;0.7237;0.7315;0.7276;0.7237,0.000,0.00,,,,,,,,,1.000,,replikasyon.md; tahlil-tur2.md s1
+kol,val,2x2|k_egrisi_iz,H01 (=H03@k1),iz,1,,0.2,0.7821,0.7899;0.7743;0.7899;0.7782;0.7782,0.195,5.29,,,,,,,,,1.215,313,tahlil-tur2.md s1-2
+kol,val,k_egrisi_iz,H03@k2,iz,2,,0.2,0.7984,,0.256,6.92,,,,,,,,,1.368,428,gunluk tur artislari (+1.63); tahlil-tur2.md s2.2
+kol,val,k_egrisi_iz,H03@k3,iz,3,,0.2,0.8077,,0.290,7.85,,,,,,,,,1.497,,gunluk tur artislari (+0.93)
+kol,val,k_egrisi_iz,H03@k4,iz,4,,0.2,0.8124,,0.307,8.32,,,,,,,,,1.617,,gunluk tur artislari (+0.47)
+kol,val,2x2|k_egrisi_iz,H03 (k5),iz,5,,0.2,0.8156,0.8288;0.7977;0.8288;0.8093;0.8132,0.319,8.64,,,,,,,,,1.725,922,tahlil-tur2.md s1
+kol,val,2x2|k_egrisi_deger,H02 (=H04@k1),deger,1,,0.2,0.7969,0.7977;0.7938;0.8093;0.7899;0.7938,0.250,6.77,,,,,,,,,,,tahlil-tur2.md s1; tahlil-tur3.md s3.3
+kol,val,k_egrisi_deger,H04@k2,deger,2,,0.2,0.8140,,0.313,8.48,,,,,,,,,,,tahlil-tur3.md s3.3
+kol,val,k_egrisi_deger,H04@k3,deger,3,,0.2,0.8218,,0.342,9.26,,,,,,,,,,,tahlil-tur3.md s3.3
+kol,val,k_egrisi_deger,H04@k4,deger,4,,0.2,0.8327,,0.383,10.35,,,,,,,,,,,tahlil-tur3.md s3.3
+kol,val,2x2|k_egrisi_deger,H04 (k5; sampiyon),deger,5,,0.2,0.8389,0.8482;0.8366;0.8444;0.8249;0.8405,0.405,10.97,,,,,,,,,1.634,890,tahlil-tur2.md s1
+kol,val,kontrol_R6_T0.2,resample@2,-,,2,0.2,0.7518,,0.083,2.26,,,,,,,,,,,leaderboard.md
+kol,val,kontrol_R6_T0.2,resample6@3,-,,3,0.2,0.7595,,0.112,3.03,,,,,,,,,,,tahlil-tur2.md s2.1
+kol,val,kontrol_R6_T0.2,resample6@4,-,,4,0.2,0.7611,,0.118,3.19,,,,,,,,,,,tahlil-tur2.md s2.1
+kol,val,kontrol_R6_T0.2,resample6@5,-,,5,0.2,0.7626,,0.123,3.34,,,,,,,,,,,tahlil-tur2.md s2.1
+kol,val,kontrol_R6_T0.2,resample6@6,-,,6,0.2,0.7626,0.7665;0.7588;0.7626;0.7588;0.7665,0.124,3.34,,,,,,,,,1.879,,tahlil-tur2.md s1; k5-plani.md s6
+kol,val,kontrol_T08,T08@1,-,,1,0.8,0.7198,0.7276;0.7160;0.7082;0.7160;0.7315,-0.035,-0.94,,,,,,,,,1.000,212,tahlil-tur2.md s2.1
+kol,val,kontrol_T08,T08@2,-,,2,0.8,0.7603,0.7704;0.7471;0.7665;0.7626;0.7549,0.115,3.11,,,,,,,,,1.228,266,tahlil-tur2.md s2.1
+kol,val,kontrol_T08,T08@3,-,,3,0.8,0.7696,,0.149,4.04,,,,,,,,,1.409,308,tahlil-tur2.md s2.1
+kol,val,kontrol_T08,T08@4,-,,4,0.8,0.7798,,0.187,5.06,,,,,,,,,1.575,347,tahlil-tur2.md s2.1
+kol,val,kontrol_T08,T08@5,-,,5,0.8,0.7829,,0.198,5.37,,,,,,,,,1.727,382,tahlil-tur2.md s2.1
+kol,val,kontrol_T08,T08@6,-,,6,0.8,0.7875,0.7938;0.7821;0.8016;0.7782;0.7821,0.216,5.83,,,,,,,,,1.870,415,tahlil-tur2.md s1
+kol,val,basarisiz,H05 (taze baslangic; OLDUR),iz,5,,0.2,0.8109,0.8210;0.8016;0.8132;0.8171;0.8016,0.302,8.17,,,,,,,,,1.735,595,tahlil-tur2.md s1
+kol,val,basarisiz,H06 (elestirmen; OLDUR),deger+elestiri,5,,0.2,0.8350,0.8444;0.8405;0.8327;0.8366;0.8210,0.391,10.58,,,,,,,,,2.884,1519,tahlil-tur3.md s1
+kol,val,oracle_siralama_disi,O01 ORACLE (gizli test geri beslemesi),oracle,5,,0.2,0.8903,0.9027;0.8949;0.8872;0.8794;0.8872,0.595,16.11,,,,,,,,,1.848,1139,tahlil-tur3.md s3 (dagitilamaz ust sinir)
+kol,test,referans,baseline (tek-pas),-,0,1,0.2,0.8244,0.8232;0.8232;0.8171;0.8232;0.8354,0.000,0.00,,,,,,,,,1.000,348.6,k5-istatistik.json; metrics.json
+kol,test,2x2|k_egrisi_iz,H01 (=H03@k1),iz,1,,0.2,0.8390,0.8232;0.8354;0.8354;0.8415;0.8598,0.083,1.46,,,,,,,,,1.066,387.9,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_iz,H03@k2,iz,2,,0.2,0.8488,0.8293;0.8537;0.8476;0.8476;0.8659,0.139,2.44,,,,,,,,,1.111,427.6,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_iz,H03@k3,iz,3,,0.2,0.8549,0.8354;0.8598;0.8598;0.8537;0.8659,0.174,3.05,,,,,,,,,1.145,465.1,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_iz,H03@k4,iz,4,,0.2,0.8598,0.8415;0.8659;0.8659;0.8537;0.8720,0.202,3.54,,,,,,,,,1.172,502.4,k5-istatistik.json; metrics.json
+kol,test,2x2|k_egrisi_iz,H03 (k5),iz,5,,0.2,0.8622,0.8476;0.8659;0.8659;0.8598;0.8720,0.215,3.78,,,,,,,,,1.194,538.9,k5-istatistik.json; metrics.json
+kol,test,2x2|k_egrisi_deger,H02 (=H04@k1),deger,1,,0.2,0.8415,0.8354;0.8415;0.8293;0.8415;0.8598,0.097,1.71,,,,,,,,,1.066,390.2,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_deger,H04@k2,deger,2,,0.2,0.8561,0.8598;0.8598;0.8354;0.8476;0.8780,0.181,3.17,,,,,,,,,1.111,431.2,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_deger,H04@k3,deger,3,,0.2,0.8634,0.8598;0.8780;0.8354;0.8537;0.8902,0.222,3.90,,,,,,,,,1.142,467.2,k5-istatistik.json; metrics.json
+kol,test,k_egrisi_deger,H04@k4,deger,4,,0.2,0.8671,0.8659;0.8780;0.8354;0.8659;0.8902,0.243,4.27,,,,,,,,,1.163,501.3,k5-istatistik.json; metrics.json
+kol,test,2x2|k_egrisi_deger,H04 (k5; sampiyon),deger,5,,0.2,0.8720,0.8659;0.8780;0.8537;0.8659;0.8963,0.271,4.76,,,,,,,,,1.182,535.4,k5-istatistik.json; metrics.json
+kol,test,kontrol_R6_T0.2,R6@2,-,,2,0.2,0.8354,0.8293;0.8354;0.8354;0.8293;0.8476,0.063,1.10,,,,,,,,,1.066,372.7,k5-istatistik.json; metrics.json
+kol,test,kontrol_R6_T0.2,R6@3 (kesifsel),-,,3,0.2,0.8439,0.8354;0.8354;0.8476;0.8354;0.8659,0.111,1.95,,,,,,,,,1.117,391.3,test_kilitli.json test_pass1_n3 (on-kayit disi okuma)
+kol,test,kontrol_R6_T0.2,R6@4 (kesifsel),-,,4,0.2,0.8476,0.8415;0.8476;0.8476;0.8354;0.8659,0.132,2.32,,,,,,,,,1.160,406.6,test_kilitli.json test_pass1_n4 (on-kayit disi okuma)
+kol,test,kontrol_R6_T0.2,R6@5 (kesifsel),-,,5,0.2,0.8488,0.8415;0.8476;0.8476;0.8415;0.8659,0.139,2.44,,,,,,,,,1.199,420.6,test_kilitli.json test_pass1_n5 (on-kayit disi okuma)
+kol,test,kontrol_R6_T0.2,R6@6,-,,6,0.2,0.8488,0.8415;0.8476;0.8476;0.8415;0.8659,0.139,2.44,,,,,,,,,1.237,434.0,k5-istatistik.json; metrics.json
+kol,test,kontrol_T08,T08@1,-,,1,0.8,0.8122,0.8049;0.8049;0.8171;0.7927;0.8415,-0.069,-1.22,,,,,,,,,1.000,347.3,k5-istatistik.json; metrics.json
+kol,test,kontrol_T08,T08@2,-,,2,0.8,0.8317,0.8232;0.8171;0.8415;0.8110;0.8659,0.042,0.73,,,,,,,,,1.078,376.9,k5-istatistik.json; metrics.json
+kol,test,kontrol_T08,T08@3 (kesifsel),-,,3,0.8,0.8439,0.8293;0.8415;0.8415;0.8354;0.8720,0.111,1.95,,,,,,,,,1.135,398.6,test_kilitli.json test_pass1_n3 (on-kayit disi okuma)
+kol,test,kontrol_T08,T08@4 (kesifsel),-,,4,0.8,0.8476,0.8354;0.8415;0.8476;0.8415;0.8720,0.132,2.32,,,,,,,,,1.178,415.0,test_kilitli.json test_pass1_n4 (on-kayit disi okuma)
+kol,test,kontrol_T08,T08@5 (kesifsel),-,,5,0.8,0.8488,0.8354;0.8476;0.8476;0.8415;0.8720,0.139,2.44,,,,,,,,,1.217,429.6,test_kilitli.json test_pass1_n5 (on-kayit disi okuma)
+kol,test,kontrol_T08,T08@6,-,,6,0.8,0.8488,0.8354;0.8476;0.8476;0.8415;0.8720,0.139,2.44,,,,,,,,,1.255,444.6,k5-istatistik.json; metrics.json
+kiyas,val,birincil,P1 H04 - baseline,,,,,,,0.405,10.97,5.16e-06,,,,,,,,,,leaderboard.md; tahlil-tur2.md
+kiyas,val,birincil,P2 H04 - T08@6,,,,,,,0.190,5.14,5.7e-05,,4.34,5.93,,,,,,,tahlil-tur2.md s2.2
+kiyas,val,birincil,P3 H03 - T08@6,,,,,,,0.103,2.80,0.0011,,1.87,3.73,,,,,,,tahlil-tur2.md s2.2
+kiyas,val,birincil,P4 H01 - T08@2,,,,,,,0.080,2.18,0.0004,,1.63,2.73,,,,,,,tahlil-tur2.md s2.2
+kiyas,val,ikincil,S1 H02 - H01 (deger k1),,,,,,,0.055,1.48,0.003,,,,,,,,,,deney-gunlugu.md tur1
+kiyas,val,ikincil,S2 H04 - H03 (deger k5),,,,,,,0.086,2.34,0.0063,,1.10,3.57,1.01,3.89,,,,,tahlil-tur2.md s3.1
+kiyas,val,ikincil,S3 H03 - H01 (tur iz),,,,,,,0.124,3.35,,,,,,,,,,,k5-plani.md s5
+kiyas,val,ikincil,S4 H04 - H02 (tur deger),,,,,,,0.155,4.20,,,,,,,,,,,k5-plani.md s5
+kiyas,val,ikincil,S5 etkilesim (H04-H03)-(H02-H01),,,,,,,0.032,0.86,,,,,,,,,,,k5-plani.md s5
+kiyas,val,ikincil,S6 H04 - R6@6,,,,,,,0.282,7.63,,,,,,,,,,,tahlil-tur2.md s3.1
+kiyas,val,ikincil,S7 R6@6 - baseline,,,,,,,0.124,3.34,0.000223,,,,,,,,,,leaderboard.md
+kiyas,val,ikincil,S8 T08@6 - baseline,,,,,,,0.216,5.83,5.69e-05,,,,,,,,,,leaderboard.md
+kiyas,val,ikincil,S9 DiD (H03-H01)-(T08@6-T08@2),,,,,,,0.023,0.62,0.28,,-0.77,2.01,,,,,,,tahlil-tur2.md s2.2
+kiyas,test,birincil,P1 H04 - baseline,,,,,,,0.271,4.756,0.000446,0.00178,3.512,6.000,2.317,7.561,SAGLAM,0.434,,,k5-istatistik.json
+kiyas,test,birincil,P2 H04 - T08@6,,,,,,,0.132,2.317,0.00665,0.0199,1.073,3.561,-0.366,5.244,KIRILGAN,0.451,,,k5-istatistik.json
+kiyas,test,birincil,P3 H03 - T08@6,,,,,,,0.076,1.341,0.0196,0.0391,0.354,2.329,-1.341,4.390,KIRILGAN,0.479,,,k5-istatistik.json
+kiyas,test,birincil,P4 H01 - T08@2,,,,,,,0.042,0.732,0.374,0.374,-1.300,2.763,-1.707,3.293,HAYIR,0.336,,,k5-istatistik.json
+kiyas,test,ikincil,S1 H02 - H01 (deger k1),,,,,,,0.014,0.244,0.477,0.781,-0.619,1.107,-0.610,1.098,HAYIR,0.165,,,k5-istatistik.json
+kiyas,test,ikincil,S2 H04 - H03 (deger k5),,,,,,,0.056,0.976,0.195,0.781,-0.767,2.719,0.000,2.195,HAYIR,0.417,,,k5-istatistik.json
+kiyas,test,ikincil,S3 H03 - H01 (tur iz),,,,,,,0.132,2.317,0.00286,0.0200,1.330,3.304,0.854,4.268,SAGLAM,0.692,,,k5-istatistik.json
+kiyas,test,ikincil,S4 H04 - H02 (tur deger),,,,,,,0.174,3.049,0.000364,0.00328,2.292,3.806,1.220,5.366,SAGLAM,0.726,,,k5-istatistik.json
+kiyas,test,ikincil,S5 etkilesim (H04-H03)-(H02-H01),,,,,,,0.042,0.732,0.208,0.781,-0.623,2.086,-0.122,1.707,HAYIR,0.851,,,k5-istatistik.json
+kiyas,test,ikincil,S6 H04 - R6@6,,,,,,,0.132,2.317,0.00665,0.0332,1.073,3.561,0.488,4.756,SAGLAM,0.304,,,k5-istatistik.json
+kiyas,test,ikincil,S7 R6@6 - baseline,,,,,,,0.139,2.439,0.000864,0.00691,1.682,3.196,0.976,4.390,SAGLAM,0.730,,,k5-istatistik.json
+kiyas,test,ikincil,S8 T08@6 - baseline,,,,,,,0.139,2.439,0.00481,0.0289,1.242,3.636,0.000,4.878,KIRILGAN,0.418,,,k5-istatistik.json
+kiyas,test,ikincil,S9 DiD (H03-H01)-(T08@6-T08@2),,,,,,,0.035,0.610,0.374,0.781,-1.083,2.303,-0.976,2.561,HAYIR,0.984,,,k5-istatistik.json
+kiyas,test,alt_grup_var129,P1 H04 - baseline,,,,,,,0.424,6.047,0.000446,,4.465,7.628,2.946,9.612,,,,,k5-istatistik.json (r = delta / (1 - 0.8574))
+kiyas,test,alt_grup_var129,P2 H04 - T08@6,,,,,,,0.228,3.256,0.00815,,1.404,5.107,0.465,6.512,,,,,k5-istatistik.json
+kiyas,test,alt_grup_var129,P3 H03 - T08@6,,,,,,,0.141,2.016,0.152,,-1.148,5.179,-0.930,5.271,,,,,k5-istatistik.json
+kiyas,test,alt_grup_var129,P4 H01 - T08@2,,,,,,,0.087,1.240,0.405,,-2.463,4.943,-1.240,3.876,,,,,k5-istatistik.json
+kiyas,test,alt_grup_var129,S6 H04 - R6@6,,,,,,,0.207,2.946,0.00665,,1.364,4.527,0.465,6.047,,,,,k5-istatistik.json
+kiyas,test,alt_grup_yok35,P2/P3/P4 dongu - T08 (yalniz T08 ornekleme gurultusu),,,,,,,,-1.143,0.749,,-10.394,8.108,-8.000,5.714,,,,,k5-istatistik.json (donguler yok grubunda baseline ile ayni kod)

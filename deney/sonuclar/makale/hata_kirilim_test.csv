@@ -1,0 +1,136 @@
+kume,kol,bolum,kategori,s0,s1,s2,s3,s4,ort,std,birim,not
+test,baseline,1_gizli_sinif,pass,0.8232,0.8232,0.8171,0.8232,0.8354,0.8244,0.0067,oran,
+test,baseline,1_gizli_sinif,assertion_fail,0.1585,0.1585,0.1646,0.1646,0.1524,0.1598,0.0051,oran,
+test,baseline,1_gizli_sinif,runtime_error,0.0183,0.0183,0.0183,0.0122,0.0122,0.0159,0.0033,oran,
+test,baseline,1_gizli_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,baseline,1_gizli_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,baseline,1_gizli_runtime_turu,runtime_error:IndexError,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,baseline,1_gizli_runtime_turu,runtime_error:NameError,0.0061,0.0061,0.0061,0.0061,0.0061,0.0061,0.0000,oran,
+test,baseline,1_gizli_runtime_turu,runtime_error:TypeError,0.0122,0.0122,0.0061,0.0061,0.0061,0.0085,0.0033,oran,
+test,baseline,1b_gorunur_x_gizli,gorunur_pass&gizli_pass,0.6768,0.6707,0.6646,0.6829,0.6768,0.6744,0.0070,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_pass&gizli_fail (geri beslemenin GOREMEDIGI),0.0549,0.0488,0.0488,0.0427,0.0366,0.0463,0.0070,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_fail&gizli_fail (geri beslemenin GOREBILECEGI),0.0549,0.0671,0.0732,0.0610,0.0732,0.0659,0.0080,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_fail&gizli_pass (MBPP'de 0 olmali),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_test_yok&gizli_pass,0.1463,0.1524,0.1524,0.1402,0.1585,0.1500,0.0070,oran,35 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_test_yok&gizli_fail,0.0671,0.0610,0.0610,0.0732,0.0549,0.0634,0.0070,oran,35 problem; payda 164
+test,baseline,1b_gorunur_x_gizli,gorunur_fail payi / tum gizli_fail,0.3103,0.3793,0.4000,0.3448,0.4444,0.3758,0.0514,oran,nihai kodda geri beslemenin erisebildigi hata payi (baseline icin = pi)
+test,baseline,1c_gorunur_fail_sinif,assertion_fail,0.0488,0.0610,0.0610,0.0549,0.0671,0.0585,0.0070,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,baseline,1c_gorunur_fail_sinif,runtime_error,0.0061,0.0061,0.0122,0.0061,0.0061,0.0073,0.0027,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,baseline,1c_gorunur_fail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,baseline,1c_gorunur_fail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,baseline,1d_gorunurpass_gizlifail_sinif,assertion_fail,0.0549,0.0488,0.0488,0.0427,0.0366,0.0463,0.0070,oran,
+test,baseline,1d_gorunurpass_gizlifail_sinif,runtime_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,baseline,1d_gorunurpass_gizlifail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,baseline,1d_gorunurpass_gizlifail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,baseline,1e_alt_grup_pass1,gorunur_testi_var (n=129),0.8605,0.8527,0.8450,0.8682,0.8605,0.8574,0.0088,oran,
+test,baseline,1e_alt_grup_pass1,gorunur_testi_yok (n=35),0.6857,0.7143,0.7143,0.6571,0.7429,0.7029,0.0326,oran,
+test,baseline,1f_sayim,havuz: ilk pas gorunur_fail&gizli_fail,9,11,12,10,12,10.8000,1.3038,problem,
+test,baseline,1f_sayim,ilk pas gorunur_fail&gizli_pass,0,0,0,0,0,0,0.0000,problem,0 beklenir (karar.md §1.2)
+test,baseline,1f_sayim,havuz -> nihai gizli_pass (onarilan),0,0,0,0,0,0,0.0000,problem,
+test,baseline,1f_sayim,havuz -> nihai gorunur_pass&gizli_fail (uydurma),0,0,0,0,0,0,0.0000,problem,
+test,baseline,1f_sayim,havuz -> nihai gorunur_fail (kalan),9,11,12,10,12,10.8000,1.3038,problem,
+test,baseline,1f_sayim,kor nokta: nihai gorunur_pass&gizli_fail (129 icinde),9,8,8,7,6,7.6000,1.1402,problem,
+test,baseline,1f_sayim,gorunur testsiz 35'te gizli_fail,11,10,10,12,9,10.4000,1.1402,problem,
+test,H03,1_gizli_sinif,pass,0.8476,0.8659,0.8659,0.8598,0.8720,0.8622,0.0092,oran,
+test,H03,1_gizli_sinif,assertion_fail,0.1402,0.1220,0.1220,0.1341,0.1220,0.1280,0.0086,oran,
+test,H03,1_gizli_sinif,runtime_error,0.0122,0.0122,0.0122,0.0061,0.0061,0.0098,0.0033,oran,
+test,H03,1_gizli_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H03,1_gizli_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H03,1_gizli_runtime_turu,runtime_error:IndexError,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,H03,1_gizli_runtime_turu,runtime_error:NameError,0.0061,0.0061,0.0061,0.0061,0.0061,0.0061,0.0000,oran,
+test,H03,1_gizli_runtime_turu,runtime_error:TypeError,0.0061,0.0061,0.0000,0.0000,0.0000,0.0024,0.0033,oran,
+test,H03,1b_gorunur_x_gizli,gorunur_pass&gizli_pass,0.7012,0.7134,0.7134,0.7195,0.7134,0.7122,0.0067,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_pass&gizli_fail (geri beslemenin GOREMEDIGI),0.0610,0.0549,0.0610,0.0488,0.0488,0.0549,0.0061,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_fail&gizli_fail (geri beslemenin GOREBILECEGI),0.0244,0.0183,0.0122,0.0183,0.0244,0.0195,0.0051,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_fail&gizli_pass (MBPP'de 0 olmali),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_test_yok&gizli_pass,0.1463,0.1524,0.1524,0.1402,0.1585,0.1500,0.0070,oran,35 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_test_yok&gizli_fail,0.0671,0.0610,0.0610,0.0732,0.0549,0.0634,0.0070,oran,35 problem; payda 164
+test,H03,1b_gorunur_x_gizli,gorunur_fail payi / tum gizli_fail,0.1600,0.1364,0.0909,0.1304,0.1905,0.1416,0.0369,oran,nihai kodda geri beslemenin erisebildigi hata payi (baseline icin = pi)
+test,H03,1c_gorunur_fail_sinif,assertion_fail,0.0244,0.0183,0.0122,0.0183,0.0244,0.0195,0.0051,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H03,1c_gorunur_fail_sinif,runtime_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H03,1c_gorunur_fail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H03,1c_gorunur_fail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H03,1d_gorunurpass_gizlifail_sinif,assertion_fail,0.0610,0.0549,0.0549,0.0488,0.0488,0.0537,0.0051,oran,
+test,H03,1d_gorunurpass_gizlifail_sinif,runtime_error,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,H03,1d_gorunurpass_gizlifail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H03,1d_gorunurpass_gizlifail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H03,1e_alt_grup_pass1,gorunur_testi_var (n=129),0.8915,0.9070,0.9070,0.9147,0.9070,0.9054,0.0085,oran,
+test,H03,1e_alt_grup_pass1,gorunur_testi_yok (n=35),0.6857,0.7143,0.7143,0.6571,0.7429,0.7029,0.0326,oran,
+test,H03,1f_sayim,havuz: ilk pas gorunur_fail&gizli_fail,9,11,12,10,12,10.8000,1.3038,problem,
+test,H03,1f_sayim,ilk pas gorunur_fail&gizli_pass,0,0,0,0,0,0,0.0000,problem,0 beklenir (karar.md §1.2)
+test,H03,1f_sayim,havuz -> nihai gizli_pass (onarilan),4,7,8,6,6,6.2000,1.4832,problem,
+test,H03,1f_sayim,havuz -> nihai gorunur_pass&gizli_fail (uydurma),1,1,2,1,2,1.4000,0.5477,problem,
+test,H03,1f_sayim,havuz -> nihai gorunur_fail (kalan),4,3,2,3,4,3.2000,0.8367,problem,
+test,H03,1f_sayim,kor nokta: nihai gorunur_pass&gizli_fail (129 icinde),10,9,10,8,8,9,1.0000,problem,
+test,H03,1f_sayim,gorunur testsiz 35'te gizli_fail,11,10,10,12,9,10.4000,1.1402,problem,
+test,H03,1f_sayim,bozulan dogru (baseline gizli_pass -> kol gizli_fail),0,0,0,0,0,0,0.0000,problem,
+test,H03,1f_sayim,kazanilan (baseline gizli_fail -> kol gizli_pass),4,7,8,6,6,6.2000,1.4832,problem,
+test,H04,1_gizli_sinif,pass,0.8659,0.8780,0.8537,0.8659,0.8963,0.8720,0.0161,oran,
+test,H04,1_gizli_sinif,assertion_fail,0.1220,0.1098,0.1341,0.1280,0.0976,0.1183,0.0147,oran,
+test,H04,1_gizli_sinif,runtime_error,0.0122,0.0122,0.0122,0.0061,0.0061,0.0098,0.0033,oran,
+test,H04,1_gizli_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H04,1_gizli_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H04,1_gizli_runtime_turu,runtime_error:IndexError,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,H04,1_gizli_runtime_turu,runtime_error:NameError,0.0061,0.0061,0.0061,0.0061,0.0061,0.0061,0.0000,oran,
+test,H04,1_gizli_runtime_turu,runtime_error:TypeError,0.0061,0.0061,0.0000,0.0000,0.0000,0.0024,0.0033,oran,
+test,H04,1b_gorunur_x_gizli,gorunur_pass&gizli_pass,0.7195,0.7256,0.7012,0.7256,0.7378,0.7220,0.0134,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_pass&gizli_fail (geri beslemenin GOREMEDIGI),0.0549,0.0549,0.0610,0.0488,0.0366,0.0512,0.0092,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_fail&gizli_fail (geri beslemenin GOREBILECEGI),0.0122,0.0061,0.0244,0.0122,0.0122,0.0134,0.0067,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_fail&gizli_pass (MBPP'de 0 olmali),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_test_yok&gizli_pass,0.1463,0.1524,0.1524,0.1402,0.1585,0.1500,0.0070,oran,35 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_test_yok&gizli_fail,0.0671,0.0610,0.0610,0.0732,0.0549,0.0634,0.0070,oran,35 problem; payda 164
+test,H04,1b_gorunur_x_gizli,gorunur_fail payi / tum gizli_fail,0.0909,0.0500,0.1667,0.0909,0.1176,0.1032,0.0429,oran,nihai kodda geri beslemenin erisebildigi hata payi (baseline icin = pi)
+test,H04,1c_gorunur_fail_sinif,assertion_fail,0.0122,0.0061,0.0244,0.0122,0.0122,0.0134,0.0067,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H04,1c_gorunur_fail_sinif,runtime_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H04,1c_gorunur_fail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H04,1c_gorunur_fail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,H04,1d_gorunurpass_gizlifail_sinif,assertion_fail,0.0549,0.0549,0.0549,0.0488,0.0366,0.0500,0.0080,oran,
+test,H04,1d_gorunurpass_gizlifail_sinif,runtime_error,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,H04,1d_gorunurpass_gizlifail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H04,1d_gorunurpass_gizlifail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,H04,1e_alt_grup_pass1,gorunur_testi_var (n=129),0.9147,0.9225,0.8915,0.9225,0.9380,0.9178,0.0170,oran,
+test,H04,1e_alt_grup_pass1,gorunur_testi_yok (n=35),0.6857,0.7143,0.7143,0.6571,0.7429,0.7029,0.0326,oran,
+test,H04,1f_sayim,havuz: ilk pas gorunur_fail&gizli_fail,9,11,12,10,12,10.8000,1.3038,problem,
+test,H04,1f_sayim,ilk pas gorunur_fail&gizli_pass,0,0,0,0,0,0,0.0000,problem,0 beklenir (karar.md §1.2)
+test,H04,1f_sayim,havuz -> nihai gizli_pass (onarilan),7,9,6,7,10,7.8000,1.6432,problem,
+test,H04,1f_sayim,havuz -> nihai gorunur_pass&gizli_fail (uydurma),0,1,2,1,0,0.8000,0.8367,problem,
+test,H04,1f_sayim,havuz -> nihai gorunur_fail (kalan),2,1,4,2,2,2.2000,1.0954,problem,
+test,H04,1f_sayim,kor nokta: nihai gorunur_pass&gizli_fail (129 icinde),9,9,10,8,6,8.4000,1.5166,problem,
+test,H04,1f_sayim,gorunur testsiz 35'te gizli_fail,11,10,10,12,9,10.4000,1.1402,problem,
+test,H04,1f_sayim,bozulan dogru (baseline gizli_pass -> kol gizli_fail),0,0,0,0,0,0,0.0000,problem,
+test,H04,1f_sayim,kazanilan (baseline gizli_fail -> kol gizli_pass),7,9,6,7,10,7.8000,1.6432,problem,
+test,T08@6,1_gizli_sinif,pass,0.8354,0.8476,0.8476,0.8415,0.8720,0.8488,0.0139,oran,
+test,T08@6,1_gizli_sinif,assertion_fail,0.1463,0.1280,0.1341,0.1341,0.1098,0.1305,0.0134,oran,
+test,T08@6,1_gizli_sinif,runtime_error,0.0122,0.0244,0.0183,0.0244,0.0122,0.0183,0.0061,oran,
+test,T08@6,1_gizli_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,T08@6,1_gizli_sinif,timeout,0.0061,0.0000,0.0000,0.0000,0.0061,0.0024,0.0033,oran,
+test,T08@6,1_gizli_runtime_turu,runtime_error:NameError,0.0061,0.0061,0.0061,0.0061,0.0061,0.0061,0.0000,oran,
+test,T08@6,1_gizli_runtime_turu,runtime_error:RecursionError,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,T08@6,1_gizli_runtime_turu,runtime_error:TypeError,0.0061,0.0122,0.0061,0.0122,0.0061,0.0085,0.0033,oran,
+test,T08@6,1_gizli_runtime_turu,runtime_error:ValueError,0.0000,0.0061,0.0000,0.0061,0.0000,0.0024,0.0033,oran,
+test,T08@6,1b_gorunur_x_gizli,gorunur_pass&gizli_pass,0.6890,0.7134,0.6768,0.6829,0.7195,0.6963,0.0190,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_pass&gizli_fail (geri beslemenin GOREMEDIGI),0.0549,0.0366,0.0732,0.0732,0.0305,0.0537,0.0199,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_fail&gizli_fail (geri beslemenin GOREBILECEGI),0.0427,0.0366,0.0366,0.0305,0.0366,0.0366,0.0043,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_fail&gizli_pass (MBPP'de 0 olmali),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,yalniz gorunur testi olan 129 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_test_yok&gizli_pass,0.1463,0.1341,0.1707,0.1585,0.1524,0.1524,0.0136,oran,35 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_test_yok&gizli_fail,0.0671,0.0793,0.0427,0.0549,0.0610,0.0610,0.0136,oran,35 problem; payda 164
+test,T08@6,1b_gorunur_x_gizli,gorunur_fail payi / tum gizli_fail,0.2593,0.2400,0.2400,0.1923,0.2857,0.2435,0.0342,oran,nihai kodda geri beslemenin erisebildigi hata payi (baseline icin = pi)
+test,T08@6,1c_gorunur_fail_sinif,assertion_fail,0.0366,0.0305,0.0305,0.0244,0.0305,0.0305,0.0043,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,T08@6,1c_gorunur_fail_sinif,runtime_error,0.0061,0.0061,0.0061,0.0061,0.0061,0.0061,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,T08@6,1c_gorunur_fail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,T08@6,1c_gorunur_fail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,nihai kodun gorunur test sinifi (129 problem; payda 164)
+test,T08@6,1d_gorunurpass_gizlifail_sinif,assertion_fail,0.0549,0.0366,0.0671,0.0732,0.0305,0.0524,0.0186,oran,
+test,T08@6,1d_gorunurpass_gizlifail_sinif,runtime_error,0.0000,0.0000,0.0061,0.0000,0.0000,0.0012,0.0027,oran,
+test,T08@6,1d_gorunurpass_gizlifail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,T08@6,1d_gorunurpass_gizlifail_sinif,timeout,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+test,T08@6,1e_alt_grup_pass1,gorunur_testi_var (n=129),0.8760,0.9070,0.8605,0.8682,0.9147,0.8853,0.0241,oran,
+test,T08@6,1e_alt_grup_pass1,gorunur_testi_yok (n=35),0.6857,0.6286,0.8000,0.7429,0.7143,0.7143,0.0639,oran,
+test,T08@6,1f_sayim,havuz: ilk pas gorunur_fail&gizli_fail,13,13,12,14,12,12.8000,0.8367,problem,T08: ilk pas = T=0.8 ornegi (baseline degil)
+test,T08@6,1f_sayim,ilk pas gorunur_fail&gizli_pass,0,0,0,0,0,0,0.0000,problem,0 beklenir (karar.md §1.2)
+test,T08@6,1f_sayim,havuz -> nihai gizli_pass (onarilan),5,7,5,8,5,6,1.4142,problem,
+test,T08@6,1f_sayim,havuz -> nihai gorunur_pass&gizli_fail (uydurma),1,0,1,1,1,0.8000,0.4472,problem,
+test,T08@6,1f_sayim,havuz -> nihai gorunur_fail (kalan),7,6,6,5,6,6,0.7071,problem,
+test,T08@6,1f_sayim,kor nokta: nihai gorunur_pass&gizli_fail (129 icinde),9,6,12,12,5,8.8000,3.2711,problem,
+test,T08@6,1f_sayim,gorunur testsiz 35'te gizli_fail,11,13,7,9,10,10,2.2361,problem,
+test,T08@6,1f_sayim,bozulan dogru (baseline gizli_pass -> kol gizli_fail),6,6,5,6,2,5,1.7321,problem,
+test,T08@6,1f_sayim,kazanilan (baseline gizli_fail -> kol gizli_pass),8,10,10,9,8,9,1.0000,problem,

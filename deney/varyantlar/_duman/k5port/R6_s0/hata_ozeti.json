@@ -1,0 +1,16 @@
+{
+  "gizli_son": {
+    "pass": 10
+  },
+  "gorunur_ilk": {
+    "pass": 10
+  },
+  "geri_besleme_gorunur_sinif": {},
+  "h02_prob_durum": {},
+  "cagri_sayisi_dagilimi": {
+    "1": 10
+  },
+  "finish_reason": {
+    "stop": 10
+  }
+}

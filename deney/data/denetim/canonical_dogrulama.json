@@ -1,0 +1,29 @@
+{
+ "humaneval": {
+  "n": 164,
+  "gecen": 164,
+  "gecmeyen": []
+ },
+ "mbpp": {
+  "prompt": {
+   "n": 7,
+   "gecen": 7,
+   "gecmeyen": []
+  },
+  "train": {
+   "n": 120,
+   "gecen": 120,
+   "gecmeyen": []
+  },
+  "validation": {
+   "n": 43,
+   "gecen": 43,
+   "gecmeyen": []
+  },
+  "test": {
+   "n": 257,
+   "gecen": 257,
+   "gecmeyen": []
+  }
+ }
+}

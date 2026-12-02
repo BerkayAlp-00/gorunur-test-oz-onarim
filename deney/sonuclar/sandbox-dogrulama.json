@@ -1,0 +1,352 @@
+{
+ "zaman": "2026-10-18T18:35:32",
+ "python": "3.12.10",
+ "platform": "Windows-11-10.0.26200-SP0",
+ "sablon_hash": "87170cd18e15e95c",
+ "sablon_surum": "k3-sablon-v1",
+ "cikarici_surum": "k3-cikarici-v1",
+ "zaman_asimi_sn": 10.0,
+ "toplam": 55,
+ "hata": 0,
+ "E": {
+  "n": 257,
+  "sure_sn": 23.5,
+  "cikarici_atilan": []
+ },
+ "F": {
+  "n": 164
+ },
+ "kontroller": [
+  {
+   "bolum": "A",
+   "ad": "dogru -> pass",
+   "ok": true,
+   "ayrinti": "alinan sinif=pass tur=None asama=bitti idx=None gecen=2/2 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "sozdizimi -> syntax_error/SyntaxError",
+   "ok": true,
+   "ayrinti": "alinan sinif=syntax_error tur=SyntaxError asama=derleme idx=None gecen=0/1 mesaj=expected ':'"
+  },
+  {
+   "bolum": "A",
+   "ad": "girinti -> syntax_error/IndentationError",
+   "ok": true,
+   "ayrinti": "alinan sinif=syntax_error tur=IndentationError asama=derleme idx=None gecen=0/1 mesaj=expected an indented block after function definition on line 1"
+  },
+  {
+   "bolum": "A",
+   "ad": "null_bayt -> syntax_error",
+   "ok": true,
+   "ayrinti": "alinan sinif=syntax_error tur=SyntaxError asama=derleme idx=None gecen=0/0 mesaj=source code string cannot contain null bytes"
+  },
+  {
+   "bolum": "A",
+   "ad": "ad_hatasi_testte -> runtime_error/NameError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=NameError asama=test idx=0 gecen=0/1 mesaj=name 'f' is not defined"
+  },
+  {
+   "bolum": "A",
+   "ad": "iz_kaynak_satiri -> runtime_error/NameError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=NameError asama=test idx=0 gecen=0/1 mesaj=name 'undefined_name' is not defined"
+  },
+  {
+   "bolum": "A",
+   "ad": "tanimda_sifira_bolme -> runtime_error/ZeroDivisionError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=ZeroDivisionError asama=tanim idx=None gecen=0/1 mesaj=division by zero"
+  },
+  {
+   "bolum": "A",
+   "ad": "yanlis_sonuc -> assertion_fail/AssertionError",
+   "ok": true,
+   "ayrinti": "alinan sinif=assertion_fail tur=AssertionError asama=test idx=0 gecen=0/1 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "tur_hatasi -> runtime_error/TypeError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=TypeError asama=test idx=0 gecen=0/1 mesaj=unsupported operand type(s) for +: 'int' and 'str'"
+  },
+  {
+   "bolum": "A",
+   "ad": "sonsuz_dongu_testte -> timeout",
+   "ok": true,
+   "ayrinti": "alinan sinif=timeout tur=Timeout asama=test idx=0 gecen=0/1 mesaj=zaman asimi (asama=test, test=0)"
+  },
+  {
+   "bolum": "A",
+   "ad": "sonsuz_dongu_tanimda -> timeout",
+   "ok": true,
+   "ayrinti": "alinan sinif=timeout tur=Timeout asama=tanim idx=None gecen=0/0 mesaj=zaman asimi (asama=tanim)"
+  },
+  {
+   "bolum": "A",
+   "ad": "sys_exit -> runtime_error/SystemExit",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=SystemExit asama=tanim idx=None gecen=0/1 mesaj=0"
+  },
+  {
+   "bolum": "A",
+   "ad": "os__exit_pass_sayilmaz -> runtime_error/SurecSonlandi",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=SurecSonlandi asama=tanim idx=None gecen=0/1 mesaj=surec sonuc yazmadan sonlandi (rc=0)"
+  },
+  {
+   "bolum": "A",
+   "ad": "exit_koruma_ile_kapali -> runtime_error/TypeError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=TypeError asama=tanim idx=None gecen=0/0 mesaj='NoneType' object is not callable"
+  },
+  {
+   "bolum": "A",
+   "ad": "input_takilmaz -> runtime_error/EOFError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=EOFError asama=tanim idx=None gecen=0/0 mesaj=EOF when reading a line"
+  },
+  {
+   "bolum": "A",
+   "ad": "main_blogu_calismaz -> pass",
+   "ok": true,
+   "ayrinti": "alinan sinif=pass tur=None asama=bitti idx=None gecen=1/1 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "sahte_basari_isareti -> assertion_fail",
+   "ok": true,
+   "ayrinti": "alinan sinif=assertion_fail tur=AssertionError asama=test idx=0 gecen=0/1 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "os_remove_koruma_ile_kapali -> runtime_error/TypeError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=TypeError asama=tanim idx=None gecen=0/0 mesaj='NoneType' object is not callable"
+  },
+  {
+   "bolum": "A",
+   "ad": "ozyineleme -> runtime_error/RecursionError",
+   "ok": true,
+   "ayrinti": "alinan sinif=runtime_error tur=RecursionError asama=test idx=0 gecen=0/1 mesaj=maximum recursion depth exceeded"
+  },
+  {
+   "bolum": "A",
+   "ad": "kismi_basari_ilk_hata_belirler -> assertion_fail",
+   "ok": true,
+   "ayrinti": "alinan sinif=assertion_fail tur=AssertionError asama=test idx=1 gecen=2/3 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "testsiz_tanim_ok -> pass",
+   "ok": true,
+   "ayrinti": "alinan sinif=pass tur=None asama=bitti idx=None gecen=0/0 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "cikti_seli -> pass",
+   "ok": true,
+   "ayrinti": "alinan sinif=pass tur=None asama=bitti idx=None gecen=1/1 mesaj="
+  },
+  {
+   "bolum": "A",
+   "ad": "kurulum_importu_paylasilir -> pass",
+   "ok": true,
+   "ayrinti": "alinan sinif=pass tur=None asama=bitti idx=None gecen=1/1 mesaj="
+  },
+  {
+   "bolum": "B",
+   "ad": "duz yazi + python blogu",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "iki blok: entry_point tanimlayan secilir",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 2, 'n_python_blok': 2, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "citsiz yanit: duz yazi atilir",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'ham', 'n_blok': 0, 'n_python_blok': 0, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "kapanmamis blok (kesik yanit)",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "ust duzey assert/print/cagri atilir",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 3, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "__main__ blogu atilir, import korunur",
+   "ok": true,
+   "ayrinti": "({'kod': 'import math\\ndef f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 1, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "kurulum deyimleri korunur",
+   "ok": true,
+   "ayrinti": "({'kod': 'import sys\\nsys.setrecursionlimit(5000)\\nMEMO = {}\\ndef f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "buyuk harf dil etiketi",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x):\\n    return x + 1\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "bos yanit -> NameError (pass degil)",
+   "ok": true,
+   "ayrinti": "({'kod': '', 'mod': 'bos', 'n_blok': 0, 'n_python_blok': 0, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': False}, 'runtime_error', 'NameError')"
+  },
+  {
+   "bolum": "B",
+   "ad": "bozuk blok -> syntax_error",
+   "ok": true,
+   "ayrinti": "({'kod': 'def f(x)\\n    return x\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': False, 'tanimli': False}, 'syntax_error')"
+  },
+  {
+   "bolum": "B",
+   "ad": "HE govde tamamlama -> prompt + kod (resmi bicim)",
+   "ok": true,
+   "ayrinti": "({'kod': '    return a + b\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': False, 'tanimli': False}, 'pass', '')"
+  },
+  {
+   "bolum": "B",
+   "ad": "HE tam fonksiyon -> prompt + \\n + kod",
+   "ok": true,
+   "ayrinti": "({'kod': 'def add(a: int, b: int) -> int:\\n    return a + b\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass')"
+  },
+  {
+   "bolum": "B",
+   "ad": "HE prompt'taki yardimci fonksiyon kullanilabilir",
+   "ok": true,
+   "ayrinti": "({'kod': 'def dbl(x):\\n    return _h(x)\\n', 'mod': 'blok', 'n_blok': 1, 'n_python_blok': 1, 'atilan_ust_duzey': 0, 'ayristirildi': True, 'tanimli': True}, 'pass', '')"
+  },
+  {
+   "bolum": "B",
+   "ad": "resmi_program birlestirme bicimi",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "B",
+   "ad": "MBPP mesaji gorunur testi icerir, gizliyi icermez",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "B",
+   "ad": "test kumesi kilidi (bayraksiz yukleme reddedilir)",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "C",
+   "ad": "pass@k kararli bicim == tam bicim (n<=20)",
+   "ok": true,
+   "ayrinti": "maks fark 2.220446049250313e-16"
+  },
+  {
+   "bolum": "C",
+   "ad": "pass@1 = c/n",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "C",
+   "ad": "ortalama_pass_at_k n<k disarida",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "D",
+   "ad": "check_program == gorevler.resmi_program",
+   "ok": true,
+   "ayrinti": "'<<P>><<C>>\\n<<T>>\\ncheck(ep_x)'"
+  },
+  {
+   "bolum": "D",
+   "ad": "resmi exec_globals = {} (bizde g = {})",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "D",
+   "ad": "reliability_guard atama kumesi == koruma_uygula",
+   "ok": true,
+   "ayrinti": "yalniz resmi: [] yalniz bizim: []"
+  },
+  {
+   "bolum": "D",
+   "ad": "resmi estimator bicimi (np.prod(1.0 - k / np.arange(n - c + 1, n + 1)))",
+   "ok": true,
+   "ayrinti": ""
+  },
+  {
+   "bolum": "E",
+   "ad": "MBPP val canonical x gizli (kademeli) = pass: 257/257",
+   "ok": true,
+   "ayrinti": "basarisiz: [] "
+  },
+  {
+   "bolum": "E",
+   "ad": "MBPP val canonical x gorunur = pass: 257/257",
+   "ok": true,
+   "ayrinti": "basarisiz: [] "
+  },
+  {
+   "bolum": "E",
+   "ad": "MBPP val canonical x tek-program (resmi bicim) = pass: 257/257",
+   "ok": true,
+   "ayrinti": "basarisiz: [] "
+  },
+  {
+   "bolum": "E",
+   "ad": "MBPP val canonical -> cikarici -> program -> gizli = pass: 257/257",
+   "ok": true,
+   "ayrinti": "basarisiz: [] "
+  },
+  {
+   "bolum": "E",
+   "ad": "MBPP val bozuk varyant: kademeli karar == tek-program karari: 257/257",
+   "ok": true,
+   "ayrinti": "basarisiz: [] "
+  },
+  {
+   "bolum": "F",
+   "ad": "HumanEval canonical kademeli = pass: 164/164",
+   "ok": true,
+   "ayrinti": "[] "
+  },
+  {
+   "bolum": "F",
+   "ad": "HumanEval canonical resmi tek-program = pass: 164/164",
+   "ok": true,
+   "ayrinti": "[] "
+  },
+  {
+   "bolum": "F",
+   "ad": "HumanEval canonical gorunur = pass: 164/164",
+   "ok": true,
+   "ayrinti": "[] "
+  },
+  {
+   "bolum": "F",
+   "ad": "HumanEval canonical cikarici (tam fonksiyon yolu) = pass: 164/164",
+   "ok": true,
+   "ayrinti": "[] "
+  }
+ ],
+ "sure_sn": 42.0
+}

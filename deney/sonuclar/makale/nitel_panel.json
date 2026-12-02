@@ -1,0 +1,568 @@
+{
+ "secim_kurali_surumu": "nitel-panel-olcut-v1 (2026-10-18, kosumdan once)",
+ "olcut": {
+  "A": "Iz geri beslemesiyle onarim: H04'un ilk pasi gorunur testte kaldi, degersiz (yalniz traceback) mesajdan sonra gizli testi gecti; ayni seed'de T08@6 kaldi; tek-pas 5 seed'in en az 4'unde kaciriyor. Siralama: 5-seed (H04 - T08@6) gizli-pass farki azalan, sonra (H04 - tek-pas), sonra task_id.",
+  "B": "Deger satiriyla onarim: A ile ayni, ama onaran denemeden onceki mesaj uretilen/beklenen deger satirini tasiyor. Ayni siralama.",
+  "C": "Kor nokta: tek-pas kodu gorunur testi geciyor ama gizli testte kaliyor, dongu hic devreye girmiyor. Siralama: bu durumun goruldugu seed sayisi azalan, sonra task_id; T08 sonucuna gore suzme yok.",
+  "D": "Dongu girdi ama onaramadi: H04'un ilk pasi gorunur-fail, nihai kod gizli-fail. Siralama: bu durumun goruldugu seed sayisi azalan, sonra task_id; T08 sonucuna gore suzme yok.",
+  "ortak": "Ortak tabanlar: uc kolun kodu bos degil; tek-pasin gizli hatasi assertion ya da runtime (cokme degil); gorunur testi olan 129 problem; once seed 0, aday yoksa sirayla 1-4."
+ },
+ "paneller": [
+  {
+   "tip": "A",
+   "olcut": "Iz geri beslemesiyle onarim: H04'un ilk pasi gorunur testte kaldi, degersiz (yalniz traceback) mesajdan sonra gizli testi gecti; ayni seed'de T08@6 kaldi; tek-pas 5 seed'in en az 4'unde kaciriyor. Siralama: 5-seed (H04 - T08@6) gizli-pass farki azalan, sonra (H04 - tek-pas), sonra task_id.",
+   "task_id": "HumanEval/77",
+   "seed": 2,
+   "aday_sayisi": 1,
+   "ilk_bes_aday": [
+    "HumanEval/77"
+   ],
+   "siralama_anahtari": {
+    "h04_gizli_pass_5seed": 5,
+    "baseline_gizli_pass_5seed": 0,
+    "t08_gizli_pass_5seed": 0,
+    "dongu_giren_seed": 5,
+    "kor_nokta_seed": 0,
+    "dongu_basarisiz_seed": 0
+   },
+   "problem": {
+    "entry_point": "iscube",
+    "prompt_kisa": "def iscube(a):\n    '''\n    Write a function that takes an integer a and returns True \n    if this ingeger is a cube of some integer number.\n    Note: you may assume the input is always valid.\n    Examples:\n    iscube(1) ==> True\n    iscube(2) ==> False",
+    "gorunur_testler": [
+     "assert iscube(1) == True",
+     "assert iscube(2) == False",
+     "assert iscube(-1) == True",
+     "assert iscube(64) == True",
+     "assert iscube(0) == True",
+     "assert iscube(180) == False"
+    ],
+    "gorunur_test_sayisi": 6
+   },
+   "h04": {
+    "n_cagri": 2,
+    "nihai_gizli_sinif": "pass",
+    "nihai_gizli_hata_turu": null,
+    "nihai_gizli_gecti": true,
+    "nihai_gorunur_gecti": true,
+    "onaran_deneme": 1,
+    "denemeler": [
+     {
+      "r": 0,
+      "kod_kisa": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a",
+      "kod_tam": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a\n",
+      "kod_hash": "a6480adeb2dfb6de",
+      "gorunur_sinif": "runtime_error",
+      "gorunur_hata_turu": "TypeError",
+      "gizli_sinif": "runtime_error",
+      "gizli_gecti": false,
+      "token_girdi": 221,
+      "token_cikti": 45
+     },
+     {
+      "r": 1,
+      "kod_kisa": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = math.isqrt(abs(a)) ** 3\n    if root == abs(a):\n        return True\n    # Binary search for cube root\n    low = -abs(a)\n    high = abs(a)\n    while low <= high:\n        mid = (low + high) // 2\n        cube = mid ** 3\n        if cube == a:\n            return True\n        elif cube < a:\n            low = mid + 1\n# ... (3 satir kisaltildi)",
+      "kod_tam": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = math.isqrt(abs(a)) ** 3\n    if root == abs(a):\n        return True\n    # Binary search for cube root\n    low = -abs(a)\n    high = abs(a)\n    while low <= high:\n        mid = (low + high) // 2\n        cube = mid ** 3\n        if cube == a:\n            return True\n        elif cube < a:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return False\n",
+      "kod_hash": "1ad619ea1ac5d85f",
+      "gorunur_sinif": "pass",
+      "gorunur_hata_turu": null,
+      "gizli_sinif": "pass",
+      "gizli_gecti": true,
+      "token_girdi": 400,
+      "token_cikti": 135
+     }
+    ],
+    "mesajlar": [
+     {
+      "tur": 1,
+      "gorunur_sinif": "runtime_error",
+      "gorunur_hata_turu": "TypeError",
+      "deger_eklendi": false,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test2>\", line 1, in <module>\n    assert iscube(-1) == True\n  File \"<cozum>\", line 21, in iscube\n    root = round(a ** (1/3))\nTypeError: type complex doesn't define __round__ method\n```",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test2>\", line 1, in <module>\n    assert iscube(-1) == True\n  File \"<cozum>\", line 21, in iscube\n    root = round(a ** (1/3))\nTypeError: type complex doesn't define __round__ method\n```\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `iscube` with exactly the given name and signature). Do not include test cases or explanations."
+     }
+    ],
+    "ilk_kod_baseline_ile_ayni": true
+   },
+   "baseline": {
+    "kod_kisa": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a",
+    "kod_tam": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a\n",
+    "gorunur_gecti": false,
+    "gorunur_sinif": "runtime_error",
+    "gizli_sinif": "runtime_error",
+    "hata_turu": "TypeError",
+    "hata_mesaji_kisa": "type complex doesn't define __round__ method"
+   },
+   "t08": {
+    "n_cagri": 6,
+    "kod_kisa": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a",
+    "kod_tam": "import math\n\ndef iscube(a):\n    if a == 0:\n        return True\n    root = round(a ** (1/3))\n    return root ** 3 == a\n",
+    "gorunur_gecti": false,
+    "gizli_sinif": "runtime_error",
+    "hata_turu": "TypeError",
+    "gorunur_gecen_ornek": 0,
+    "farkli_kod": 3,
+    "ornek_gizli_sinif": [
+     "runtime_error",
+     "runtime_error",
+     "runtime_error",
+     "runtime_error",
+     "runtime_error",
+     "runtime_error"
+    ]
+   },
+   "kaynak_kosumlar": {
+    "H04": "20261018-185904_K5-H04_repl_k5_deger_s2",
+    "baseline": "20261018-184601_K5-baseline_s2",
+    "T08": "20261018-190741_K5-baseline_resample6_T08_s2"
+   }
+  },
+  {
+   "tip": "B",
+   "olcut": "Deger satiriyla onarim: A ile ayni, ama onaran denemeden onceki mesaj uretilen/beklenen deger satirini tasiyor. Ayni siralama.",
+   "task_id": "HumanEval/102",
+   "seed": 0,
+   "aday_sayisi": 3,
+   "ilk_bes_aday": [
+    "HumanEval/102",
+    "HumanEval/121",
+    "HumanEval/127"
+   ],
+   "siralama_anahtari": {
+    "h04_gizli_pass_5seed": 4,
+    "baseline_gizli_pass_5seed": 0,
+    "t08_gizli_pass_5seed": 0,
+    "dongu_giren_seed": 5,
+    "kor_nokta_seed": 0,
+    "dongu_basarisiz_seed": 1
+   },
+   "problem": {
+    "entry_point": "choose_num",
+    "prompt_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If \n    there's no such number, then the function should return -1.\n    For example:\n    choose_num(12, 15) = 14\n    choose_num(13, 12) = -1\n    \"\"\"",
+    "gorunur_testler": [
+     "assert choose_num(12, 15) == 14",
+     "assert choose_num(13, 12) == -1"
+    ],
+    "gorunur_test_sayisi": 2
+   },
+   "h04": {
+    "n_cagri": 5,
+    "nihai_gizli_sinif": "pass",
+    "nihai_gizli_hata_turu": null,
+    "nihai_gizli_gecti": true,
+    "nihai_gorunur_gecti": true,
+    "onaran_deneme": 4,
+    "denemeler": [
+     {
+      "r": 0,
+      "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start\n    if largest_even >= start:\n        return largest_even\n    else:\n        return -1",
+      "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start\n    if largest_even >= start:\n        return largest_even\n    else:\n        return -1\n",
+      "kod_hash": "156bd73834ad24a2",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 194,
+      "token_cikti": 143
+     },
+     {
+      "r": 1,
+      "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start and within the original range\n    if largest_even >= start and largest_even <= end:\n        return largest_even\n    else:\n        return -1",
+      "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start and within the original range\n    if largest_even >= start and largest_even <= end:\n        return largest_even\n    else:\n        return -1\n",
+      "kod_hash": "059a680ce6a8476c",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 484,
+      "token_cikti": 154
+     },
+     {
+      "r": 2,
+      "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number in the range [start, end]\n    if start > end:\n        return -1\n\n    # Adjust start to the nearest even number if it's odd\n    if start % 2 != 0:\n        start += 1\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n# ... (6 satir kisaltildi)",
+      "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number in the range [start, end]\n    if start > end:\n        return -1\n\n    # Adjust start to the nearest even number if it's odd\n    if start % 2 != 0:\n        start += 1\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start\n    if largest_even >= start:\n        return largest_even\n    else:\n        return -1\n",
+      "kod_hash": "5275130ef3d8c2ed",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 785,
+      "token_cikti": 199
+     },
+     {
+      "r": 3,
+      "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # If the range is invalid (start > end) or no even numbers exist\n    if start > end or (end - start) < 1:\n        return -1\n\n    # Find the largest even number in the range\n    if end % 2 == 0:\n        return end\n    else:\n        return end - 1 if (end - 1) >= start else -1",
+      "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # If the range is invalid (start > end) or no even numbers exist\n    if start > end or (end - start) < 1:\n        return -1\n\n    # Find the largest even number in the range\n    if end % 2 == 0:\n        return end\n    else:\n        return end - 1 if (end - 1) >= start else -1\n",
+      "kod_hash": "3b32b227c8a89784",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 1131,
+      "token_cikti": 164
+     },
+     {
+      "r": 4,
+      "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    if x > y:\n        return -1\n\n    # Find the largest even number <= y\n    largest_even = y if y % 2 == 0 else y - 1\n\n    # Check if this even number is >= x\n    if largest_even >= x:\n        return largest_even\n    else:\n        return -1",
+      "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    if x > y:\n        return -1\n\n    # Find the largest even number <= y\n    largest_even = y if y % 2 == 0 else y - 1\n\n    # Check if this even number is >= x\n    if largest_even >= x:\n        return largest_even\n    else:\n        return -1\n",
+      "kod_hash": "4a66983918c7a29a",
+      "gorunur_sinif": "pass",
+      "gorunur_hata_turu": null,
+      "gizli_sinif": "pass",
+      "gizli_gecti": true,
+      "token_girdi": 1442,
+      "token_cikti": 137
+     }
+    ],
+    "mesajlar": [
+     {
+      "tur": 1,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `choose_num` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 2,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `choose_num` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 3,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `choose_num` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 4,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test1>\", line 1, in <module>\n    assert choose_num(13, 12) == -1\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     choose_num(13, 12)\n  returned: 12 (type: int)\n  expected: -1 (type: int)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `choose_num` with exactly the given name and signature). Do not include test cases or explanations."
+     }
+    ],
+    "ilk_kod_baseline_ile_ayni": true
+   },
+   "baseline": {
+    "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start\n    if largest_even >= start:\n        return largest_even\n    else:\n        return -1",
+    "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # Check if the largest even number is >= start\n    if largest_even >= start:\n        return largest_even\n    else:\n        return -1\n",
+    "gorunur_gecti": false,
+    "gorunur_sinif": "assertion_fail",
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "hata_mesaji_kisa": ""
+   },
+   "t08": {
+    "n_cagri": 6,
+    "kod_kisa": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # If the largest even number is >= start, return it; else return -1\n    return largest_even if largest_even >= start else -1",
+    "kod_tam": "def choose_num(x, y):\n    \"\"\"This function takes two positive numbers x and y and returns the\n    biggest even integer number that is in the range [x, y] inclusive. If\n    there's no such number, then the function should return -1.\n    \"\"\"\n    start = min(x, y)\n    end = max(x, y)\n\n    # Find the largest even number <= end\n    largest_even = end if end % 2 == 0 else end - 1\n\n    # If the largest even number is >= start, return it; else return -1\n    return largest_even if largest_even >= start else -1\n",
+    "gorunur_gecti": false,
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "gorunur_gecen_ornek": 0,
+    "farkli_kod": 5,
+    "ornek_gizli_sinif": [
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail"
+    ]
+   },
+   "kaynak_kosumlar": {
+    "H04": "20261018-185737_K5-H04_repl_k5_deger_s0",
+    "baseline": "20261018-184348_K5-baseline_s0",
+    "T08": "20261018-190410_K5-baseline_resample6_T08_s0"
+   }
+  },
+  {
+   "tip": "C",
+   "olcut": "Kor nokta: tek-pas kodu gorunur testi geciyor ama gizli testte kaliyor, dongu hic devreye girmiyor. Siralama: bu durumun goruldugu seed sayisi azalan, sonra task_id; T08 sonucuna gore suzme yok.",
+   "task_id": "HumanEval/65",
+   "seed": 0,
+   "aday_sayisi": 9,
+   "ilk_bes_aday": [
+    "HumanEval/65",
+    "HumanEval/75",
+    "HumanEval/101",
+    "HumanEval/132",
+    "HumanEval/100"
+   ],
+   "siralama_anahtari": {
+    "h04_gizli_pass_5seed": 0,
+    "baseline_gizli_pass_5seed": 0,
+    "t08_gizli_pass_5seed": 0,
+    "dongu_giren_seed": 0,
+    "kor_nokta_seed": 5,
+    "dongu_basarisiz_seed": 0
+   },
+   "problem": {
+    "entry_point": "circular_shift",
+    "prompt_kisa": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"",
+    "gorunur_testler": [
+     "assert circular_shift(12, 1) == \"21\"",
+     "assert circular_shift(12, 2) == \"12\""
+    ],
+    "gorunur_test_sayisi": 2
+   },
+   "h04": {
+    "n_cagri": 1,
+    "nihai_gizli_sinif": "assertion_fail",
+    "nihai_gizli_hata_turu": "AssertionError",
+    "nihai_gizli_gecti": false,
+    "nihai_gorunur_gecti": true,
+    "onaran_deneme": null,
+    "denemeler": [
+     {
+      "r": 0,
+      "kod_kisa": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    if n == 0:\n        return \"\"\n    shift = shift % n\n    if shift == 0:\n        return s\n    return s[-shift:] + s[:-shift]",
+      "kod_tam": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    if n == 0:\n        return \"\"\n    shift = shift % n\n    if shift == 0:\n        return s\n    return s[-shift:] + s[:-shift]\n",
+      "kod_hash": "8684fb762422e611",
+      "gorunur_sinif": "pass",
+      "gorunur_hata_turu": null,
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 181,
+      "token_cikti": 137
+     }
+    ],
+    "mesajlar": [],
+    "ilk_kod_baseline_ile_ayni": true
+   },
+   "baseline": {
+    "kod_kisa": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    if n == 0:\n        return \"\"\n    shift = shift % n\n    if shift == 0:\n        return s\n    return s[-shift:] + s[:-shift]",
+    "kod_tam": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    if n == 0:\n        return \"\"\n    shift = shift % n\n    if shift == 0:\n        return s\n    return s[-shift:] + s[:-shift]\n",
+    "gorunur_gecti": true,
+    "gorunur_sinif": "pass",
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "hata_mesaji_kisa": ""
+   },
+   "t08": {
+    "n_cagri": 1,
+    "kod_kisa": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    shift = shift % n if n != 0 else 0\n    return s[-shift:] + s[:-shift] if shift != 0 else s[::-1] if shift > n else s[-shift:] + s[:-shift]",
+    "kod_tam": "def circular_shift(x, shift):\n    \"\"\"Circular shift the digits of the integer x, shift the digits right by shift\n    and return the result as a string.\n    If shift > number of digits, return digits reversed.\n    >>> circular_shift(12, 1)\n    \"21\"\n    >>> circular_shift(12, 2)\n    \"12\"\n    \"\"\"\n    s = str(x)\n    n = len(s)\n    shift = shift % n if n != 0 else 0\n    return s[-shift:] + s[:-shift] if shift != 0 else s[::-1] if shift > n else s[-shift:] + s[:-shift]\n",
+    "gorunur_gecti": true,
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "gorunur_gecen_ornek": 1,
+    "farkli_kod": 1,
+    "ornek_gizli_sinif": [
+     "assertion_fail"
+    ]
+   },
+   "kaynak_kosumlar": {
+    "H04": "20261018-185737_K5-H04_repl_k5_deger_s0",
+    "baseline": "20261018-184348_K5-baseline_s0",
+    "T08": "20261018-190410_K5-baseline_resample6_T08_s0"
+   }
+  },
+  {
+   "tip": "D",
+   "olcut": "Dongu girdi ama onaramadi: H04'un ilk pasi gorunur-fail, nihai kod gizli-fail. Siralama: bu durumun goruldugu seed sayisi azalan, sonra task_id; T08 sonucuna gore suzme yok.",
+   "task_id": "HumanEval/54",
+   "seed": 0,
+   "aday_sayisi": 2,
+   "ilk_bes_aday": [
+    "HumanEval/54",
+    "HumanEval/93"
+   ],
+   "siralama_anahtari": {
+    "h04_gizli_pass_5seed": 0,
+    "baseline_gizli_pass_5seed": 0,
+    "t08_gizli_pass_5seed": 0,
+    "dongu_giren_seed": 5,
+    "kor_nokta_seed": 0,
+    "dongu_basarisiz_seed": 5
+   },
+   "problem": {
+    "entry_point": "same_chars",
+    "prompt_kisa": "def same_chars(s0: str, s1: str):\n    \"\"\"\n    Check if two words have the same characters.\n    >>> same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n    True\n    >>> same_chars('abcd', 'dddddddabc')\n    True\n    >>> same_chars('dddddddabc', 'abcd')",
+    "gorunur_testler": [
+     "assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True",
+     "assert same_chars('abcd', 'dddddddabc') == True",
+     "assert same_chars('dddddddabc', 'abcd') == True",
+     "assert same_chars('eabcd', 'dddddddabc') == False",
+     "assert same_chars('abcd', 'dddddddabce') == False",
+     "assert same_chars('eabcdzzzz', 'dddzzzzzzzddddabc') == False"
+    ],
+    "gorunur_test_sayisi": 6
+   },
+   "h04": {
+    "n_cagri": 6,
+    "nihai_gizli_sinif": "assertion_fail",
+    "nihai_gizli_hata_turu": "AssertionError",
+    "nihai_gizli_gecti": false,
+    "nihai_gorunur_gecti": false,
+    "onaran_deneme": null,
+    "denemeler": [
+     {
+      "r": 0,
+      "kod_kisa": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    char_count = defaultdict(int)\n\n    for char in s0:\n        char_count[char] += 1\n\n    for char in s1:\n        if char_count[char] == 0:\n            return False\n        char_count[char] -= 1\n# ... (2 satir kisaltildi)",
+      "kod_tam": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    char_count = defaultdict(int)\n\n    for char in s0:\n        char_count[char] += 1\n\n    for char in s1:\n        if char_count[char] == 0:\n            return False\n        char_count[char] -= 1\n\n    return True\n",
+      "kod_hash": "75a947f9b84e3be4",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 252,
+      "token_cikti": 118
+     },
+     {
+      "r": 1,
+      "kod_kisa": "from collections import Counter\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    return Counter(s0) == Counter(s1)",
+      "kod_tam": "from collections import Counter\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    return Counter(s0) == Counter(s1)\n",
+      "kod_hash": "fec444f11948844f",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 534,
+      "token_cikti": 52
+     },
+     {
+      "r": 2,
+      "kod_kisa": "def same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    return sorted(s0) == sorted(s1)",
+      "kod_tam": "def same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    return sorted(s0) == sorted(s1)\n",
+      "kod_hash": "afa31032c89feddd",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 750,
+      "token_cikti": 62
+     },
+     {
+      "r": 3,
+      "kod_kisa": "from collections import Counter\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    return Counter(s0) == Counter(s1)",
+      "kod_tam": "from collections import Counter\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    return Counter(s0) == Counter(s1)\n",
+      "kod_hash": "fec444f11948844f",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 976,
+      "token_cikti": 52
+     },
+     {
+      "r": 4,
+      "kod_kisa": "def same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters (case-sensitive, considering multiplicity).\n    \"\"\"\n    return sorted(s0) == sorted(s1)",
+      "kod_tam": "def same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters (case-sensitive, considering multiplicity).\n    \"\"\"\n    return sorted(s0) == sorted(s1)\n",
+      "kod_hash": "7560eda606e07682",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 1192,
+      "token_cikti": 53
+     },
+     {
+      "r": 5,
+      "kod_kisa": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters with the same frequencies.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    count = defaultdict(int)\n    for char in s0:\n        count[char] += 1\n\n    for char in s1:\n        if count[char] == 0:\n            return False\n        count[char] -= 1\n\n# ... (1 satir kisaltildi)",
+      "kod_tam": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters with the same frequencies.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    count = defaultdict(int)\n    for char in s0:\n        count[char] += 1\n\n    for char in s1:\n        if count[char] == 0:\n            return False\n        count[char] -= 1\n\n    return True\n",
+      "kod_hash": "627c5b48f06bf70c",
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "gizli_sinif": "assertion_fail",
+      "gizli_gecti": false,
+      "token_girdi": 1409,
+      "token_cikti": 118
+     }
+    ],
+    "mesajlar": [
+     {
+      "tur": 1,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `same_chars` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 2,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `same_chars` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 3,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `same_chars` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 4,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `same_chars` with exactly the given name and signature). Do not include test cases or explanations."
+     },
+     {
+      "tur": 5,
+      "gorunur_sinif": "assertion_fail",
+      "gorunur_hata_turu": "AssertionError",
+      "deger_eklendi": true,
+      "sizinti": 0,
+      "cekirdek": "```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)",
+      "mesaj_tam": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc') == True\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     same_chars('eabcdzzzz', 'dddzzzzzzzddeddabc')\n  returned: False (type: bool)\n  expected: True (type: bool)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `same_chars` with exactly the given name and signature). Do not include test cases or explanations."
+     }
+    ],
+    "ilk_kod_baseline_ile_ayni": true
+   },
+   "baseline": {
+    "kod_kisa": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    char_count = defaultdict(int)\n\n    for char in s0:\n        char_count[char] += 1\n\n    for char in s1:\n        if char_count[char] == 0:\n            return False\n        char_count[char] -= 1\n# ... (2 satir kisaltildi)",
+    "kod_tam": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    char_count = defaultdict(int)\n\n    for char in s0:\n        char_count[char] += 1\n\n    for char in s1:\n        if char_count[char] == 0:\n            return False\n        char_count[char] -= 1\n\n    return True\n",
+    "gorunur_gecti": false,
+    "gorunur_sinif": "assertion_fail",
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "hata_mesaji_kisa": ""
+   },
+   "t08": {
+    "n_cagri": 6,
+    "kod_kisa": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    count = defaultdict(int)\n    for char in s0:\n        count[char] += 1\n    for char in s1:\n        count[char] -= 1\n        if count[char] < 0:\n            return False\n    return True",
+    "kod_tam": "from collections import defaultdict\n\ndef same_chars(s0: str, s1: str) -> bool:\n    \"\"\"\n    Check if two words have the same characters.\n    \"\"\"\n    if len(s0) != len(s1):\n        return False\n\n    count = defaultdict(int)\n    for char in s0:\n        count[char] += 1\n    for char in s1:\n        count[char] -= 1\n        if count[char] < 0:\n            return False\n    return True\n",
+    "gorunur_gecti": false,
+    "gizli_sinif": "assertion_fail",
+    "hata_turu": "AssertionError",
+    "gorunur_gecen_ornek": 0,
+    "farkli_kod": 4,
+    "ornek_gizli_sinif": [
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail",
+     "assertion_fail"
+    ]
+   },
+   "kaynak_kosumlar": {
+    "H04": "20261018-185737_K5-H04_repl_k5_deger_s0",
+    "baseline": "20261018-184348_K5-baseline_s0",
+    "T08": "20261018-190410_K5-baseline_resample6_T08_s0"
+   }
+  }
+ ],
+ "not": "HumanEval test kosumlarindan (bir kez acilan kilit) yalniz OKUMA; yeniden kosum yok. Gizli testin (check) kaynak kodu panele konmaz; yalniz gizli sinif/hata turu ve kisa hata mesaji (<=200 kr). Modele giden geri besleme mesaji (mesaj_tam) yalniz gorunur testi tasir (sizinti sayaci 0)."
+}

@@ -1,0 +1,51 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; tur2 kuyruğu başlamadan önce, H04/H05 kart mtime'ından sonra). Kurallar hipotezler/SIRALAMA.md 'Tur 2' §T2.3'ten birebir; yalnız '<tur1-k H03_repl_k5-onucus ort ± 0.0005>' yer tutucusu dolduruldu: runs/20261017-010542_H03_repl_k5-onucus_s0 (0.866667), 20261017-010547_H03_repl_k5-onucus_s1 (0.85), 20261017-010641_H03_repl_k5-onucus_s2 (0.883333) val_pass1 ortalaması 0.8666667 → [0.866167, 0.867167]. Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0 (H04, H05, baseline-t2, H03-t2)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"}, {"tur": "min_kosum", "n": 4},
+      {"tur": "aralik", "varyant": "H03-t2-duman", "alt": 0.9995, "ust": 1.0,
+       "kaynak": "tur1-k H03_repl_k5-duman = 1.0 (leaderboard-vs-baseline_resample6 satır 8); önbellek determinizmi; --gecmis eklemesinin geriye uyumluluğu"},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_taze_maks_mesaj_sayisi", "alt": 4, "ust": 4}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2, bütün kollar", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "baseline-t2-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus ort 0.7777777 (runs/20261016-2127*_baseline-onucus_s0..s2; kuyruk/tur1-k.beklenti.json ile aynı); önbellek determinizmi"},
+      {"tur": "aralik", "varyant": "H03-t2-onucus", "alt": 0.866167, "ust": 0.867167,
+       "kaynak": "tur1-k H03_repl_k5-onucus s0-2 ort 0.8666667 = (0.866667+0.85+0.883333)/3 (runs/20261017-010542, -010547, -010641_H03_repl_k5-onucus_s0..s2; leaderboard ort 0.8667); önbellek determinizmi; çekirdek değişikliği sonrası regresyon"},
+      {"tur": "yon_vs", "varyant": "H04_repl_k5_deger-onucus", "referans": "baseline-t2-onucus", "beklenen": "+", "en_az": 0.0},
+      {"tur": "yon_vs", "varyant": "H05_repl_k5_taze-onucus", "referans": "baseline-t2-onucus", "beklenen": "+", "en_az": 0.0},
+      {"tur": "tavan", "varyant": "H04_repl_k5_deger-onucus", "referans": "baseline-t2-onucus", "en_cok": 0.149,
+       "kaynak": "r_tavan 0.55 x 0.2708; 1.5 x Arimbur 2026 8B MBPP-san oracle R4 r=0.36 (H03 ile aynı)"},
+      {"tur": "tavan", "varyant": "H05_repl_k5_taze-onucus", "referans": "baseline-t2-onucus", "en_cok": 0.149, "kaynak": "H04 ile aynı"},
+      {"tur": "tavan", "varyant": "H04_repl_k5_deger-onucus", "referans": "H03-t2-onucus", "en_cok": 0.04,
+       "kaynak": "H04 kartı: Self-Debugging Tab.2c MBPP UT−Simple max r=0.066 x 0.2708 = 1.8 pp, x ~2.2"},
+      {"tur": "tavan", "varyant": "H05_repl_k5_taze-onucus", "referans": "H03-t2-onucus", "en_cok": 0.04,
+       "kaynak": "H05 kartı: H03'ün tüm k2-5 katkısı vs H01 +3.35 pp (tahlil-tur1 §4); Adnan & Kuhn 2025 farklı müdahale, aktarılmaz"},
+      {"tur": "sure_orani", "referans": "H04_repl_k5_deger-onucus", "en_cok": 3.0},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.6},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.98, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_taze_maks_mesaj_sayisi", "alt": 4, "ust": 4}
+    ]},
+    "3": {"aciklama": "TAM 257 x s0-4 (H04, H05)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"}, {"tur": "kollar_farkli"}, {"tur": "min_kosum", "n": 10},
+      {"tur": "aralik", "varyant": "H04_repl_k5_deger", "alt": 0.729, "ust": 0.8426,
+       "kaynak": "alt: yapı gereği ≥ baseline (K3 0.72916); üst: M3b, resample6 0.7626 + 0.08 (H04 kartı; vs H03 +4 pp = 0.856'dan sıkı)"},
+      {"tur": "aralik", "varyant": "H05_repl_k5_taze", "alt": 0.729, "ust": 0.8426, "kaynak": "H04 ile aynı (H05 kartı)"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.4},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.99, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_taze_maks_mesaj_sayisi", "alt": 4, "ust": 4}
+    ]}
+  }
+}

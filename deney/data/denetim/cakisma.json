@@ -1,0 +1,482 @@
+{
+ "VAL_vs_TEST": {
+  "etiket": "MBPP-sanitized test (VAL) x HumanEval (TEST)",
+  "nA": 257,
+  "nB": 164,
+  "cift_sayisi": 42148,
+  "metin_normalize_hash_esit": 0,
+  "metin_hash_esit_ciftler": [],
+  "kod_anonim_token_hash_esit": 0,
+  "kod_hash_esit_ciftler": [],
+  "kod_ayristirilamayan": {
+   "A": 0,
+   "B": 0
+  },
+  "fonksiyon_adi_esit": 3,
+  "fonksiyon_adi_esit_ciftler": [
+   [
+    "MBPP/119",
+    "HumanEval/69",
+    "search"
+   ],
+   [
+    "MBPP/99",
+    "HumanEval/79",
+    "decimal_to_binary"
+   ],
+   [
+    "MBPP/309",
+    "HumanEval/120",
+    "maximum"
+   ]
+  ],
+  "metin_difflib_ge_0.8": 0,
+  "metin_difflib_ge_0.6": 0,
+  "metin_top10": [
+   [
+    0.4348,
+    "MBPP/439",
+    "HumanEval/28"
+   ],
+   [
+    0.4286,
+    "MBPP/89",
+    "HumanEval/24"
+   ],
+   [
+    0.4,
+    "MBPP/16",
+    "HumanEval/75"
+   ],
+   [
+    0.3934,
+    "MBPP/12",
+    "HumanEval/145"
+   ],
+   [
+    0.375,
+    "MBPP/123",
+    "HumanEval/60"
+   ],
+   [
+    0.3607,
+    "MBPP/16",
+    "HumanEval/82"
+   ],
+   [
+    0.3492,
+    "MBPP/256",
+    "HumanEval/82"
+   ],
+   [
+    0.3448,
+    "MBPP/295",
+    "HumanEval/14"
+   ],
+   [
+    0.3404,
+    "MBPP/230",
+    "HumanEval/50"
+   ],
+   [
+    0.3279,
+    "MBPP/230",
+    "HumanEval/82"
+   ]
+  ],
+  "kod_difflib_ge_0.9": 1,
+  "kod_difflib_ge_0.8": 8,
+  "kod_top10": [
+   [
+    0.9429,
+    "MBPP/389",
+    "HumanEval/55"
+   ],
+   [
+    0.8696,
+    "MBPP/260",
+    "HumanEval/55"
+   ],
+   [
+    0.8611,
+    "MBPP/425",
+    "HumanEval/98"
+   ],
+   [
+    0.8571,
+    "MBPP/477",
+    "HumanEval/27"
+   ],
+   [
+    0.8219,
+    "MBPP/109",
+    "HumanEval/98"
+   ],
+   [
+    0.8125,
+    "MBPP/14",
+    "HumanEval/45"
+   ],
+   [
+    0.807,
+    "MBPP/250",
+    "HumanEval/35"
+   ],
+   [
+    0.8,
+    "MBPP/460",
+    "HumanEval/42"
+   ],
+   [
+    0.7895,
+    "MBPP/300",
+    "HumanEval/139"
+   ],
+   [
+    0.7857,
+    "MBPP/77",
+    "HumanEval/138"
+   ]
+  ]
+ },
+ "MBPPdiger_vs_TEST": {
+  "etiket": "MBPP-sanitized prompt+train+validation (few-shot) x HumanEval (TEST)",
+  "nA": 170,
+  "nB": 164,
+  "cift_sayisi": 27880,
+  "metin_normalize_hash_esit": 0,
+  "metin_hash_esit_ciftler": [],
+  "kod_anonim_token_hash_esit": 0,
+  "kod_hash_esit_ciftler": [],
+  "kod_ayristirilamayan": {
+   "A": 0,
+   "B": 0
+  },
+  "fonksiyon_adi_esit": 2,
+  "fonksiyon_adi_esit_ciftler": [
+   [
+    "MBPP/626",
+    "HumanEval/45",
+    "triangle_area"
+   ],
+   [
+    "MBPP/626",
+    "HumanEval/71",
+    "triangle_area"
+   ]
+  ],
+  "metin_difflib_ge_0.8": 0,
+  "metin_difflib_ge_0.6": 0,
+  "metin_top10": [
+   [
+    0.4,
+    "MBPP/624",
+    "HumanEval/27"
+   ],
+   [
+    0.3158,
+    "MBPP/726",
+    "HumanEval/106"
+   ],
+   [
+    0.2581,
+    "MBPP/605",
+    "HumanEval/31"
+   ],
+   [
+    0.2258,
+    "MBPP/614",
+    "HumanEval/8"
+   ],
+   [
+    0.2143,
+    "MBPP/806",
+    "HumanEval/27"
+   ],
+   [
+    0.1684,
+    "MBPP/726",
+    "HumanEval/63"
+   ]
+  ],
+  "kod_difflib_ge_0.9": 0,
+  "kod_difflib_ge_0.8": 8,
+  "kod_top10": [
+   [
+    0.875,
+    "MBPP/565",
+    "HumanEval/42"
+   ],
+   [
+    0.8571,
+    "MBPP/624",
+    "HumanEval/27"
+   ],
+   [
+    0.8462,
+    "MBPP/792",
+    "HumanEval/23"
+   ],
+   [
+    0.8235,
+    "MBPP/565",
+    "HumanEval/30"
+   ],
+   [
+    0.8214,
+    "MBPP/809",
+    "HumanEval/152"
+   ],
+   [
+    0.8052,
+    "MBPP/802",
+    "HumanEval/48"
+   ],
+   [
+    0.8,
+    "MBPP/629",
+    "HumanEval/30"
+   ],
+   [
+    0.8,
+    "MBPP/565",
+    "HumanEval/100"
+   ],
+   [
+    0.7895,
+    "MBPP/605",
+    "HumanEval/31"
+   ],
+   [
+    0.7879,
+    "MBPP/755",
+    "HumanEval/90"
+   ]
+  ]
+ },
+ "MBPPdiger_vs_VAL": {
+  "etiket": "MBPP-sanitized prompt+train+validation x MBPP-sanitized test (VAL)",
+  "nA": 170,
+  "nB": 257,
+  "cift_sayisi": 43690,
+  "metin_normalize_hash_esit": 1,
+  "metin_hash_esit_ciftler": [
+   [
+    "MBPP/569",
+    "MBPP/104"
+   ]
+  ],
+  "kod_anonim_token_hash_esit": 20,
+  "kod_hash_esit_ciftler": [
+   [
+    "MBPP/608",
+    "MBPP/67"
+   ],
+   [
+    "MBPP/624",
+    "MBPP/477"
+   ],
+   [
+    "MBPP/732",
+    "MBPP/427"
+   ],
+   [
+    "MBPP/732",
+    "MBPP/451"
+   ],
+   [
+    "MBPP/732",
+    "MBPP/459"
+   ],
+   [
+    "MBPP/732",
+    "MBPP/478"
+   ],
+   [
+    "MBPP/736",
+    "MBPP/232"
+   ],
+   [
+    "MBPP/748",
+    "MBPP/427"
+   ],
+   [
+    "MBPP/748",
+    "MBPP/451"
+   ],
+   [
+    "MBPP/748",
+    "MBPP/459"
+   ],
+   [
+    "MBPP/748",
+    "MBPP/478"
+   ],
+   [
+    "MBPP/756",
+    "MBPP/16"
+   ],
+   [
+    "MBPP/756",
+    "MBPP/285"
+   ],
+   [
+    "MBPP/756",
+    "MBPP/434"
+   ],
+   [
+    "MBPP/756",
+    "MBPP/454"
+   ],
+   [
+    "MBPP/764",
+    "MBPP/461"
+   ],
+   [
+    "MBPP/800",
+    "MBPP/427"
+   ],
+   [
+    "MBPP/800",
+    "MBPP/451"
+   ],
+   [
+    "MBPP/800",
+    "MBPP/459"
+   ],
+   [
+    "MBPP/800",
+    "MBPP/478"
+   ]
+  ],
+  "kod_ayristirilamayan": {
+   "A": 0,
+   "B": 0
+  },
+  "fonksiyon_adi_esit": 1,
+  "fonksiyon_adi_esit_ciftler": [
+   [
+    "MBPP/569",
+    "MBPP/104",
+    "sort_sublists"
+   ]
+  ],
+  "metin_difflib_ge_0.8": 29,
+  "metin_difflib_ge_0.6": 1005,
+  "metin_top10": [
+   [
+    1.0,
+    "MBPP/569",
+    "MBPP/104"
+   ],
+   [
+    0.9655,
+    "MBPP/602",
+    "MBPP/395"
+   ],
+   [
+    0.9565,
+    "MBPP/574",
+    "MBPP/233"
+   ],
+   [
+    0.9286,
+    "MBPP/577",
+    "MBPP/435"
+   ],
+   [
+    0.9231,
+    "MBPP/598",
+    "MBPP/92"
+   ],
+   [
+    0.9167,
+    "MBPP/8",
+    "MBPP/447"
+   ],
+   [
+    0.9167,
+    "MBPP/562",
+    "MBPP/90"
+   ],
+   [
+    0.9091,
+    "MBPP/574",
+    "MBPP/85"
+   ],
+   [
+    0.8889,
+    "MBPP/641",
+    "MBPP/80"
+   ],
+   [
+    0.8889,
+    "MBPP/641",
+    "MBPP/59"
+   ]
+  ],
+  "kod_difflib_ge_0.9": 61,
+  "kod_difflib_ge_0.8": 230,
+  "kod_top10": [
+   [
+    1.0,
+    "MBPP/800",
+    "MBPP/478"
+   ],
+   [
+    1.0,
+    "MBPP/800",
+    "MBPP/459"
+   ],
+   [
+    1.0,
+    "MBPP/800",
+    "MBPP/451"
+   ],
+   [
+    1.0,
+    "MBPP/800",
+    "MBPP/427"
+   ],
+   [
+    1.0,
+    "MBPP/764",
+    "MBPP/461"
+   ],
+   [
+    1.0,
+    "MBPP/756",
+    "MBPP/454"
+   ],
+   [
+    1.0,
+    "MBPP/756",
+    "MBPP/434"
+   ],
+   [
+    1.0,
+    "MBPP/756",
+    "MBPP/285"
+   ],
+   [
+    1.0,
+    "MBPP/756",
+    "MBPP/16"
+   ],
+   [
+    1.0,
+    "MBPP/748",
+    "MBPP/478"
+   ]
+  ]
+ },
+ "mbpp_task_id_kesisim": {
+  "prompt&train": 0,
+  "prompt&validation": 0,
+  "prompt&test": 0,
+  "train&validation": 0,
+  "train&test": 0,
+  "validation&test": 0
+ },
+ "humaneval_task_id_tekil": true
+}

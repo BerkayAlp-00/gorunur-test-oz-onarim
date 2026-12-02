@@ -1,0 +1,63 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; tur3 kuyruğu yazılmadan ve başlamadan önce, H06 kart mtime'ından sonra). Kurallar hipotezler/SIRALAMA.md 'Tur 3' §T3.4'ten birebir (metin kopyası; yer tutucu yok). Sabit değerlerin ölçülmüş kaynağı doğrulandı: H04-t3-duman 1.0 = runs/20261018-151500_H04_repl_k5_deger-duman_s0 val_pass1 1.0 (10/10); H04-t3-onucus [0.882833, 0.883833] = runs/20261018-151521, -151554, -151609_H04_repl_k5_deger-onucus_s0..s2 val_pass1 0.9 / 0.866667 / 0.883333, ort 0.883333; baseline-t3-onucus [0.777278, 0.778278] = runs/20261016-212756, -212818, -212844_baseline-onucus_s0..s2 (0.8 / 0.783333 / 0.75, ort 0.777778; tur2 baseline-t2-onucus aynı). Aşama 3 alt 0.799 = H04 tam ort 0.838911 (runs/20261018-151746…-152537_H04_repl_k5_deger_s0..s4, 1078/1285) − 0.04. Ön-kayıt regresyonu (yürütücü, foreground, kuyruk dışı): varyantlar/_duman/tur3/H04reg_s0..s2 --limit 10, 0 canlı çağrı, tur-2 H04 ile problem/deneme/hash bit-bit aynı (yalnız sandbox sure_sn farklı). Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0 (H06, H04-t3, baseline-t3)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"}, {"tur": "min_kosum", "n": 3},
+      {"tur": "aralik", "varyant": "H04-t3-duman", "alt": 0.9995, "ust": 1.0,
+       "kaynak": "tur2 H04_repl_k5_deger-duman = 1.0 (sonuclar/beklenti-tur2-asama1.md satır 8); önbellek determinizmi; --elestirmen/--test-kaynagi eklemesinin geriye uyumluluğu"},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_geri_donus_ihlali", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_toplam_cagri_maks", "alt": 1, "ust": 6},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_tetiklenen", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_dongu_onbellek_disi_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2, bütün kollar", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "baseline-t3-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus ort 0.7777777 (kuyruk/tur1-k.beklenti.json ve tur2 ile aynı); önbellek determinizmi"},
+      {"tur": "aralik", "varyant": "H04-t3-onucus", "alt": 0.882833, "ust": 0.883833,
+       "kaynak": "tur2 H04_repl_k5_deger-onucus s0-2 = 0.9 / 0.8667 / 0.8833, ort 0.883333 (sonuclar/beklenti-tur2-asama2.md satır 8); önbellek determinizmi; çekirdek değişikliği sonrası regresyon"},
+      {"tur": "tavan", "varyant": "H06_repl_k5_deger_elestiri-onucus", "referans": "H04-t3-onucus", "en_cok": 0.05,
+       "kaynak": "H06 kartı: çıpa §4.M M4 tavanı, eleştirmen ek kazancı > +5 pp görülmemiş"},
+      {"tur": "tavan", "varyant": "H06_repl_k5_deger_elestiri-onucus", "referans": "baseline-t3-onucus", "en_cok": 0.149,
+       "kaynak": "r_tavan 0.55 x 0.2708 (H03/H04 ile aynı)"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 4.0},
+      {"tur": "ikincil_aralik", "metrik": "token_per_problem", "alt": 100, "ust": 3000},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.98, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_geri_donus_ihlali", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_toplam_cagri_maks", "alt": 1, "ust": 6},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_tetiklenen", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_ayristirilamadi_orani", "alt": 0.0, "ust": 0.20},
+      {"tur": "ikincil_aralik", "metrik": "val_dongu_onbellek_disi_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "3": {"aciklama": "TAM 257 x s0-4 (H06)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"}, {"tur": "min_kosum", "n": 5},
+      {"tur": "aralik", "varyant": "H06_repl_k5_deger_elestiri", "alt": 0.799, "ust": 0.878,
+       "kaynak": "H06 kartı: alt = H04 0.8389 - 0.04 (Δ < -4 pp → geri dönüş/seçim denetimi); üst = r_tavan 0.55 x 0.2708 + 0.72916 (M3b 0.8426 bu kolda dikkat, kural değil)"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 4.0},
+      {"tur": "ikincil_aralik", "metrik": "token_per_problem", "alt": 100, "ust": 3000},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.99, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_geri_donus_ihlali", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_toplam_cagri_maks", "alt": 1, "ust": 6},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_tetiklenen", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_elestiri_ayristirilamadi_orani", "alt": 0.0, "ust": 0.20},
+      {"tur": "ikincil_aralik", "metrik": "val_dongu_onbellek_disi_sayisi", "alt": 0, "ust": 0}
+    ]}
+  }
+}

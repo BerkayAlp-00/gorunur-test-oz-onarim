@@ -1,0 +1,168 @@
+{
+ "betik": "nitel_panel",
+ "kaldi": 0,
+ "toplam": 20,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "test problem sayisi",
+   "olculen": 164,
+   "beklenen": 164,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "k5-istatistik.json"
+  },
+  {
+   "kontrol": "H04 dongu giren problem-seed (164 icinde)",
+   "olculen": 54,
+   "beklenen": 54,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3 (54/820)"
+  },
+  {
+   "kontrol": "H04 dongu giren farkli problem",
+   "olculen": 17,
+   "beklenen": 17,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "her seed'de havuzda olanlar",
+   "olculen": "HumanEval/54,HumanEval/77,HumanEval/93,HumanEval/102,HumanEval/121,HumanEval/127",
+   "beklenen": "HumanEval/54,HumanEval/77,HumanEval/93,HumanEval/102,HumanEval/121,HumanEval/127",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "A HumanEval/77 s2: H04 ilk kod = baseline kodu",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1 (ilk pas = baseline)"
+  },
+  {
+   "kontrol": "A HumanEval/77 s2: mesaj sayisi = deneme sayisi - 1",
+   "olculen": 1,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "dongu_cekirdek.py:489-496"
+  },
+  {
+   "kontrol": "A HumanEval/77 s2: sizinti 0",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "A HumanEval/77 s2: onarilan nihai gizli-pass",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "olcut"
+  },
+  {
+   "kontrol": "B HumanEval/102 s0: H04 ilk kod = baseline kodu",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1 (ilk pas = baseline)"
+  },
+  {
+   "kontrol": "B HumanEval/102 s0: mesaj sayisi = deneme sayisi - 1",
+   "olculen": 4,
+   "beklenen": 4,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "dongu_cekirdek.py:489-496"
+  },
+  {
+   "kontrol": "B HumanEval/102 s0: sizinti 0",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "B HumanEval/102 s0: onarilan nihai gizli-pass",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "olcut"
+  },
+  {
+   "kontrol": "C HumanEval/65 s0: H04 ilk kod = baseline kodu",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1 (ilk pas = baseline)"
+  },
+  {
+   "kontrol": "C HumanEval/65 s0: mesaj sayisi = deneme sayisi - 1",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "dongu_cekirdek.py:489-496"
+  },
+  {
+   "kontrol": "C HumanEval/65 s0: sizinti 0",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "D HumanEval/54 s0: H04 ilk kod = baseline kodu",
+   "olculen": true,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1 (ilk pas = baseline)"
+  },
+  {
+   "kontrol": "D HumanEval/54 s0: mesaj sayisi = deneme sayisi - 1",
+   "olculen": 5,
+   "beklenen": 5,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "dongu_cekirdek.py:489-496"
+  },
+  {
+   "kontrol": "D HumanEval/54 s0: sizinti 0",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "panel sayisi (A-D, aday yok dahil)",
+   "olculen": 4,
+   "beklenen": 4,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "teklif"
+  },
+  {
+   "kontrol": "aday bulunan panel sayisi",
+   "olculen": 4,
+   "beklenen": 4,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "teklif"
+  }
+ ]
+}

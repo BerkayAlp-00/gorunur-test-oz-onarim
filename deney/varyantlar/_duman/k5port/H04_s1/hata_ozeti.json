@@ -1,0 +1,24 @@
+{
+  "gizli_son": {
+    "pass": 9,
+    "assertion_fail:AssertionError": 1
+  },
+  "gorunur_ilk": {
+    "pass": 9,
+    "assertion_fail:AssertionError": 1
+  },
+  "geri_besleme_gorunur_sinif": {
+    "assertion_fail": 5
+  },
+  "h02_prob_durum": {
+    "ok": 5
+  },
+  "cagri_sayisi_dagilimi": {
+    "1": 9,
+    "6": 1
+  },
+  "finish_reason": {
+    "stop": 11,
+    "length": 4
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; tur2-t08 kuyruğu ve K01 duman koşumu başlamadan önce, hipotezler/K01.md mtime'ından sonra). Kurallar hipotezler/SIRALAMA.md 'Tur 2' §T2.4 JSON bloğundan BİREBİR kopyalandı; o blokta yer tutucu yok, hiçbir değer doldurulmadı/değiştirilmedi. baseline-t2k-onucus aralığı [0.777278, 0.778278] SIRALAMA'da zaten sayısal; kaynağı runs/20261016-212756_baseline-onucus_s0 (0.8), 20261016-212818_baseline-onucus_s1 (0.783333), 20261016-212844_baseline-onucus_s2 (0.75) val_pass1 ortalaması 0.7777777 (kuyruk/tur1-k.beklenti.json ile aynı). Kural notları SIRALAMA §T2.4: val_ilk_pas_eslesme_orani kuralı yok, yerine val_ilk_pas_istek_eslesme_orani = 0 (T uygulandı kanıtı); sure_orani yok; yon_vs vs baseline yok. Onay kaydı: orkestrasyon_durumu.md 2026-10-18 'Tur 2 kapsamı (şef, yetki devri)'. Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"}, {"tur": "min_kosum", "n": 1},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_istek_eslesme_orani", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2 (T08 + baseline-t2k)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "baseline-t2k-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus ort 0.7777777 (kuyruk/tur1-k.beklenti.json ile aynı); önbellek determinizmi"},
+      {"tur": "aralik", "varyant": "baseline_resample6_T08-onucus", "alt": 0.70, "ust": 0.90,
+       "kaynak": "aynı 60 problemde baseline-onucus 0.778, resample6-onucus (T=0.2) 0.811; K01 beklentisi T08@6 r 0.13-0.30; 60 problem x 3 seed örnekleme SE ≈ 0.03"},
+      {"tur": "tavan", "varyant": "baseline_resample6_T08-onucus", "referans": "baseline-t2k-onucus", "en_cok": 0.122,
+       "kaynak": "K01 kartı: r_tavan 0.45 x 0.2708; 8B T=0.8 oracle pass@5 r=0.39 (Arimbur 2026), görünür filtre oracle'ın altında"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.8},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_istek_eslesme_orani", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "3": {"aciklama": "TAM 257 x s0-4", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"}, {"tur": "min_kosum", "n": 5},
+      {"tur": "aralik", "varyant": "baseline_resample6_T08", "alt": 0.729, "ust": 0.851,
+       "kaynak": "K01 kartı: alt = K3 baseline 0.72916 (6 filtreli T=0.8 örneği tek T=0.2 örneğinin altında kalamaz → örnekleme kusuru); üst = r 0.45 x 0.2708 + 0.729"},
+      {"tur": "ikincil_aralik", "metrik": "val_pass1_n1", "alt": 0.66, "ust": 0.755},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.6},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_istek_eslesme_orani", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0}
+    ]}
+  }
+}

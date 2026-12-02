@@ -1,0 +1,90 @@
+bolum,kategori,s0,s1,s2,s3,s4,ort,std,birim,not
+1_gizli_sinif,pass,0.7393,0.7237,0.7315,0.7276,0.7237,0.7292,0.0065,oran,
+1_gizli_sinif,assertion_fail,0.2218,0.2335,0.2218,0.2296,0.2335,0.2280,0.0059,oran,
+1_gizli_sinif,runtime_error,0.0350,0.0389,0.0389,0.0350,0.0389,0.0374,0.0021,oran,
+1_gizli_sinif,syntax_error,0.0000,0.0039,0.0000,0.0039,0.0000,0.0016,0.0021,oran,
+1_gizli_sinif,timeout,0.0039,0.0000,0.0078,0.0039,0.0039,0.0039,0.0028,oran,
+1_gizli_runtime_turu,runtime_error:IndexError,0.0039,0.0039,0.0000,0.0039,0.0039,0.0031,0.0017,oran,
+1_gizli_runtime_turu,runtime_error:NameError,0.0156,0.0156,0.0117,0.0156,0.0156,0.0148,0.0017,oran,
+1_gizli_runtime_turu,runtime_error:RecursionError,0.0000,0.0000,0.0000,0.0039,0.0000,0.0008,0.0017,oran,
+1_gizli_runtime_turu,runtime_error:TypeError,0.0156,0.0195,0.0233,0.0117,0.0195,0.0179,0.0044,oran,
+1_gizli_runtime_turu,runtime_error:ValueError,0.0000,0.0000,0.0039,0.0000,0.0000,0.0008,0.0017,oran,
+1_gizli_runtime_turu,NameError&entry_point_tanimsiz,0.0156,0.0156,0.0117,0.0156,0.0156,0.0148,0.0017,oran,model fonksiyonu başka adla tanımladı
+1b_gorunur_x_gizli,gorunur_pass&gizli_pass,0.7393,0.7237,0.7315,0.7276,0.7237,0.7292,0.0065,oran,
+1b_gorunur_x_gizli,gorunur_pass&gizli_fail (geri beslemenin GOREMEDIGI),0.0506,0.0661,0.0467,0.0545,0.0623,0.0560,0.0081,oran,
+1b_gorunur_x_gizli,gorunur_fail&gizli_fail (geri beslemenin GOREBILECEGI),0.2101,0.2101,0.2218,0.2179,0.2140,0.2148,0.0051,oran,
+1b_gorunur_x_gizli,gorunur_fail&gizli_pass (MBPP'de 0 olmali),0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+1b_gorunur_x_gizli,gorunur_fail payi / tum gizli_fail,0.8060,0.7606,0.8261,0.8000,0.7746,0.7935,0.0260,oran,görünür geri beslemenin erişebildiği hata payı
+1c_gorunur_fail_sinif,assertion_fail,0.1790,0.1751,0.1829,0.1829,0.1829,0.1805,0.0035,oran,görünür testte (geri beslemeye gidecek mesaj) sınıf
+1c_gorunur_fail_sinif,runtime_error,0.0272,0.0311,0.0350,0.0272,0.0311,0.0304,0.0033,oran,görünür testte (geri beslemeye gidecek mesaj) sınıf
+1c_gorunur_fail_sinif,syntax_error,0.0000,0.0039,0.0000,0.0039,0.0000,0.0016,0.0021,oran,görünür testte (geri beslemeye gidecek mesaj) sınıf
+1c_gorunur_fail_sinif,timeout,0.0039,0.0000,0.0039,0.0039,0.0000,0.0023,0.0021,oran,görünür testte (geri beslemeye gidecek mesaj) sınıf
+1d_gorunurpass_gizlifail_sinif,assertion_fail,0.0428,0.0584,0.0389,0.0467,0.0506,0.0475,0.0075,oran,
+1d_gorunurpass_gizlifail_sinif,runtime_error,0.0078,0.0078,0.0039,0.0078,0.0078,0.0070,0.0017,oran,
+1d_gorunurpass_gizlifail_sinif,syntax_error,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,oran,
+1d_gorunurpass_gizlifail_sinif,timeout,0.0000,0.0000,0.0039,0.0000,0.0039,0.0016,0.0021,oran,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=0,,,,,,55,,problem,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=1,,,,,,11,,problem,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=2,,,,,,5,,problem,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=3,,,,,,3,,problem,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=4,,,,,,8,,problem,
+2_seed_tutarlilik,gizli_gecen_seed_sayisi=5,,,,,,175,,problem,
+2_seed_tutarlilik,hep_kalan & en az 1 seed gorunur gecti,,,,,,16,,problem,5 örnekte de gizli kaldı ama görünür testi en az bir kez geçti: görünür geri besleme bu örneklerde sinyal vermez
+2_seed_tutarlilik,hep_kalan & gorunur hic gecmedi,,,,,,39,,problem,
+2_pass@k_oracle,pass@1,,,,,,0.7292,,oran,"Chen 2021 tarafsız, n=5 (oracle seçim: üst sınır)"
+2_pass@k_oracle,pass@2,,,,,,0.7533,,oran,"Chen 2021 tarafsız, n=5 (oracle seçim: üst sınır)"
+2_pass@k_oracle,pass@3,,,,,,0.7669,,oran,"Chen 2021 tarafsız, n=5 (oracle seçim: üst sınır)"
+2_pass@k_oracle,pass@4,,,,,,0.7774,,oran,"Chen 2021 tarafsız, n=5 (oracle seçim: üst sınır)"
+2_pass@k_oracle,pass@5,,,,,,0.7860,,oran,"Chen 2021 tarafsız, n=5 (oracle seçim: üst sınır)"
+2_resample_gorunur_filtre,butce_k=1 gizli_pass1,,,,,,0.7292,,oran,dağıtılabilir eşit-bütçe kolu (görünür testi geçen ilk örnek); 5! permütasyon beklentisi
+2_resample_gorunur_filtre,butce_k=1 ort_cagri/problem,,,,,,1.0000,,cagri,erken durma: görünür geçince örnekleme biter (döngüyle aynı uyarlamalı bütçe)
+2_resample_gorunur_filtre,butce_k=2 gizli_pass1,,,,,,0.7498,,oran,dağıtılabilir eşit-bütçe kolu (görünür testi geçen ilk örnek); 5! permütasyon beklentisi
+2_resample_gorunur_filtre,butce_k=2 ort_cagri/problem,,,,,,1.2148,,cagri,erken durma: görünür geçince örnekleme biter (döngüyle aynı uyarlamalı bütçe)
+2_resample_gorunur_filtre,butce_k=3 gizli_pass1,,,,,,0.7593,,oran,dağıtılabilir eşit-bütçe kolu (görünür testi geçen ilk örnek); 5! permütasyon beklentisi
+2_resample_gorunur_filtre,butce_k=3 ort_cagri/problem,,,,,,1.3981,,cagri,erken durma: görünür geçince örnekleme biter (döngüyle aynı uyarlamalı bütçe)
+2_resample_gorunur_filtre,butce_k=4 gizli_pass1,,,,,,0.7655,,oran,dağıtılabilir eşit-bütçe kolu (görünür testi geçen ilk örnek); 5! permütasyon beklentisi
+2_resample_gorunur_filtre,butce_k=4 ort_cagri/problem,,,,,,1.5661,,cagri,erken durma: görünür geçince örnekleme biter (döngüyle aynı uyarlamalı bütçe)
+2_resample_gorunur_filtre,butce_k=5 gizli_pass1,,,,,,0.7702,,oran,dağıtılabilir eşit-bütçe kolu (görünür testi geçen ilk örnek); 5! permütasyon beklentisi
+2_resample_gorunur_filtre,butce_k=5 ort_cagri/problem,,,,,,1.7249,,cagri,erken durma: görünür geçince örnekleme biter (döngüyle aynı uyarlamalı bütçe)
+2_tavan,gorunur_tavan_tek_pas (1 - gorunurpass&gizlifail),0.9494,0.9339,0.9533,0.9455,0.9377,0.9440,0.0081,oran,kusursuz görünür-onarımın tek örnekten alabileceği en yüksek gizli pass@1
+2_tavan,filtre secim kaybi (k=5): pass@5 - filtre,,,,,,0.0158,,oran,görünürü geçen ama gizliyi kaçıran örneğin seçilmesi
+2_cesitlilik,tum: 5 seedde tek farkli kod payi (n=257),,,,,,0.4319,,oran,düşük çeşitlilik = resample tavanı düşük
+2_cesitlilik,tum: ort farkli kod sayisi,,,,,,2.1401,,kod,
+2_cesitlilik,hep_gecen: 5 seedde tek farkli kod payi (n=175),,,,,,0.5486,,oran,düşük çeşitlilik = resample tavanı düşük
+2_cesitlilik,hep_gecen: ort farkli kod sayisi,,,,,,1.7200,,kod,
+2_cesitlilik,hep_kalan: 5 seedde tek farkli kod payi (n=55),,,,,,0.2727,,oran,düşük çeşitlilik = resample tavanı düşük
+2_cesitlilik,hep_kalan: ort farkli kod sayisi,,,,,,2.7455,,kod,
+2_cesitlilik,bazen: 5 seedde tek farkli kod payi (n=27),,,,,,0.0000,,oran,düşük çeşitlilik = resample tavanı düşük
+2_cesitlilik,bazen: ort farkli kod sayisi,,,,,,3.6296,,kod,
+1c_gorunur_fail_sinif,assertion: hata_mesaji bos payi,,,,,,1.0000,,oran,geri besleme yalnız assert satırını (girdi+beklenen) taşır; üretilen değer yok
+4_maliyet,finish_reason=error (5 seed toplam),,,,,,2,,ornek,
+4_maliyet,finish_reason=length (5 seed toplam),,,,,,1,,ornek,
+4_maliyet,finish_reason=stop (5 seed toplam),,,,,,1282,,ornek,
+2b_bazen_gecen,problem sayisi,,,,,,27,,problem,
+2b_bazen_gecen,basarisiz ornek icinde gorunur_fail payi,,,,,,0.7671,,oran,bazen-geçenlerde başarısız örneklerin görünür testle yakalanan payı
+2b_bazen_gecen,basarisiz ornek icinde gorunur_pass payi,,,,,,0.2329,,oran,
+2c_assertion_kismi,assertion_fail ort. gecen gizli test orani,0.2339,0.2333,0.2281,0.2260,0.2222,0.2287,0.0050,oran,
+2c_assertion_kismi,assertion_fail & hic gizli test gecmeyen payi,0.5439,0.5333,0.5263,0.5254,0.5500,0.5358,0.0108,oran,
+2d_prompt_uzunluk,tersil1 [39-69 kar] pass1,0.7529,0.7294,0.7176,0.7412,0.7412,0.7365,0.0134,oran,
+2d_prompt_uzunluk,tersil2 [69-91 kar] pass1,0.7209,0.7326,0.7442,0.7093,0.7209,0.7256,0.0133,oran,
+2d_prompt_uzunluk,tersil3 [91-252 kar] pass1,0.7442,0.7093,0.7326,0.7326,0.7093,0.7256,0.0156,oran,
+2d_gizli_test_sayisi,test_list=3 (n=253) pass1,0.7391,0.7233,0.7273,0.7273,0.7233,0.7281,0.0065,oran,
+2d_gizli_test_sayisi,test_list=4 (n=3) pass1,0.6667,0.6667,1.0000,0.6667,0.6667,0.7333,0.1491,oran,
+2d_gizli_test_sayisi,test_list=5 (n=1) pass1,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,oran,
+2d_test_imports,test_imports dolu (n=13) pass1,0.6154,0.5385,0.5385,0.5385,0.5385,0.5538,0.0344,oran,
+3_hep_kalan_nitel,isim_imza_arguman,,,,,,7,,problem,görünür hiç geçmeyen=5; MBPP/59 MBPP/115 MBPP/126 MBPP/233 MBPP/279 MBPP/228 MBPP/286
+3_hep_kalan_nitel,veri_seti_kusuru (test/canonical ifadeyle celisir),,,,,,11,,problem,görünür hiç geçmeyen=9; MBPP/102 MBPP/411 MBPP/143 MBPP/229 MBPP/248 MBPP/260 MBPP/430 MBPP/438 MBPP/443 MBPP/461 MBPP/468
+3_hep_kalan_nitel,belirtilmemis_konvansiyon (test gizli kural tasir),,,,,,16,,problem,görünür hiç geçmeyen=11; MBPP/83 MBPP/87 MBPP/124 MBPP/235 MBPP/237 MBPP/264 MBPP/295 MBPP/304 MBPP/306 MBPP/310 MBPP/400 MBPP/431 MBPP/434 MBPP/442 MBPP/444 MBPP/462
+3_hep_kalan_nitel,spesifikasyonu_yanlis_okuma (ifade acik),,,,,,9,,problem,görünür hiç geçmeyen=8; MBPP/79 MBPP/108 MBPP/137 MBPP/138 MBPP/247 MBPP/255 MBPP/415 MBPP/417 MBPP/450
+3_hep_kalan_nitel,algoritma_alan_bilgisi,,,,,,10,,problem,görünür hiç geçmeyen=6; MBPP/77 MBPP/84 MBPP/103 MBPP/125 MBPP/245 MBPP/251 MBPP/268 MBPP/300 MBPP/311 MBPP/448
+3_hep_kalan_nitel,gizli_kenar_durum,,,,,,2,,problem,görünür hiç geçmeyen=0; MBPP/398 MBPP/407
+4_maliyet,token_per_problem,209.4000,207.4700,213.6900,210.2000,210.0100,210.1540,2.2527,ham,
+4_maliyet,sn_per_problem,0.3272,0.3273,0.3220,0.4092,0.4093,0.3590,0.0459,ham,
+4_maliyet,ort_api_gecikme_sn,0.9060,1.1970,1.0440,1.1790,1.1170,1.0886,0.1184,ham,
+4_maliyet,cagri_per_problem,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,ham,
+4_maliyet,toplam_token_girdi,38311,38311,38311,38311,38311,38311,0.0000,ham,
+4_maliyet,toplam_token_cikti,15506,15009,16607,15711,15662,15699,578.6463,ham,
+4_maliyet,egitim_sure_sn,84.1000,84.1000,82.7000,105.2000,105.2000,92.2600,11.8264,ham,
+4_maliyet,kesik_yanit_orani,0.0000,0.0000,0.0039,0.0000,0.0000,0.0008,0.0017,ham,
+4_maliyet,cikti_token_ort (pass),50.9789,49.1774,52.2606,47.7487,49.0269,49.8385,1.7770,token,
+4_maliyet,cikti_token_ort (fail),86.8657,82.5634,98.2899,96.8857,92.1549,91.3519,6.6477,token,

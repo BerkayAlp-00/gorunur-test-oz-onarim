@@ -1,0 +1,802 @@
+{
+  "kosumlar": {
+    "H04": [
+      "20261018-151746_H04_repl_k5_deger_s0",
+      "20261018-151956_H04_repl_k5_deger_s1",
+      "20261018-152058_H04_repl_k5_deger_s2",
+      "20261018-152314_H04_repl_k5_deger_s3",
+      "20261018-152537_H04_repl_k5_deger_s4"
+    ],
+    "H06": [
+      "20261018-171822_H06_repl_k5_deger_elestiri_s0",
+      "20261018-172057_H06_repl_k5_deger_elestiri_s1",
+      "20261018-172242_H06_repl_k5_deger_elestiri_s2",
+      "20261018-172518_H06_repl_k5_deger_elestiri_s3",
+      "20261018-172914_H06_repl_k5_deger_elestiri_s4"
+    ],
+    "O01": [
+      "20261018-174009_O01_ORACLE_k5_deger_s0",
+      "20261018-174221_O01_ORACLE_k5_deger_s1",
+      "20261018-174320_O01_ORACLE_k5_deger_s2",
+      "20261018-174532_O01_ORACLE_k5_deger_s3",
+      "20261018-174747_O01_ORACLE_k5_deger_s4"
+    ],
+    "H04t3o": [
+      "20261018-173310_H04-t3o_s0",
+      "20261018-173519_H04-t3o_s1",
+      "20261018-173534_H04-t3o_s2",
+      "20261018-173743_H04-t3o_s3",
+      "20261018-173953_H04-t3o_s4"
+    ]
+  },
+  "A_sanity": [
+    {
+      "kol": "H04",
+      "seed": 0,
+      "metrics": 218,
+      "problemler": 218,
+      "n": 257
+    },
+    {
+      "kol": "H04",
+      "seed": 1,
+      "metrics": 215,
+      "problemler": 215,
+      "n": 257
+    },
+    {
+      "kol": "H04",
+      "seed": 2,
+      "metrics": 217,
+      "problemler": 217,
+      "n": 257
+    },
+    {
+      "kol": "H04",
+      "seed": 3,
+      "metrics": 212,
+      "problemler": 212,
+      "n": 257
+    },
+    {
+      "kol": "H04",
+      "seed": 4,
+      "metrics": 216,
+      "problemler": 216,
+      "n": 257
+    },
+    {
+      "kol": "H06",
+      "seed": 0,
+      "metrics": 217,
+      "problemler": 217,
+      "n": 257
+    },
+    {
+      "kol": "H06",
+      "seed": 1,
+      "metrics": 216,
+      "problemler": 216,
+      "n": 257
+    },
+    {
+      "kol": "H06",
+      "seed": 2,
+      "metrics": 214,
+      "problemler": 214,
+      "n": 257
+    },
+    {
+      "kol": "H06",
+      "seed": 3,
+      "metrics": 215,
+      "problemler": 215,
+      "n": 257
+    },
+    {
+      "kol": "H06",
+      "seed": 4,
+      "metrics": 211,
+      "problemler": 211,
+      "n": 257
+    },
+    {
+      "kol": "O01",
+      "seed": 0,
+      "metrics": 232,
+      "problemler": 232,
+      "n": 257
+    },
+    {
+      "kol": "O01",
+      "seed": 1,
+      "metrics": 230,
+      "problemler": 230,
+      "n": 257
+    },
+    {
+      "kol": "O01",
+      "seed": 2,
+      "metrics": 228,
+      "problemler": 228,
+      "n": 257
+    },
+    {
+      "kol": "O01",
+      "seed": 3,
+      "metrics": 226,
+      "problemler": 226,
+      "n": 257
+    },
+    {
+      "kol": "O01",
+      "seed": 4,
+      "metrics": 228,
+      "problemler": 228,
+      "n": 257
+    },
+    {
+      "kol": "H04t3o",
+      "seed": 0,
+      "metrics": 218,
+      "problemler": 218,
+      "n": 257
+    },
+    {
+      "kol": "H04t3o",
+      "seed": 1,
+      "metrics": 215,
+      "problemler": 215,
+      "n": 257
+    },
+    {
+      "kol": "H04t3o",
+      "seed": 2,
+      "metrics": 217,
+      "problemler": 217,
+      "n": 257
+    },
+    {
+      "kol": "H04t3o",
+      "seed": 3,
+      "metrics": 212,
+      "problemler": 212,
+      "n": 257
+    },
+    {
+      "kol": "H04t3o",
+      "seed": 4,
+      "metrics": 216,
+      "problemler": 216,
+      "n": 257
+    }
+  ],
+  "B_H06": {
+    "seed": [
+      {
+        "seed": 0,
+        "oncesi_kod_farkli": [],
+        "oncesi_sonuc_farkli": [],
+        "plasebo_kod_farkli": [],
+        "kazanilan_kor_nokta_disi": [],
+        "duzelten": [
+          "MBPP/100",
+          "MBPP/223"
+        ],
+        "bozulan": [
+          "MBPP/67",
+          "MBPP/130",
+          "MBPP/472"
+        ],
+        "huni": {
+          "tetik": 232,
+          "OK": 147,
+          "DEFECT": 85,
+          "diger_karar": 0,
+          "revize_secildi": 80,
+          "onceki_secildi": 5
+        },
+        "karisiklik": {
+          "defect_fail": 12,
+          "defect_pass": 73,
+          "ok_fail": 9,
+          "ok_pass": 138
+        },
+        "tetiklenmeyen_kor_nokta": 4,
+        "geri_donussuz_gecen": 215,
+        "geri_donus_kurtardi": [
+          "MBPP/119",
+          "MBPP/417"
+        ],
+        "revizyon_degismedi": 8,
+        "kesinlik": 0.1412,
+        "duyarlilik_tetiklenen": 0.5714,
+        "duyarlilik_tum_kor_nokta": 0.48,
+        "fpr_dogru_koda_defect": 0.346,
+        "taban_oran_fail": 0.0905,
+        "delta_problem": -1,
+        "metrics_delta_problem": -1
+      },
+      {
+        "seed": 1,
+        "oncesi_kod_farkli": [],
+        "oncesi_sonuc_farkli": [],
+        "plasebo_kod_farkli": [],
+        "kazanilan_kor_nokta_disi": [],
+        "duzelten": [
+          "MBPP/100",
+          "MBPP/223"
+        ],
+        "bozulan": [
+          "MBPP/67"
+        ],
+        "huni": {
+          "tetik": 233,
+          "OK": 142,
+          "DEFECT": 91,
+          "diger_karar": 0,
+          "revize_secildi": 82,
+          "onceki_secildi": 9
+        },
+        "karisiklik": {
+          "defect_fail": 16,
+          "defect_pass": 75,
+          "ok_fail": 8,
+          "ok_pass": 134
+        },
+        "tetiklenmeyen_kor_nokta": 4,
+        "geri_donussuz_gecen": 212,
+        "geri_donus_kurtardi": [
+          "MBPP/248",
+          "MBPP/440",
+          "MBPP/443",
+          "MBPP/450"
+        ],
+        "revizyon_degismedi": 6,
+        "kesinlik": 0.1758,
+        "duyarlilik_tetiklenen": 0.6667,
+        "duyarlilik_tum_kor_nokta": 0.5714,
+        "fpr_dogru_koda_defect": 0.3589,
+        "taban_oran_fail": 0.103,
+        "delta_problem": 1,
+        "metrics_delta_problem": 1
+      },
+      {
+        "seed": 2,
+        "oncesi_kod_farkli": [],
+        "oncesi_sonuc_farkli": [],
+        "plasebo_kod_farkli": [],
+        "kazanilan_kor_nokta_disi": [],
+        "duzelten": [],
+        "bozulan": [
+          "MBPP/130",
+          "MBPP/244",
+          "MBPP/472"
+        ],
+        "huni": {
+          "tetik": 231,
+          "OK": 138,
+          "DEFECT": 93,
+          "diger_karar": 0,
+          "revize_secildi": 87,
+          "onceki_secildi": 6
+        },
+        "karisiklik": {
+          "defect_fail": 12,
+          "defect_pass": 81,
+          "ok_fail": 6,
+          "ok_pass": 132
+        },
+        "tetiklenmeyen_kor_nokta": 1,
+        "geri_donussuz_gecen": 209,
+        "geri_donus_kurtardi": [
+          "MBPP/67",
+          "MBPP/124",
+          "MBPP/237",
+          "MBPP/442",
+          "MBPP/450"
+        ],
+        "revizyon_degismedi": 7,
+        "kesinlik": 0.129,
+        "duyarlilik_tetiklenen": 0.6667,
+        "duyarlilik_tum_kor_nokta": 0.6316,
+        "fpr_dogru_koda_defect": 0.3803,
+        "taban_oran_fail": 0.0779,
+        "delta_problem": -3,
+        "metrics_delta_problem": -3
+      },
+      {
+        "seed": 3,
+        "oncesi_kod_farkli": [],
+        "oncesi_sonuc_farkli": [],
+        "plasebo_kod_farkli": [],
+        "kazanilan_kor_nokta_disi": [],
+        "duzelten": [
+          "MBPP/77",
+          "MBPP/223",
+          "MBPP/286"
+        ],
+        "bozulan": [],
+        "huni": {
+          "tetik": 230,
+          "OK": 141,
+          "DEFECT": 89,
+          "diger_karar": 0,
+          "revize_secildi": 84,
+          "onceki_secildi": 5
+        },
+        "karisiklik": {
+          "defect_fail": 12,
+          "defect_pass": 77,
+          "ok_fail": 9,
+          "ok_pass": 132
+        },
+        "tetiklenmeyen_kor_nokta": 3,
+        "geri_donussuz_gecen": 212,
+        "geri_donus_kurtardi": [
+          "MBPP/67",
+          "MBPP/432",
+          "MBPP/443"
+        ],
+        "revizyon_degismedi": 6,
+        "kesinlik": 0.1348,
+        "duyarlilik_tetiklenen": 0.5714,
+        "duyarlilik_tum_kor_nokta": 0.5,
+        "fpr_dogru_koda_defect": 0.3684,
+        "taban_oran_fail": 0.0913,
+        "delta_problem": 3,
+        "metrics_delta_problem": 3
+      },
+      {
+        "seed": 4,
+        "oncesi_kod_farkli": [],
+        "oncesi_sonuc_farkli": [],
+        "plasebo_kod_farkli": [],
+        "kazanilan_kor_nokta_disi": [],
+        "duzelten": [
+          "MBPP/286"
+        ],
+        "bozulan": [
+          "MBPP/67",
+          "MBPP/100",
+          "MBPP/130",
+          "MBPP/244",
+          "MBPP/396",
+          "MBPP/472"
+        ],
+        "huni": {
+          "tetik": 236,
+          "OK": 149,
+          "DEFECT": 87,
+          "diger_karar": 0,
+          "revize_secildi": 75,
+          "onceki_secildi": 12
+        },
+        "karisiklik": {
+          "defect_fail": 14,
+          "defect_pass": 73,
+          "ok_fail": 8,
+          "ok_pass": 141
+        },
+        "tetiklenmeyen_kor_nokta": 1,
+        "geri_donussuz_gecen": 205,
+        "geri_donus_kurtardi": [
+          "MBPP/57",
+          "MBPP/96",
+          "MBPP/124",
+          "MBPP/237",
+          "MBPP/248",
+          "MBPP/468"
+        ],
+        "revizyon_degismedi": 9,
+        "kesinlik": 0.1609,
+        "duyarlilik_tetiklenen": 0.6364,
+        "duyarlilik_tum_kor_nokta": 0.6087,
+        "fpr_dogru_koda_defect": 0.3411,
+        "taban_oran_fail": 0.0932,
+        "delta_problem": -5,
+        "metrics_delta_problem": -5
+      }
+    ],
+    "toplam_karisiklik": {
+      "defect_fail": 66,
+      "defect_pass": 379,
+      "ok_fail": 40,
+      "ok_pass": 677
+    },
+    "toplam_kesinlik": 0.1483,
+    "toplam_duyarlilik_tetiklenen": 0.6226,
+    "toplam_fpr": 0.3589,
+    "bootstrap_H06_eksi_H04": {
+      "ort_pp": -0.389,
+      "ga95_pp": [
+        -1.479,
+        0.623
+      ],
+      "B": 10000
+    }
+  },
+  "C_O01": {
+    "seed": [
+      {
+        "seed": 0,
+        "v_durus_farkli": [],
+        "kaybedilen": [],
+        "kazanilan_kor_nokta_disi": [],
+        "kazanilan": [
+          "MBPP/87",
+          "MBPP/100",
+          "MBPP/124",
+          "MBPP/160",
+          "MBPP/164",
+          "MBPP/223",
+          "MBPP/255",
+          "MBPP/268",
+          "MBPP/291",
+          "MBPP/300",
+          "MBPP/398",
+          "MBPP/407",
+          "MBPP/431",
+          "MBPP/461"
+        ],
+        "kor_nokta_n": 25,
+        "hash0_karsilastirilan": 165,
+        "hash0_farkli": [],
+        "gizli_gb_sizinti0": [],
+        "durma_turu": {
+          "5": {
+            "n": 3,
+            "onarilan": 0
+          },
+          "0": {
+            "n": 13,
+            "onarilan": 9
+          },
+          "4": {
+            "n": 1,
+            "onarilan": 0
+          },
+          "2": {
+            "n": 5,
+            "onarilan": 3
+          },
+          "1": {
+            "n": 2,
+            "onarilan": 1
+          },
+          "3": {
+            "n": 1,
+            "onarilan": 1
+          }
+        },
+        "q_O": 0.56
+      },
+      {
+        "seed": 1,
+        "v_durus_farkli": [],
+        "kaybedilen": [],
+        "kazanilan_kor_nokta_disi": [],
+        "kazanilan": [
+          "MBPP/77",
+          "MBPP/87",
+          "MBPP/100",
+          "MBPP/124",
+          "MBPP/164",
+          "MBPP/223",
+          "MBPP/255",
+          "MBPP/268",
+          "MBPP/286",
+          "MBPP/291",
+          "MBPP/398",
+          "MBPP/407",
+          "MBPP/417",
+          "MBPP/431",
+          "MBPP/461"
+        ],
+        "kor_nokta_n": 28,
+        "hash0_karsilastirilan": 155,
+        "hash0_farkli": [
+          [
+            "MBPP/445",
+            1
+          ]
+        ],
+        "gizli_gb_sizinti0": [],
+        "durma_turu": {
+          "0": {
+            "n": 17,
+            "onarilan": 11
+          },
+          "2": {
+            "n": 3,
+            "onarilan": 2
+          },
+          "4": {
+            "n": 2,
+            "onarilan": 0
+          },
+          "1": {
+            "n": 3,
+            "onarilan": 2
+          },
+          "3": {
+            "n": 1,
+            "onarilan": 0
+          },
+          "5": {
+            "n": 2,
+            "onarilan": 0
+          }
+        },
+        "q_O": 0.5357
+      },
+      {
+        "seed": 2,
+        "v_durus_farkli": [],
+        "kaybedilen": [],
+        "kazanilan_kor_nokta_disi": [],
+        "kazanilan": [
+          "MBPP/87",
+          "MBPP/160",
+          "MBPP/255",
+          "MBPP/268",
+          "MBPP/286",
+          "MBPP/300",
+          "MBPP/398",
+          "MBPP/407",
+          "MBPP/415",
+          "MBPP/431",
+          "MBPP/461"
+        ],
+        "kor_nokta_n": 19,
+        "hash0_karsilastirilan": 169,
+        "hash0_farkli": [],
+        "gizli_gb_sizinti0": [
+          [
+            "MBPP/160",
+            1,
+            2
+          ]
+        ],
+        "durma_turu": {
+          "0": {
+            "n": 12,
+            "onarilan": 7
+          },
+          "2": {
+            "n": 3,
+            "onarilan": 2
+          },
+          "1": {
+            "n": 3,
+            "onarilan": 2
+          },
+          "4": {
+            "n": 1,
+            "onarilan": 0
+          }
+        },
+        "q_O": 0.5789
+      },
+      {
+        "seed": 3,
+        "v_durus_farkli": [],
+        "kaybedilen": [],
+        "kazanilan_kor_nokta_disi": [],
+        "kazanilan": [
+          "MBPP/77",
+          "MBPP/84",
+          "MBPP/87",
+          "MBPP/124",
+          "MBPP/164",
+          "MBPP/223",
+          "MBPP/255",
+          "MBPP/268",
+          "MBPP/286",
+          "MBPP/291",
+          "MBPP/398",
+          "MBPP/407",
+          "MBPP/431",
+          "MBPP/461"
+        ],
+        "kor_nokta_n": 24,
+        "hash0_karsilastirilan": 173,
+        "hash0_farkli": [],
+        "gizli_gb_sizinti0": [],
+        "durma_turu": {
+          "0": {
+            "n": 14,
+            "onarilan": 11
+          },
+          "2": {
+            "n": 5,
+            "onarilan": 2
+          },
+          "5": {
+            "n": 1,
+            "onarilan": 0
+          },
+          "1": {
+            "n": 1,
+            "onarilan": 0
+          },
+          "3": {
+            "n": 1,
+            "onarilan": 1
+          },
+          "4": {
+            "n": 2,
+            "onarilan": 0
+          }
+        },
+        "q_O": 0.5833
+      },
+      {
+        "seed": 4,
+        "v_durus_farkli": [],
+        "kaybedilen": [],
+        "kazanilan_kor_nokta_disi": [],
+        "kazanilan": [
+          "MBPP/87",
+          "MBPP/138",
+          "MBPP/160",
+          "MBPP/164",
+          "MBPP/223",
+          "MBPP/255",
+          "MBPP/268",
+          "MBPP/291",
+          "MBPP/398",
+          "MBPP/407",
+          "MBPP/431",
+          "MBPP/461"
+        ],
+        "kor_nokta_n": 23,
+        "hash0_karsilastirilan": 152,
+        "hash0_farkli": [],
+        "gizli_gb_sizinti0": [
+          [
+            "MBPP/160",
+            1,
+            2
+          ]
+        ],
+        "durma_turu": {
+          "0": {
+            "n": 16,
+            "onarilan": 9
+          },
+          "2": {
+            "n": 2,
+            "onarilan": 1
+          },
+          "1": {
+            "n": 4,
+            "onarilan": 2
+          },
+          "5": {
+            "n": 1,
+            "onarilan": 0
+          }
+        },
+        "q_O": 0.5217
+      }
+    ],
+    "q_O_ort": 0.5559,
+    "bootstrap_O01_eksi_H04": {
+      "ort_pp": 5.136,
+      "ga95_pp": [
+        2.879,
+        7.704
+      ],
+      "B": 10000
+    }
+  },
+  "D_ortak": {
+    "seed": [
+      {
+        "seed": 0,
+        "O_onardi": {
+          "n": 14,
+          "H06_defect": 6,
+          "H06_duzeltti": 2
+        },
+        "O_onaramadi": {
+          "n": 11,
+          "H06_defect": 6,
+          "H06_duzeltti": 0
+        }
+      },
+      {
+        "seed": 1,
+        "O_onardi": {
+          "n": 15,
+          "H06_defect": 8,
+          "H06_duzeltti": 2
+        },
+        "O_onaramadi": {
+          "n": 13,
+          "H06_defect": 8,
+          "H06_duzeltti": 0
+        }
+      },
+      {
+        "seed": 2,
+        "O_onardi": {
+          "n": 11,
+          "H06_defect": 6,
+          "H06_duzeltti": 0
+        },
+        "O_onaramadi": {
+          "n": 8,
+          "H06_defect": 6,
+          "H06_duzeltti": 0
+        }
+      },
+      {
+        "seed": 3,
+        "O_onardi": {
+          "n": 14,
+          "H06_defect": 7,
+          "H06_duzeltti": 3
+        },
+        "O_onaramadi": {
+          "n": 10,
+          "H06_defect": 5,
+          "H06_duzeltti": 0
+        }
+      },
+      {
+        "seed": 4,
+        "O_onardi": {
+          "n": 12,
+          "H06_defect": 5,
+          "H06_duzeltti": 0
+        },
+        "O_onaramadi": {
+          "n": 11,
+          "H06_defect": 9,
+          "H06_duzeltti": 1
+        }
+      }
+    ],
+    "toplam": {
+      "O_onardi": {
+        "n": 66,
+        "H06_defect": 32,
+        "H06_duzeltti": 7
+      },
+      "O_onaramadi": {
+        "n": 53,
+        "H06_defect": 34,
+        "H06_duzeltti": 1
+      }
+    }
+  },
+  "E_H04t3o": [
+    {
+      "seed": 0,
+      "sonuc_farkli": [],
+      "kod_farkli": []
+    },
+    {
+      "seed": 1,
+      "sonuc_farkli": [],
+      "kod_farkli": []
+    },
+    {
+      "seed": 2,
+      "sonuc_farkli": [],
+      "kod_farkli": []
+    },
+    {
+      "seed": 3,
+      "sonuc_farkli": [],
+      "kod_farkli": []
+    },
+    {
+      "seed": 4,
+      "sonuc_farkli": [],
+      "kod_farkli": []
+    }
+  ]
+}

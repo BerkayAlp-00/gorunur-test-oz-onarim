@@ -1,0 +1,38 @@
+{
+  "kategori": {
+    "id": "agentic",
+    "no": "11",
+    "name": "Otonom Ajanlar & Akıl Yürütme"
+  },
+  "konu": {
+    "id": "agentic-2",
+    "code": "11.2",
+    "title": "Kapalı Döngü Öz-İyileştirme: HumanEval’de REPL Geri Beslemeli Kod Üretim Ajanı",
+    "titleEn": "Closed-Loop Self-Refinement: REPL-Feedback Code Generation Agent on HumanEval",
+    "dataset": {
+      "name": "HumanEval (kod üretimi/düzeltme)",
+      "detail": "164 el yazımı Python problemi · HF: openai/openai_humaneval · <1 MB",
+      "url": "https://huggingface.co/datasets/openai/openai_humaneval"
+    },
+    "baseline": {
+      "name": "Tek-pas kod üretimi (zero-shot)",
+      "code": "Aynı taban modelle tek denemelik üretim + unittest değerlendirmesi",
+      "result": "Referans: pass@1 skoru kendi ortamınızda sabitlenir (7–8B yerel modellerde ~%30–40 bandı)"
+    },
+    "target": "pass@1’de tek-pas baseline üzeri; hata döngüsü sayısı-kazanç eğrisi",
+    "metric": "pass@1 / pass@k",
+    "strategy": [
+      "Ajan HumanEval’i indirir, tek-pas baseline pass@1’i ölçer",
+      "Python REPL sandbox kapalı döngüsü: hata mesajı otomatik ajana geri iletilir",
+      "Maksimum düzeltme turu (k) taraması: 1 → 5",
+      "Eleştirmen ajanı eklenmesi vs saf hata-mesajı geri beslemesi ablasyonu",
+      "Hata sınıflandırması: syntax / runtime / mantık hatası oranları"
+    ],
+    "gpu": "GPU düşük: API veya yerel 7–8B (vLLM/Ollama) · sandbox CPU",
+    "system": "Ubuntu 22.04 LTS · Python 3.10 · izole REPL sandbox (docker veya nsjail önerilir)",
+    "duration": "1–2 hafta",
+    "difficulty": 2,
+    "publishTarget": "Workshop / B-tier",
+    "orchFit": "Çok yüksek"
+  }
+}

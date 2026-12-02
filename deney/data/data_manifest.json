@@ -1,0 +1,879 @@
+{
+ "tarih": "2026-10-16T20:07:15",
+ "makine": "DESKTOP-766A118",
+ "os": "Windows-11-10.0.26200-SP0",
+ "python": "3.12.10",
+ "python_exe": "C:\\Users\\pc\\Desktop\\ödev\\yzmakaleuretimskill\\deney_workspace\\11-2-closed-loop-self-refinement-repl-feedback-code-g\\env\\.venv\\Scripts\\python.exe",
+ "HF_HOME": "C:\\Users\\pc\\AppData\\Local\\hfc",
+ "sandbox": {
+  "timeout_s": 20,
+  "workers": 8,
+  "yontem": "her problem ayri subprocess, python -I -B, TemporaryDirectory cwd, temiz env"
+ },
+ "paketler": {
+  "huggingface_hub": "2.2.0",
+  "pyarrow": "26.0.0"
+ },
+ "indirme": {
+  "mbpp": {
+   "repo": "google-research-datasets/mbpp",
+   "revision": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+   "dosyalar": {
+    "prompt": {
+     "hf_path": "sanitized/prompt-00000-of-00001.parquet",
+     "local": "data\\raw\\mbpp_sanitized\\prompt-00000-of-00001.parquet",
+     "bytes": 6717,
+     "bytes_resmi": 6717,
+     "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd",
+     "sha256_resmi": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd",
+     "sha256_eslesme": true
+    },
+    "train": {
+     "hf_path": "sanitized/train-00000-of-00001.parquet",
+     "local": "data\\raw\\mbpp_sanitized\\train-00000-of-00001.parquet",
+     "bytes": 33854,
+     "bytes_resmi": 33854,
+     "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e",
+     "sha256_resmi": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e",
+     "sha256_eslesme": true
+    },
+    "validation": {
+     "hf_path": "sanitized/validation-00000-of-00001.parquet",
+     "local": "data\\raw\\mbpp_sanitized\\validation-00000-of-00001.parquet",
+     "bytes": 13987,
+     "bytes_resmi": 13987,
+     "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204",
+     "sha256_resmi": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204",
+     "sha256_eslesme": true
+    },
+    "test": {
+     "hf_path": "sanitized/test-00000-of-00001.parquet",
+     "local": "data\\raw\\mbpp_sanitized\\test-00000-of-00001.parquet",
+     "bytes": 60864,
+     "bytes_resmi": 60864,
+     "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850",
+     "sha256_resmi": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850",
+     "sha256_eslesme": true
+    }
+   }
+  },
+  "humaneval": {
+   "repo": "openai/openai_humaneval",
+   "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+   "dosyalar": {
+    "test": {
+     "hf_path": "openai_humaneval/test-00000-of-00001.parquet",
+     "local": "data\\raw\\humaneval\\test-00000-of-00001.parquet",
+     "bytes": 83920,
+     "bytes_resmi": 83920,
+     "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+     "sha256_resmi": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6",
+     "sha256_eslesme": true
+    }
+   }
+  }
+ },
+ "mbpp_kolonlar": [
+  "code",
+  "prompt",
+  "source_file",
+  "task_id",
+  "test_imports",
+  "test_list"
+ ],
+ "humaneval_kolonlar": [
+  "canonical_solution",
+  "entry_point",
+  "prompt",
+  "task_id",
+  "test"
+ ],
+ "butunluk": {
+  "dosyalar": [
+   {
+    "dosya": "data/denetim/cakisma.json",
+    "bytes": 6745,
+    "sha256": "c1e3191455387a04de884993817c0aeb9a0b837ac2929c9fd4ea3c3bf22f012f"
+   },
+   {
+    "dosya": "data/denetim/canonical_dogrulama.json",
+    "bytes": 372,
+    "sha256": "57e7abbc9a35ffc4b5c7f0e6b8cd7b181b6dfe9a4af8a85c5d243843eb13e9cd"
+   },
+   {
+    "dosya": "data/denetim/gorunur_test_cikarim.json",
+    "bytes": 57294,
+    "sha256": "60463d47cee5aa08341103b8bed5a27ba2a2c25225df20008bbbe18ebb55806d"
+   },
+   {
+    "dosya": "data/humaneval/test.jsonl",
+    "bytes": 275947,
+    "sha256": "5737955764a22d5019f0a9364c5902238638590ba13d2eb8fbfa714f38c3f546"
+   },
+   {
+    "dosya": "data/mbpp_sanitized/prompt.jsonl",
+    "bytes": 9004,
+    "sha256": "477ff897bda45fdcec412f9b6d2704baaa63a7efbbf1cf44e65831cc79244d7b"
+   },
+   {
+    "dosya": "data/mbpp_sanitized/test.jsonl",
+    "bytes": 345450,
+    "sha256": "1ba5d01c8f6d0d5614186f3af198749094d06f27e94b0be215b03c62624aba7d"
+   },
+   {
+    "dosya": "data/mbpp_sanitized/train.jsonl",
+    "bytes": 164466,
+    "sha256": "6ba48e404ccf2d2f7821b0e2ca2960c2ba5f60f235b54798060ca6a552b07591"
+   },
+   {
+    "dosya": "data/mbpp_sanitized/validation.jsonl",
+    "bytes": 53782,
+    "sha256": "45b82100f910c93728a42e4f394b6a4a696c076339981a569a356363a6408414"
+   },
+   {
+    "dosya": "data/raw/humaneval/test-00000-of-00001.parquet",
+    "bytes": 83920,
+    "sha256": "2f2871a15fbc95b6c683043359f4ed8e144c5a1c4f24f25f66bc51f598dfcfb6"
+   },
+   {
+    "dosya": "data/raw/mbpp_sanitized/prompt-00000-of-00001.parquet",
+    "bytes": 6717,
+    "sha256": "73c623309b7b5d65fd5661204b35f779f8e66301aa9832d1ad4b8fc3b21151fd"
+   },
+   {
+    "dosya": "data/raw/mbpp_sanitized/test-00000-of-00001.parquet",
+    "bytes": 60864,
+    "sha256": "e9e9efa2c0d59ef5e55537a9d126b8f875d5ac010a8d75628d76824884e15850"
+   },
+   {
+    "dosya": "data/raw/mbpp_sanitized/train-00000-of-00001.parquet",
+    "bytes": 33854,
+    "sha256": "d95f8ad6d2fff08fe4826122d6e3e31f75716825d0c5c340d297aca5e9e0de0e"
+   },
+   {
+    "dosya": "data/raw/mbpp_sanitized/validation-00000-of-00001.parquet",
+    "bytes": 13987,
+    "sha256": "27e065fcab3c863959933328a7fdbf404e1bcb5464b1be6fe0dcd9530e420204"
+   },
+   {
+    "dosya": "data/splits/kumeler.json",
+    "bytes": 11218,
+    "sha256": "3cc847be6a84fcb80c83afbec13ba5f90d049f5bbcb5621fd8873c2586c9314a"
+   }
+  ],
+  "dosya_sayisi_hf_cache_haric": 14,
+  "toplam_bytes_hf_cache_haric": 1123620,
+  "hf_cache": {
+   "dosya": 0,
+   "bytes": 0
+  },
+  "resmi_hash_hepsi_eslesti": true
+ },
+ "split": {
+  "mbpp_sanitized": {
+   "prompt": 7,
+   "train": 120,
+   "validation": 43,
+   "test": 257
+  },
+  "humaneval": {
+   "test": 164
+  },
+  "kart_sayilari": {
+   "mbpp_sanitized": {
+    "train": 120,
+    "test": 257,
+    "validation": 43,
+    "prompt": 7
+   },
+   "humaneval": {
+    "test": 164
+   }
+  },
+  "kart_ile_uyum": {
+   "mbpp": {
+    "prompt": true,
+    "train": true,
+    "validation": true,
+    "test": true
+   },
+   "humaneval": true
+  }
+ },
+ "dagilim": {
+  "humaneval": {
+   "n": 164,
+   "prompt_karakter": {
+    "n": 164,
+    "mean": 450.598,
+    "median": 396.0,
+    "min": 115,
+    "max": 1360,
+    "sum": 73898
+   },
+   "gizli_assert_sayisi_metin_sayimi": {
+    "n": 164,
+    "mean": 7.201,
+    "median": 7.0,
+    "min": 1,
+    "max": 26,
+    "sum": 1181
+   },
+   "gorunur_test": {
+    "problem_gorunur_var": 129,
+    "problem_gorunur_yok": 35,
+    "ornek_ipucu_var_ama_cikarilamadi": 31,
+    "ornek_ipucu_var_ama_cikarilamadi_ids": [
+     "HumanEval/32",
+     "HumanEval/51",
+     "HumanEval/67",
+     "HumanEval/68",
+     "HumanEval/76",
+     "HumanEval/78",
+     "HumanEval/79",
+     "HumanEval/80",
+     "HumanEval/81",
+     "HumanEval/84",
+     "HumanEval/94",
+     "HumanEval/105",
+     "HumanEval/107",
+     "HumanEval/108",
+     "HumanEval/112",
+     "HumanEval/115",
+     "HumanEval/116",
+     "HumanEval/120",
+     "HumanEval/122",
+     "HumanEval/128",
+     "HumanEval/129",
+     "HumanEval/133",
+     "HumanEval/141",
+     "HumanEval/142",
+     "HumanEval/143",
+     "HumanEval/145",
+     "HumanEval/147",
+     "HumanEval/149",
+     "HumanEval/156",
+     "HumanEval/160",
+     "HumanEval/162"
+    ],
+    "gorunur_yok_ids": [
+     "HumanEval/32",
+     "HumanEval/38",
+     "HumanEval/41",
+     "HumanEval/50",
+     "HumanEval/51",
+     "HumanEval/67",
+     "HumanEval/68",
+     "HumanEval/76",
+     "HumanEval/78",
+     "HumanEval/79",
+     "HumanEval/80",
+     "HumanEval/81",
+     "HumanEval/83",
+     "HumanEval/84",
+     "HumanEval/94",
+     "HumanEval/105",
+     "HumanEval/107",
+     "HumanEval/108",
+     "HumanEval/112",
+     "HumanEval/115",
+     "HumanEval/116",
+     "HumanEval/120",
+     "HumanEval/122",
+     "HumanEval/128",
+     "HumanEval/129",
+     "HumanEval/133",
+     "HumanEval/141",
+     "HumanEval/142",
+     "HumanEval/143",
+     "HumanEval/145",
+     "HumanEval/147",
+     "HumanEval/149",
+     "HumanEval/156",
+     "HumanEval/160",
+     "HumanEval/162"
+    ],
+    "ortalama_tum_problemler": 2.201,
+    "ortalama_gorunur_olanlarda": 2.798,
+    "dagilim": {
+     "n": 164,
+     "mean": 2.201,
+     "median": 2.0,
+     "min": 0,
+     "max": 8,
+     "sum": 361
+    },
+    "toplam_aday": 379,
+    "toplam_kalan": 361,
+    "canonical_ile_gecmeyen_cikarilan": 18,
+    "kaynak_turu": {
+     "doctest": 157,
+     "pattern": 204
+    }
+   }
+  },
+  "mbpp": {
+   "prompt": {
+    "n": 7,
+    "prompt_karakter": {
+     "n": 7,
+     "mean": 84.286,
+     "median": 84,
+     "min": 54,
+     "max": 113,
+     "sum": 590
+    },
+    "test_list_uzunlugu": {
+     "n": 7,
+     "mean": 3.571,
+     "median": 3,
+     "min": 3,
+     "max": 6,
+     "sum": 25
+    },
+    "test_imports_dolu": 0,
+    "gorunur_test": {
+     "problem_gorunur_var": 7,
+     "ortalama": 1.0,
+     "canonical_ile_gecmeyen_cikarilan": 0
+    },
+    "gizli_yalniz_test_sayisi": {
+     "n": 7,
+     "mean": 2.571,
+     "median": 2,
+     "min": 2,
+     "max": 5,
+     "sum": 18
+    },
+    "gorunur_assert_metinde_gecen": 0,
+    "entry_point_adi_metinde_gecen": 0
+   },
+   "train": {
+    "n": 120,
+    "prompt_karakter": {
+     "n": 120,
+     "mean": 110.033,
+     "median": 92.5,
+     "min": 40,
+     "max": 410,
+     "sum": 13204
+    },
+    "test_list_uzunlugu": {
+     "n": 120,
+     "mean": 3.283,
+     "median": 3.0,
+     "min": 3,
+     "max": 7,
+     "sum": 394
+    },
+    "test_imports_dolu": 0,
+    "gorunur_test": {
+     "problem_gorunur_var": 120,
+     "ortalama": 1.0,
+     "canonical_ile_gecmeyen_cikarilan": 0
+    },
+    "gizli_yalniz_test_sayisi": {
+     "n": 120,
+     "mean": 2.283,
+     "median": 2.0,
+     "min": 2,
+     "max": 6,
+     "sum": 274
+    },
+    "gorunur_assert_metinde_gecen": 0,
+    "entry_point_adi_metinde_gecen": 1
+   },
+   "validation": {
+    "n": 43,
+    "prompt_karakter": {
+     "n": 43,
+     "mean": 79.163,
+     "median": 73,
+     "min": 46,
+     "max": 146,
+     "sum": 3404
+    },
+    "test_list_uzunlugu": {
+     "n": 43,
+     "mean": 3,
+     "median": 3,
+     "min": 3,
+     "max": 3,
+     "sum": 129
+    },
+    "test_imports_dolu": 0,
+    "gorunur_test": {
+     "problem_gorunur_var": 43,
+     "ortalama": 1.0,
+     "canonical_ile_gecmeyen_cikarilan": 0
+    },
+    "gizli_yalniz_test_sayisi": {
+     "n": 43,
+     "mean": 2,
+     "median": 2,
+     "min": 2,
+     "max": 2,
+     "sum": 86
+    },
+    "gorunur_assert_metinde_gecen": 0,
+    "entry_point_adi_metinde_gecen": 2
+   },
+   "test": {
+    "n": 257,
+    "prompt_karakter": {
+     "n": 257,
+     "mean": 86.988,
+     "median": 81,
+     "min": 39,
+     "max": 252,
+     "sum": 22356
+    },
+    "test_list_uzunlugu": {
+     "n": 257,
+     "mean": 3.019,
+     "median": 3,
+     "min": 3,
+     "max": 5,
+     "sum": 776
+    },
+    "test_imports_dolu": 13,
+    "gorunur_test": {
+     "problem_gorunur_var": 257,
+     "ortalama": 1.0,
+     "canonical_ile_gecmeyen_cikarilan": 0
+    },
+    "gizli_yalniz_test_sayisi": {
+     "n": 257,
+     "mean": 2.019,
+     "median": 2,
+     "min": 2,
+     "max": 4,
+     "sum": 519
+    },
+    "gorunur_assert_metinde_gecen": 0,
+    "entry_point_adi_metinde_gecen": 10
+   }
+  },
+  "mbpp_entry_point_bulunamayan": []
+ },
+ "canonical": {
+  "humaneval": {
+   "n": 164,
+   "gecen": 164,
+   "gecmeyen_ids": []
+  },
+  "mbpp": {
+   "prompt": {
+    "n": 7,
+    "gecen": 7,
+    "gecmeyen_ids": []
+   },
+   "train": {
+    "n": 120,
+    "gecen": 120,
+    "gecmeyen_ids": []
+   },
+   "validation": {
+    "n": 43,
+    "gecen": 43,
+    "gecmeyen_ids": []
+   },
+   "test": {
+    "n": 257,
+    "gecen": 257,
+    "gecmeyen_ids": []
+   }
+  }
+ },
+ "sizinti": {
+  "VAL_vs_TEST": {
+   "etiket": "MBPP-sanitized test (VAL) x HumanEval (TEST)",
+   "nA": 257,
+   "nB": 164,
+   "cift_sayisi": 42148,
+   "metin_normalize_hash_esit": 0,
+   "kod_anonim_token_hash_esit": 0,
+   "fonksiyon_adi_esit": 3,
+   "fonksiyon_adi_esit_ciftler": [
+    [
+     "MBPP/119",
+     "HumanEval/69",
+     "search"
+    ],
+    [
+     "MBPP/99",
+     "HumanEval/79",
+     "decimal_to_binary"
+    ],
+    [
+     "MBPP/309",
+     "HumanEval/120",
+     "maximum"
+    ]
+   ],
+   "metin_difflib_ge_0.8": 0,
+   "metin_difflib_ge_0.6": 0,
+   "kod_difflib_ge_0.9": 1,
+   "kod_difflib_ge_0.8": 8,
+   "metin_top10": [
+    [
+     0.4348,
+     "MBPP/439",
+     "HumanEval/28"
+    ],
+    [
+     0.4286,
+     "MBPP/89",
+     "HumanEval/24"
+    ],
+    [
+     0.4,
+     "MBPP/16",
+     "HumanEval/75"
+    ],
+    [
+     0.3934,
+     "MBPP/12",
+     "HumanEval/145"
+    ],
+    [
+     0.375,
+     "MBPP/123",
+     "HumanEval/60"
+    ],
+    [
+     0.3607,
+     "MBPP/16",
+     "HumanEval/82"
+    ],
+    [
+     0.3492,
+     "MBPP/256",
+     "HumanEval/82"
+    ],
+    [
+     0.3448,
+     "MBPP/295",
+     "HumanEval/14"
+    ],
+    [
+     0.3404,
+     "MBPP/230",
+     "HumanEval/50"
+    ],
+    [
+     0.3279,
+     "MBPP/230",
+     "HumanEval/82"
+    ]
+   ],
+   "kod_top10": [
+    [
+     0.9429,
+     "MBPP/389",
+     "HumanEval/55"
+    ],
+    [
+     0.8696,
+     "MBPP/260",
+     "HumanEval/55"
+    ],
+    [
+     0.8611,
+     "MBPP/425",
+     "HumanEval/98"
+    ],
+    [
+     0.8571,
+     "MBPP/477",
+     "HumanEval/27"
+    ],
+    [
+     0.8219,
+     "MBPP/109",
+     "HumanEval/98"
+    ],
+    [
+     0.8125,
+     "MBPP/14",
+     "HumanEval/45"
+    ],
+    [
+     0.807,
+     "MBPP/250",
+     "HumanEval/35"
+    ],
+    [
+     0.8,
+     "MBPP/460",
+     "HumanEval/42"
+    ],
+    [
+     0.7895,
+     "MBPP/300",
+     "HumanEval/139"
+    ],
+    [
+     0.7857,
+     "MBPP/77",
+     "HumanEval/138"
+    ]
+   ],
+   "kod_ayristirilamayan": {
+    "A": 0,
+    "B": 0
+   }
+  },
+  "MBPPdiger_vs_TEST": {
+   "etiket": "MBPP-sanitized prompt+train+validation (few-shot) x HumanEval (TEST)",
+   "nA": 170,
+   "nB": 164,
+   "cift_sayisi": 27880,
+   "metin_normalize_hash_esit": 0,
+   "kod_anonim_token_hash_esit": 0,
+   "fonksiyon_adi_esit": 2,
+   "fonksiyon_adi_esit_ciftler": [
+    [
+     "MBPP/626",
+     "HumanEval/45",
+     "triangle_area"
+    ],
+    [
+     "MBPP/626",
+     "HumanEval/71",
+     "triangle_area"
+    ]
+   ],
+   "metin_difflib_ge_0.8": 0,
+   "metin_difflib_ge_0.6": 0,
+   "kod_difflib_ge_0.9": 0,
+   "kod_difflib_ge_0.8": 8,
+   "metin_top10": [
+    [
+     0.4,
+     "MBPP/624",
+     "HumanEval/27"
+    ],
+    [
+     0.3158,
+     "MBPP/726",
+     "HumanEval/106"
+    ],
+    [
+     0.2581,
+     "MBPP/605",
+     "HumanEval/31"
+    ],
+    [
+     0.2258,
+     "MBPP/614",
+     "HumanEval/8"
+    ],
+    [
+     0.2143,
+     "MBPP/806",
+     "HumanEval/27"
+    ],
+    [
+     0.1684,
+     "MBPP/726",
+     "HumanEval/63"
+    ]
+   ],
+   "kod_top10": [
+    [
+     0.875,
+     "MBPP/565",
+     "HumanEval/42"
+    ],
+    [
+     0.8571,
+     "MBPP/624",
+     "HumanEval/27"
+    ],
+    [
+     0.8462,
+     "MBPP/792",
+     "HumanEval/23"
+    ],
+    [
+     0.8235,
+     "MBPP/565",
+     "HumanEval/30"
+    ],
+    [
+     0.8214,
+     "MBPP/809",
+     "HumanEval/152"
+    ],
+    [
+     0.8052,
+     "MBPP/802",
+     "HumanEval/48"
+    ],
+    [
+     0.8,
+     "MBPP/629",
+     "HumanEval/30"
+    ],
+    [
+     0.8,
+     "MBPP/565",
+     "HumanEval/100"
+    ],
+    [
+     0.7895,
+     "MBPP/605",
+     "HumanEval/31"
+    ],
+    [
+     0.7879,
+     "MBPP/755",
+     "HumanEval/90"
+    ]
+   ],
+   "kod_ayristirilamayan": {
+    "A": 0,
+    "B": 0
+   }
+  },
+  "MBPPdiger_vs_VAL": {
+   "etiket": "MBPP-sanitized prompt+train+validation x MBPP-sanitized test (VAL)",
+   "nA": 170,
+   "nB": 257,
+   "cift_sayisi": 43690,
+   "metin_normalize_hash_esit": 1,
+   "kod_anonim_token_hash_esit": 20,
+   "fonksiyon_adi_esit": 1,
+   "fonksiyon_adi_esit_ciftler": [
+    [
+     "MBPP/569",
+     "MBPP/104",
+     "sort_sublists"
+    ]
+   ],
+   "metin_difflib_ge_0.8": 29,
+   "metin_difflib_ge_0.6": 1005,
+   "kod_difflib_ge_0.9": 61,
+   "kod_difflib_ge_0.8": 230,
+   "metin_top10": [
+    [
+     1.0,
+     "MBPP/569",
+     "MBPP/104"
+    ],
+    [
+     0.9655,
+     "MBPP/602",
+     "MBPP/395"
+    ],
+    [
+     0.9565,
+     "MBPP/574",
+     "MBPP/233"
+    ],
+    [
+     0.9286,
+     "MBPP/577",
+     "MBPP/435"
+    ],
+    [
+     0.9231,
+     "MBPP/598",
+     "MBPP/92"
+    ],
+    [
+     0.9167,
+     "MBPP/8",
+     "MBPP/447"
+    ],
+    [
+     0.9167,
+     "MBPP/562",
+     "MBPP/90"
+    ],
+    [
+     0.9091,
+     "MBPP/574",
+     "MBPP/85"
+    ],
+    [
+     0.8889,
+     "MBPP/641",
+     "MBPP/80"
+    ],
+    [
+     0.8889,
+     "MBPP/641",
+     "MBPP/59"
+    ]
+   ],
+   "kod_top10": [
+    [
+     1.0,
+     "MBPP/800",
+     "MBPP/478"
+    ],
+    [
+     1.0,
+     "MBPP/800",
+     "MBPP/459"
+    ],
+    [
+     1.0,
+     "MBPP/800",
+     "MBPP/451"
+    ],
+    [
+     1.0,
+     "MBPP/800",
+     "MBPP/427"
+    ],
+    [
+     1.0,
+     "MBPP/764",
+     "MBPP/461"
+    ],
+    [
+     1.0,
+     "MBPP/756",
+     "MBPP/454"
+    ],
+    [
+     1.0,
+     "MBPP/756",
+     "MBPP/434"
+    ],
+    [
+     1.0,
+     "MBPP/756",
+     "MBPP/285"
+    ],
+    [
+     1.0,
+     "MBPP/756",
+     "MBPP/16"
+    ],
+    [
+     1.0,
+     "MBPP/748",
+     "MBPP/478"
+    ]
+   ],
+   "kod_ayristirilamayan": {
+    "A": 0,
+    "B": 0
+   }
+  },
+  "mbpp_task_id_kesisim": {
+   "prompt&train": 0,
+   "prompt&validation": 0,
+   "prompt&test": 0,
+   "train&validation": 0,
+   "train&test": 0,
+   "validation&test": 0
+  },
+  "humaneval_task_id_tekil": true
+ },
+ "sure_s": 26.1
+}

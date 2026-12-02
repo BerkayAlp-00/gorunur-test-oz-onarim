@@ -1,0 +1,42 @@
+{
+  "zaman": "2026-10-16T19:34:55",
+  "makine": "DESKTOP-766A118",
+  "os": "Windows 11 (AMD64)",
+  "python": "3.12.10",
+  "python_yolu": "C:\\Users\\pc\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "gpu": {
+    "nvidia_smi": true,
+    "gpular": [
+      {
+        "ad": "NVIDIA GeForce RTX 5050 Laptop GPU",
+        "bellek_mb": 8151,
+        "kullanilan_mb": 6118,
+        "kullanim_yuzde": 86
+      }
+    ],
+    "surucu": "610.88",
+    "cuda_surucu": null
+  },
+  "torch": {
+    "kurulu": false,
+    "hata": "No module named 'torch'"
+  },
+  "kaynak": {
+    "ram_gb": 15.5,
+    "disk_bos_gb": 591.5
+  },
+  "paketler": {},
+  "araclar": {
+    "git": false,
+    "uv": true,
+    "conda": false,
+    "pip": true,
+    "ssh": true,
+    "nvcc": false,
+    "docker": false
+  },
+  "karar": {
+    "cikis_kodu": 20,
+    "ozet": "torch KURULU DEĞİL — ortam kurulmadan koşum başlatılamaz"
+  }
+}

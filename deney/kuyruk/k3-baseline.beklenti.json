@@ -1,0 +1,44 @@
+{
+  "_aciklama": "ÖN-KAYIT (şef, 2026-10-16, k3-baseline kuyruğu başlamadan önce yazıldı; koşum sonrası değiştirilmez). Rakip = ministral-8b-2512 tek-pas zero-shot, VAL = MBPP-sanitized test (257). Çıpa vekildir (notlar/literatur-cipa.md): 0.536–0.686, tolerans 0.030 (n=257 binom SE). Rev2 (HİÇBİR KOŞUM BAŞLAMADAN): varyant adları aşama başına ayrıldı (baseline-duman / baseline-onucus / baseline) — kapı ortalamalarının aşamalar arası karışmaması için; rakip-kurucu önerisiyle ikincil mekanik kurallar eklendi.",
+  "metrik": "val_pass1",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — 10 problem, 1 seed (varyant baseline-duman): boru hattı (API, kod çıkarma, sandbox, metrics.json) çalışıyor mu",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 1},
+        {"tur": "aralik", "varyant": "baseline-duman", "alt": 0.10, "ust": 1.0, "kaynak": "vekil çıpa alt sınırı 0.536 (literatur-cipa.md); n=10'da 0.10 altı tesadüf değil boru hattı arızasıdır (binom P(X≤1|n=10,p=0.54)≈0.006)"},
+        {"tur": "ikincil_aralik", "metrik": "val_syntax_orani", "alt": 0.0, "ust": 0.5, "kaynak": "şef teşhis kuralı: yarıdan fazla sözdizimi hatası = kod çıkarıcı arızası"},
+        {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1, "ust": 1, "kaynak": "tek-pas tanımı: problem başına tam 1 üretim"},
+        {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0, "kaynak": "MBPP'de görünür test gizli kümenin alt kümesi (data_manifest.md) → gizliyi geçip görüneni kaçıran olamaz"},
+        {"tur": "ikincil_aralik", "metrik": "kesik_yanit_orani", "alt": 0.0, "ust": 0.1, "kaynak": "şef teşhis kuralı: max_tokens=1024 kesmesi azınlık olmalı"}
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ — 60 problem, 3 seed (varyant baseline-onucus): doğru VE beklenen bantta mı",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 3},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "aralik", "varyant": "baseline-onucus", "alt": 0.41, "ust": 0.81, "kaynak": "vekil çıpa 0.536–0.686 (literatur-cipa.md, Ministral 3 8B) ± 2×SE(n=60, p≈0.61)=±0.126 — alt küme küçük olduğu için genişletildi"},
+        {"tur": "ikincil_aralik", "metrik": "val_syntax_orani", "alt": 0.0, "ust": 0.25, "kaynak": "şef teşhis kuralı: >%25 sözdizimi hatası = kod çıkarma/prompt arızası"},
+        {"tur": "ikincil_aralik", "metrik": "val_timeout_orani", "alt": 0.0, "ust": 0.10, "kaynak": "şef teşhis kuralı: >%10 zaman aşımı = sandbox/zaman sınırı arızası"},
+        {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1, "ust": 1, "kaynak": "tek-pas tanımı"},
+        {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0, "kaynak": "görünür ⊂ gizli (data_manifest.md)"},
+        {"tur": "ikincil_aralik", "metrik": "kesik_yanit_orani", "alt": 0.0, "ust": 0.05, "kaynak": "şef teşhis kuralı"}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — 257 problem × 5 seed (0..4), varyant baseline; kuyruk son aşamada kapı koşmaz → şef beklenti_kontrol.py --asama 3 + replikasyon_kapisi.py'yi elle koşar",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "min_kosum", "n": 5},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "aralik", "varyant": "baseline", "alt": 0.476, "ust": 0.746, "kaynak": "vekil çıpa 0.536–0.686 ± 2×tolerans(0.030) = SARI sınırı (literatur-cipa.md §4); dışı = KIRMIZI bölge, teşhis"},
+        {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1, "ust": 1, "kaynak": "tek-pas tanımı"},
+        {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0, "kaynak": "görünür ⊂ gizli"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; tur3-oracle kuyruğu yazılmadan ve başlamadan önce, O01 kart mtime'ından sonra). ORACLE üst sınır kolu: şampiyon/K5 dışı, kapı raporları beklenti-tur3-oracle-*. Onay kaydı: orkestrasyon_durumu.md 2026-10-18 'Tur 3 kapsamı (şef, yetki devri)'. Kurallar hipotezler/SIRALAMA.md 'Tur 3' §T3.5'ten birebir (metin kopyası; yer tutucu yok). Sabit değerlerin ölçülmüş kaynağı doğrulandı: H04-t3o-duman 1.0 = runs/20261018-151500_H04_repl_k5_deger-duman_s0 (10/10); H04-t3o-onucus [0.882833, 0.883833] = runs/20261018-151521, -151554, -151609_H04_repl_k5_deger-onucus_s0..s2 (0.9 / 0.866667 / 0.883333); baseline-t3o-onucus = runs/20261016-2127*_baseline-onucus_s0..s2 ort 0.777778; H04-t3o tam [0.838411, 0.839411] ve O01 alt 0.838411 = runs/20261018-151746, -151956, -152058, -152314, -152537_H04_repl_k5_deger_s0..s4 = 218/215/217/212/216 → 1078/1285 = 0.838911. Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0 (O01, H04-t3o, baseline-t3o) — ORACLE kolu, yalnız etiketli üst sınır", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"}, {"tur": "min_kosum", "n": 3},
+      {"tur": "aralik", "varyant": "H04-t3o-duman", "alt": 0.9995, "ust": 1.0,
+       "kaynak": "tur2 H04_repl_k5_deger-duman = 1.0 (sonuclar/beklenti-tur2-asama1.md satır 8); önbellek determinizmi; --test-kaynagi eklemesinin geriye uyumluluğu"},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_oracle_kaybedilen_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "oracle_kolu", "alt": 1, "ust": 1}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2, bütün kollar", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "baseline-t3o-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus ort 0.7777777; önbellek determinizmi"},
+      {"tur": "aralik", "varyant": "H04-t3o-onucus", "alt": 0.882833, "ust": 0.883833,
+       "kaynak": "tur2 H04_repl_k5_deger-onucus ort 0.883333 (sonuclar/beklenti-tur2-asama2.md satır 8); önbellek determinizmi; çekirdek değişikliği sonrası regresyon"},
+      {"tur": "yon_vs", "varyant": "O01_ORACLE_k5_deger-onucus", "referans": "H04-t3o-onucus", "beklenen": "+", "en_az": 0.0,
+       "kaynak": "O01 kartı: yapı gereği problem başına O01 ≥ H04 (oracle yalnız H04'ün görünür-pass ∧ gizli-fail durduğu yerde devam eder)"},
+      {"tur": "tavan", "varyant": "O01_ORACLE_k5_deger-onucus", "referans": "baseline-t3o-onucus", "en_cok": 0.225,
+       "kaynak": "r_tavan 0.83 x 0.2708; literatürde en yüksek oracle R4 r (Gemini 2.5 Flash MBPP-san, Arimbur 2026; çıpa §4 M2)"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.6},
+      {"tur": "ikincil_aralik", "metrik": "token_per_problem", "alt": 100, "ust": 3000},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.98, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_oracle_kaybedilen_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_oracle_gizli_geri_besleme_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "oracle_kolu", "alt": 1, "ust": 1}
+    ]},
+    "3": {"aciklama": "TAM 257 x s0-4 (O01, H04-t3o) — ORACLE kolu, şampiyon/K5 dışı", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"}, {"tur": "min_kosum", "n": 10},
+      {"tur": "aralik", "varyant": "H04-t3o", "alt": 0.838411, "ust": 0.839411,
+       "kaynak": "tur2 H04_repl_k5_deger tam ort 1078/1285 = 0.838911 (tahlil-tur2 §1); önbellek determinizmi; tam regresyon"},
+      {"tur": "aralik", "varyant": "O01_ORACLE_k5_deger", "alt": 0.838411, "ust": 0.9325,
+       "kaynak": "O01 kartı, yapısal: alt = H04 (kayıp yok); üst = H04 görünür-pass 0.932 (O01 yalnız H04 kör noktasında ayrılır). Bilimsel beklenti 0.871-0.904 kural değil"},
+      {"tur": "yon_vs", "varyant": "O01_ORACLE_k5_deger", "referans": "H04-t3o", "beklenen": "+", "en_az": 0.0,
+       "kaynak": "O01 kartı: yapı gereği O01 ≥ H04"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 2.6},
+      {"tur": "ikincil_aralik", "metrik": "token_per_problem", "alt": 100, "ust": 3000},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.99, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_butce_asimi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_oracle_kaybedilen_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_oracle_gizli_geri_besleme_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "oracle_kolu", "alt": 1, "ust": 1}
+    ]}
+  }
+}

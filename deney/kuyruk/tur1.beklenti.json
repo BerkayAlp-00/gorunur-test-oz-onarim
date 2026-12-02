@@ -1,0 +1,51 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-17; tur1 kuyruğu başlamadan önce, kart mtime'ından sonra). Kurallar hipotezler/SIRALAMA.md §3a'dan birebir; yalnız '<K3 baseline-onucus ort ± 0.0005>' yer tutucusu dolduruldu: runs/20261016-212756_baseline-onucus_s0 (0.8), 20261016-212818_baseline-onucus_s1 (0.783333), 20261016-212844_baseline-onucus_s2 (0.75) val_pass1 ortalaması 0.7777777 → [0.777278, 0.778278]. Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0", "kurallar": [
+      {"tur": "sonlu"},
+      {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"},
+      {"tur": "min_kosum", "n": 4},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2, bütün kollar", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "baseline-t1-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus (aynı 60 problem, s0-2; ort 0.7777777 = (0.8+0.783333+0.75)/3, runs/20261016-2127*_baseline-onucus_s0..s2); llm_istemci önbellek determinizmi (aynı istek = aynı yanıt)"},
+      {"tur": "yon_vs", "varyant": "H01_repl_k1-onucus", "referans": "baseline-t1-onucus", "beklenen": "+", "en_az": 0.0},
+      {"tur": "yon_vs", "varyant": "H02_repl_k1_deger-onucus", "referans": "baseline-t1-onucus", "beklenen": "+", "en_az": 0.0},
+      {"tur": "yon_vs", "varyant": "baseline_resample-onucus", "referans": "baseline-t1-onucus", "beklenen": "+", "en_az": 0.0},
+      {"tur": "tavan", "varyant": "H01_repl_k1-onucus", "referans": "baseline-t1-onucus", "en_cok": 0.108,
+       "kaynak": "r_tavan 0.40 x 0.2708; en yüksek V r=0.35 (Zhong 2024 LDB Tab.1 GPT-3.5 HE), 8B oracle R1 r=0.25 (Arimbur 2026)"},
+      {"tur": "tavan", "varyant": "H02_repl_k1_deger-onucus", "referans": "baseline-t1-onucus", "en_cok": 0.108, "kaynak": "H01 ile aynı"},
+      {"tur": "tavan", "varyant": "H01_repl_k1-onucus", "referans": "baseline_resample-onucus", "en_cok": 0.08,
+       "kaynak": "literatur-cipa §4.M M3b: V-döngü − resample > +8 pp görülmemiş"},
+      {"tur": "tavan", "varyant": "H02_repl_k1_deger-onucus", "referans": "H01_repl_k1-onucus", "en_cok": 0.04,
+       "kaynak": "Self-Debugging Tab.2c MBPP UT−Simple max r=0.066 (GPT-4) x ~2.2"},
+      {"tur": "sure_orani", "referans": "baseline_resample-onucus", "en_cok": 3.0},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 1.5},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.98, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0}
+    ]},
+    "3": {"aciklama": "TAM 257 x s0-4", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "farkli_seedler_farkli"}, {"tur": "kollar_farkli"}, {"tur": "min_kosum", "n": 15},
+      {"tur": "aralik", "varyant": "baseline_resample", "alt": 0.738, "ust": 0.762,
+       "kaynak": "hata-analizi §2 filtre@2 = 0.7498 (5! permütasyon beklentisi); ±~4 SE (seed std 0.0065/√5)"},
+      {"tur": "aralik", "varyant": "H01_repl_k1", "alt": 0.729, "ust": 0.837, "kaynak": "alt: yapı gereği ≥ baseline (K3 0.72916); üst: r_tavan 0.40 x 0.2708"},
+      {"tur": "aralik", "varyant": "H02_repl_k1_deger", "alt": 0.729, "ust": 0.837, "kaynak": "aynı"},
+      {"tur": "tavan", "varyant": "H01_repl_k1", "referans": "baseline_resample", "en_cok": 0.08, "kaynak": "literatur-cipa §4.M M3b"},
+      {"tur": "tavan", "varyant": "H02_repl_k1_deger", "referans": "baseline_resample", "en_cok": 0.08, "kaynak": "literatur-cipa §4.M M3b"},
+      {"tur": "tavan", "varyant": "H02_repl_k1_deger", "referans": "H01_repl_k1", "en_cok": 0.04, "kaynak": "Self-Debugging Tab.2c UT−Simple max r=0.066 x ~2.2"},
+      {"tur": "ikincil_aralik", "metrik": "cagri_per_problem", "alt": 1.0, "ust": 1.4},
+      {"tur": "ikincil_aralik", "metrik": "val_ek_cagri_sayisi", "alt": 1, "ust": 100000},
+      {"tur": "ikincil_aralik", "metrik": "val_gizli_gecti_gorunur_kaldi_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_geri_besleme_gizli_sizinti_sayisi", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "val_ilk_pas_eslesme_orani", "alt": 0.99, "ust": 1.0},
+      {"tur": "ikincil_aralik", "metrik": "val_h02_deger_kapsami", "alt": 0.80, "ust": 1.0}
+    ]}
+  }
+}

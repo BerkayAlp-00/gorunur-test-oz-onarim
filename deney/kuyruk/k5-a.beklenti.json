@@ -1,0 +1,23 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; k5-a kuyruğu yazılmadan ve HumanEval'de hiçbir koşum yapılmadan önce; TEST GÖRÜLMEDİ). sonuclar/k5-plani.md §4 'Mekanik kapı ve test kilidi disiplini': KAPI SKOR GÖRMEZ. metrik = cagri_per_problem (işlem sayacı; rakip_kos.py --kume test metrics.json'a yalnız işlem sayaçları + test_kilitli_dosyada yazar, skor test_kilitli.json'da). Skor kuralı (aralık/yön/tavan) YOK; farkli_seedler_farkli YOK (tek-pas baseline'da cagri_per_problem tanım gereği 1.0, seed'ler arası aynıdır). §4 tablosunun K5-baseline'a uygulanabilen alt kümesi: sonlu, min_kosum (1 / 5: k5-a = duman 1 + tam 5), model_uyusmazlik [0,0], kesik_yanit_orani ≤ 0.05, api_cagri_sayisi ≥ 1 (yalnız K5-baseline tam). mek_* sayaçları rakip_kos.py'de yok (rakip değişmez; döngü/resample kollarında, k5-b). Aşama 3 kapısı kuyruk.py --kademeli son aşamada kendisi koşmaz: 5/5 rc=0 sonrası 'beklenti_kontrol.py --kuyruk k5-a --asama 3' elle. Koşum sonrası değiştirilmez.",
+  "metrik": "cagri_per_problem", "yon": "max",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0 (K5-baseline-duman)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "min_kosum", "n": 1},
+      {"tur": "aralik", "varyant": "K5-baseline-duman", "alt": 1.0, "ust": 1.0,
+       "kaynak": "tanım: rakip_kos.py --n-ornek 1 → problem başına tam 1 çağrı (val K3 baseline 1.0)"},
+      {"tur": "ikincil_aralik", "metrik": "model_uyusmazlik", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "kesik_yanit_orani", "alt": 0.0, "ust": 0.05},
+      {"tur": "ikincil_aralik", "metrik": "test_kilitli_dosyada", "alt": 1, "ust": 1}
+    ]},
+    "3": {"aciklama": "TAM 164 x s0-4 (K5-baseline)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "min_kosum", "n": 5},
+      {"tur": "aralik", "varyant": "K5-baseline", "alt": 1.0, "ust": 1.0,
+       "kaynak": "tanım: rakip_kos.py --n-ornek 1 → problem başına tam 1 çağrı"},
+      {"tur": "ikincil_aralik", "metrik": "model_uyusmazlik", "alt": 0, "ust": 0},
+      {"tur": "ikincil_aralik", "metrik": "kesik_yanit_orani", "alt": 0.0, "ust": 0.05},
+      {"tur": "ikincil_aralik", "metrik": "api_cagri_sayisi", "alt": 1, "ust": 1000000},
+      {"tur": "ikincil_aralik", "metrik": "test_kilitli_dosyada", "alt": 1, "ust": 1}
+    ]}
+  }
+}

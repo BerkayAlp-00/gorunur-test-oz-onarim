@@ -1,0 +1,35 @@
+{
+  "problem": 257,
+  "aday": 1028,
+  "mesaj": 2055,
+  "sizinti_gizli_testler_1_ve_sonrasi": 0,
+  "sizinti_ast_normal": 0,
+  "gorunur_sinif": {
+    "assertion_fail": 476,
+    "runtime_error": 294,
+    "syntax_error": 257,
+    "timeout": 0
+  },
+  "h02_assertion_mesaj": 476,
+  "h02_deger_eklendi": 476,
+  "h02_kapsam": 1.0,
+  "h02_prob_durum": {
+    "ok": 476
+  },
+  "zaman_asimi_ornegi": {
+    "sinif": "timeout",
+    "mesaj": "The code above failed the visible test. Execution feedback:\n\n```\nTimeout: the visible test did not finish within 10 seconds.\n```\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `remove_Occ` with exactly the given name and signature). Do not include test cases or explanations."
+  },
+  "GERI_BESLEME_HASH": {
+    "iz": "beb364944b654d86",
+    "deger": "df32b6a287d1ced5"
+  },
+  "ornek_mesajlar": {
+    "iz_assertion": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert remove_Occ(\"hello\",\"l\") == \"heo\"\nAssertionError: \n```\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `remove_Occ` with exactly the given name and signature). Do not include test cases or explanations.",
+    "deger_assertion": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert remove_Occ(\"hello\",\"l\") == \"heo\"\nAssertionError: \n```\n\nValues computed from the visible test:\n  call:     remove_Occ(\"hello\",\"l\")\n  returned: ['heo'] (type: list)\n  expected: 'heo' (type: str)\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `remove_Occ` with exactly the given name and signature). Do not include test cases or explanations.",
+    "deger_isclose": null,
+    "iz_nameerror": "The code above failed the visible test. Execution feedback:\n\n```\nTraceback (most recent call last):\n  File \"<test0>\", line 1, in <module>\n    assert remove_Occ(\"hello\",\"l\") == \"heo\"\n  File \"<cozum>\", line 2, in remove_Occ\n    return tanimsiz_ad_xyz\nNameError: name 'tanimsiz_ad_xyz' is not defined\n```\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `remove_Occ` with exactly the given name and signature). Do not include test cases or explanations.",
+    "iz_syntax": "The code above failed the visible test. Execution feedback:\n\n```\n  File \"<cozum>\", line 1\n    def remove_Occ(:\nSyntaxError: invalid syntax\n```\n\nFix the code. Reply with a single ```python code block containing the complete corrected solution (imports, helper functions and the function `remove_Occ` with exactly the given name and signature). Do not include test cases or explanations."
+  },
+  "sizinti_olan": []
+}

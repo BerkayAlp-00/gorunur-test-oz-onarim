@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Bu kodu kullanırsanız lütfen makaleye atıf yapın."
+title: "Görünür Test Sinyali Öz-Onarımı Ne Kadar Sınırlar? Ministral 3 8B ile MBPP ve HumanEval Üzerinde Ön-Kayıtlı Kıyaslar ve Keşifsel Bir Ayrıştırma"
+authors:
+  - family-names: ALP
+    given-names: Berkay
+    orcid: "https://orcid.org/0009-0009-2925-8949"
+    affiliation: "Ostim Teknik Üniversitesi"
+  - family-names: YONCACI
+    given-names: İlker
+    orcid: "https://orcid.org/0009-0005-4263-9632"
+    affiliation: "Ostim Teknik Üniversitesi"
+license: MIT
+date-released: 2026-12-02
+keywords:
+  - large language models
+  - code generation
+  - self-repair
+  - execution feedback
+  - HumanEval
+  - preregistration

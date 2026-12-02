@@ -1,0 +1,32 @@
+{
+  "repo": "openai/human-eval",
+  "commit": "6d43fb980f9fee3c892a914eda09951f772ad10d",
+  "url": "https://github.com/openai/human-eval/archive/6d43fb980f9fee3c892a914eda09951f772ad10d.zip",
+  "zip_bayt": 56430,
+  "zip_sha256": "077ecfe6a0182af757cc2835a4fd1d8468121b8a83b5d553f4a7bee9012c030a",
+  "indirme_zamani": "2026-10-16T21:24:05",
+  "dosya_sayisi": 12,
+  "anahtar_dosyalar": {
+    "human_eval/execution.py": "79901c6f5b59701c465b164aed290fa53abc35abc80a5378fc10f4dac1f9a84c",
+    "human_eval/evaluation.py": "e926d5e9b8f1ec040096cd5952e8cf79f8dc0b7fb80ba6667ce604ffea0397bc",
+    "human_eval/data.py": "e1351f0ded89b072490180ce94ce33b88bac4e38b26f08eb26ab0714586585ab",
+    "LICENSE": "bcba3de214851cce46ed5af42d6698044616eeace887c3231bc7a20474ab639e",
+    "README.md": "2649c7f6b03c8aecdc480e4f25333b113e4d89bf819ba911e4a7983adabd12ce",
+    "data/HumanEval.jsonl.gz": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef"
+  },
+  "dosyalar": {
+    "data/example_problem.jsonl": "701442bbe5a65db1e4ac218d0d2bb29a6caf9615a769759bcf4ca38621ba1d7f",
+    "data/example_samples.jsonl": "1dcf9fc120e380b8669fe69cf45da2e510e71cae507555db9634e7893c807627",
+    "data/HumanEval.jsonl.gz": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef",
+    "human_eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "human_eval/data.py": "e1351f0ded89b072490180ce94ce33b88bac4e38b26f08eb26ab0714586585ab",
+    "human_eval/evaluate_functional_correctness.py": "fe8cf3b5074c180f045517dc5efedaea608aa6887a077885aeafae5b194e9217",
+    "human_eval/evaluation.py": "e926d5e9b8f1ec040096cd5952e8cf79f8dc0b7fb80ba6667ce604ffea0397bc",
+    "human_eval/execution.py": "79901c6f5b59701c465b164aed290fa53abc35abc80a5378fc10f4dac1f9a84c",
+    "LICENSE": "bcba3de214851cce46ed5af42d6698044616eeace887c3231bc7a20474ab639e",
+    "README.md": "2649c7f6b03c8aecdc480e4f25333b113e4d89bf819ba911e4a7983adabd12ce",
+    "requirements.txt": "eccea7623d46bd795f2257da161a162bae2429b1e5ffa5dd8ba92968e164d18f",
+    "setup.py": "cb6647a9cef9be06ecfecfcdce857444b0e1ec837f51465143d6126c29d92d41"
+  },
+  "not": "GitHub arsiv zip'inin bayt-bayt kararliligi garanti degildir; dosya basina sha256 baglayicidir."
+}

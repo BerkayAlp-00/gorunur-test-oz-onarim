@@ -1,0 +1,8 @@
+# K5 on-kayit zaman kaniti (mtime yerel saat; sha256)
+scripts/analiz/k5_istatistik.py	mtime=2026-10-18 18:04:37	sha256=b1587729c4648d501efca220599ba391ac5126e9c8d81cad684b65f33e4defef
+sonuclar/k5-plani.md	mtime=2026-10-18 18:15:26	sha256=e3da7a43fc65e32213bf2c227060a9605c7ad9a828c09fe4a4974475ed5039e0
+kuyruk/k5-a.beklenti.json	mtime=2026-10-18 18:38:10	sha256=38fa9234d10a3740509342bc10d777b4257d6c4a515c41f284bbcb6418fd1802
+kuyruk/k5-a.jsonl	mtime=2026-10-18 18:40:04	sha256=fce1bd7b69a1e09344f30b43f4a7993f71bb1d87f5b428b1cb449661fb542c24
+kuyruk/k5-b.beklenti.json	mtime=2026-10-18 18:42:17	sha256=2f26a4778d3836665378e4c7df8b6df4d5327e61e88dc4c298e06062db807ea5
+kuyruk/k5-b.jsonl	mtime=2026-10-18 18:40:08	sha256=911e55d78414faeab4343b188d79cb789340b672a8a06f32cc2224d0ae362139
+ilk_test_kosumu	20261018-184343_K5-baseline-duman_s0

@@ -1,0 +1,17 @@
+{
+  "test_pass1": 0.835366,
+  "test_syntax_orani": 0.0,
+  "test_runtime_orani": 0.012195,
+  "test_assertion_orani": 0.152439,
+  "test_timeout_orani": 0.0,
+  "test_gorunur_pass": 0.906977,
+  "test_gizli_gecti_gorunur_kaldi_sayisi": 0,
+  "test_gorunur_gecti_gizli_kaldi_orani": 0.051282,
+  "alt_grup": {
+    "gorunur_testi_var": 0.8604651162790697,
+    "gorunur_testi_yok": 0.7428571428571429,
+    "gorunur_testi_var_n": 129,
+    "gorunur_testi_yok_n": 35
+  },
+  "yazilma": "2026-10-18T18:49:52"
+}

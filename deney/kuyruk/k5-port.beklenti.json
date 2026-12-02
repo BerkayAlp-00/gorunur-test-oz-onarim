@@ -1,0 +1,31 @@
+{
+  "_aciklama": "ÖN-KAYIT (deney-yurutucu, 2026-10-18; k5-port kuyruğu yazılmadan ve koşulmadan önce). sonuclar/k5-plani.md §2 'Regresyon kanıtı' tablosundan birebir: HumanEval taşıma düzeltmeleri T-1…T-6 sonrası val yolu bayt bayt aynı mı (önbellekten, 0 canlı çağrı). Sabit değerlerin ölçülmüş kaynağı doğrulandı: H04 duman 1.0 = runs/20261018-151500_H04_repl_k5_deger-duman_s0; H04 ön-uçuş 0.9 / 0.866667 / 0.883333 (ort 0.883333) = runs/20261018-151521, -151554, -151609_H04_repl_k5_deger-onucus_s0..s2; H03 duman 1.0 = runs/20261017-010425_H03_repl_k5-duman_s0; H03 ön-uçuş 0.866667 / 0.85 / 0.883333 (ort 0.866667) = runs/20261017-010542, -010547, -010641_H03_repl_k5-onucus_s0..s2; T08 ön-uçuş 0.833333 / 0.816667 / 0.85 (ort 0.833333) = runs/20261018-145724, -145804, -145856_baseline_resample6_T08-onucus_s0..s2; baseline ön-uçuş 0.8 / 0.783333 / 0.75 (ort 0.777778) = runs/20261016-212756, -212818, -212844_baseline-onucus_s0..s2. Aralıklar ±0.0005 (önbellek determinizmi; tur2/tur3 beklentileriyle aynı tolerans). Ön-kayıt regresyonu (yürütücü, foreground, kuyruk dışı): varyantlar/_duman/k5port/{H04,H03}_s0..s2, T08_s0, R6_s0 --limit 10 → 0 canlı çağrı; problemler/preds/geri_besleme/metrics tur2-tur3 limit-10 kayıtlarıyla bit-bit aynı (T08'de yalnız onbellek bayrağı farklı: referans ilk canlı koşumdu). geri_besleme_hash dizgedir; beklenti_kontrol.py yalnız sayısal sınadığı için 'hash_beklenti' alanı kural değil, kuyruk sonrası elle doğrulanır (komut 'hash_dogrulama'). Aşama 2 kapısını kuyruk.py --kademeli son aşama olduğu için KENDİSİ koşmaz: kuyruk bitince 'beklenti_kontrol.py --kuyruk k5-port --asama 2' elle koşulur. Koşum sonrası değiştirilmez.",
+  "metrik": "val_pass1", "yon": "max",
+  "hash_beklenti": {"H04-t5-duman": "df32b6a287d1ced5", "H04-t5-onucus": "df32b6a287d1ced5",
+                    "H03-t5-duman": "beb364944b654d86", "H03-t5-onucus": "beb364944b654d86",
+                    "T08-t5-onucus": "yok", "baseline-t5-onucus": "(rakip_kos.py; geri_besleme_hash alanı yok)",
+                    "kaynak": "k5-plani.md §2: değer kolu df32b6a287d1ced5, iz kolu tur-1 iz hash'i (runs/20261017-010542_H03_repl_k5-onucus_s0 metrics.json geri_besleme_hash = beb364944b654d86; birim_kontrol GERI_BESLEME_HASH['iz'])"},
+  "hash_dogrulama": "kosum.py durum + her k5-port koşumunun .done metrics.geri_besleme_hash'i hash_beklenti ile; api_cagri_sayisi = 0 (aşağıdaki ikincil_aralik)",
+  "asama": {
+    "1": {"aciklama": "DUMAN --limit 10, s0 (H04-t5, H03-t5)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "aralik", "alt": 0.0, "ust": 1.0, "kaynak": "metrik tanımı"}, {"tur": "min_kosum", "n": 2},
+      {"tur": "aralik", "varyant": "H04-t5-duman", "alt": 0.9995, "ust": 1.0,
+       "kaynak": "tur2 H04_repl_k5_deger-duman = 1.0 (runs/20261018-151500…; k5-plani.md §2 regresyon tablosu); önbellek determinizmi"},
+      {"tur": "aralik", "varyant": "H03-t5-duman", "alt": 0.9995, "ust": 1.0,
+       "kaynak": "tur1-k H03_repl_k5-duman = 1.0 (runs/20261017-010425…; k5-plani.md §2 regresyon tablosu); önbellek determinizmi"},
+      {"tur": "ikincil_aralik", "metrik": "api_cagri_sayisi", "alt": 0, "ust": 0}
+    ]},
+    "2": {"aciklama": "ÖN-UÇUŞ --limit 60, s0-2 (H04-t5, H03-t5, T08-t5, baseline-t5)", "kurallar": [
+      {"tur": "sonlu"}, {"tur": "min_kosum", "n": 12}, {"tur": "farkli_seedler_farkli"},
+      {"tur": "aralik", "varyant": "H04-t5-onucus", "alt": 0.882833, "ust": 0.883833,
+       "kaynak": "tur2 H04_repl_k5_deger-onucus s0-2 = 0.9 / 0.8667 / 0.8833, ort 0.883333 (beklenti-tur2-asama2.md satır 8; k5-plani.md §2)"},
+      {"tur": "aralik", "varyant": "H03-t5-onucus", "alt": 0.866167, "ust": 0.867167,
+       "kaynak": "tur1-k H03_repl_k5-onucus s0-2 = 0.8667 / 0.85 / 0.8833, ort 0.866667 (k5-plani.md §2 'tur1-k')"},
+      {"tur": "aralik", "varyant": "T08-t5-onucus", "alt": 0.832833, "ust": 0.833833,
+       "kaynak": "tur2-t08 baseline_resample6_T08-onucus s0-2 = 0.8333 / 0.8167 / 0.85, ort 0.833333 (leaderboard-vs-H04 satır 35; k5-plani.md §2)"},
+      {"tur": "aralik", "varyant": "baseline-t5-onucus", "alt": 0.777278, "ust": 0.778278,
+       "kaynak": "K3 baseline-onucus s0-2 = 0.8 / 0.7833 / 0.75, ort 0.777778 (k5-plani.md §2 'K3')"},
+      {"tur": "ikincil_aralik", "metrik": "api_cagri_sayisi", "alt": 0, "ust": 0}
+    ]}
+  }
+}

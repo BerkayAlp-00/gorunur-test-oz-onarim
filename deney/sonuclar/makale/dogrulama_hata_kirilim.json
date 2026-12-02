@@ -1,0 +1,1108 @@
+{
+ "betik": "hata_kirilim",
+ "kaldi": 0,
+ "toplam": 70,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "test problem sayisi",
+   "olculen": 164,
+   "beklenen": 164,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "data_manifest / k5-istatistik.json n_problem"
+  },
+  {
+   "kontrol": "gorunur testsiz alt grup",
+   "olculen": 35,
+   "beklenen": 35,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "k5-istatistik alt_grup_n"
+  },
+  {
+   "kontrol": "baseline pass oran (s0-s4)",
+   "olculen": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "beklenen": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "baseline assertion_fail oran (s0-s4)",
+   "olculen": [
+    0.158537,
+    0.158537,
+    0.164634,
+    0.164634,
+    0.152439
+   ],
+   "beklenen": [
+    0.158537,
+    0.158537,
+    0.164634,
+    0.164634,
+    0.152439
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "baseline runtime_error oran (s0-s4)",
+   "olculen": [
+    0.018293,
+    0.018293,
+    0.018293,
+    0.012195,
+    0.012195
+   ],
+   "beklenen": [
+    0.018293,
+    0.018293,
+    0.018293,
+    0.012195,
+    0.012195
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "baseline syntax_error oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "baseline timeout oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "baseline alt grup var pass1",
+   "olculen": [
+    0.860465,
+    0.852713,
+    0.844961,
+    0.868217,
+    0.860465
+   ],
+   "beklenen": [
+    0.860465,
+    0.852713,
+    0.844961,
+    0.868217,
+    0.860465
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "baseline alt grup yok pass1",
+   "olculen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "beklenen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "H03 pass oran (s0-s4)",
+   "olculen": [
+    0.847561,
+    0.865854,
+    0.865854,
+    0.859756,
+    0.871951
+   ],
+   "beklenen": [
+    0.847561,
+    0.865854,
+    0.865854,
+    0.859756,
+    0.871951
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 assertion_fail oran (s0-s4)",
+   "olculen": [
+    0.140244,
+    0.121951,
+    0.121951,
+    0.134146,
+    0.121951
+   ],
+   "beklenen": [
+    0.140244,
+    0.121951,
+    0.121951,
+    0.134146,
+    0.121951
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 runtime_error oran (s0-s4)",
+   "olculen": [
+    0.012195,
+    0.012195,
+    0.012195,
+    0.006098,
+    0.006098
+   ],
+   "beklenen": [
+    0.012195,
+    0.012195,
+    0.012195,
+    0.006098,
+    0.006098
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 syntax_error oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 timeout oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 alt grup var pass1",
+   "olculen": [
+    0.891473,
+    0.906977,
+    0.906977,
+    0.914729,
+    0.906977
+   ],
+   "beklenen": [
+    0.891473,
+    0.906977,
+    0.906977,
+    0.914729,
+    0.906977
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "H03 alt grup yok pass1",
+   "olculen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "beklenen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "H03 s0 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 23, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 23, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H03 s1 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H03 s2 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:IndexError\": 1, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:IndexError\": 1, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H03 s3 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 141, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 141, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H03 s4 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 143, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 143, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H03 ilk pas gorunur_fail (164) = test_ilk_pas_gorunur_fail_sayisi",
+   "olculen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "beklenen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H03 gizli pass sayisi = hata_gizli.gizli_son.pass",
+   "olculen": [
+    139,
+    142,
+    142,
+    141,
+    143
+   ],
+   "beklenen": [
+    139,
+    142,
+    142,
+    141,
+    143
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 pass oran (s0-s4)",
+   "olculen": [
+    0.865854,
+    0.878049,
+    0.853659,
+    0.865854,
+    0.896341
+   ],
+   "beklenen": [
+    0.865854,
+    0.878049,
+    0.853659,
+    0.865854,
+    0.896341
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 assertion_fail oran (s0-s4)",
+   "olculen": [
+    0.121951,
+    0.109756,
+    0.134146,
+    0.128049,
+    0.097561
+   ],
+   "beklenen": [
+    0.121951,
+    0.109756,
+    0.134146,
+    0.128049,
+    0.097561
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 runtime_error oran (s0-s4)",
+   "olculen": [
+    0.012195,
+    0.012195,
+    0.012195,
+    0.006098,
+    0.006098
+   ],
+   "beklenen": [
+    0.012195,
+    0.012195,
+    0.012195,
+    0.006098,
+    0.006098
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 syntax_error oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 timeout oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 alt grup var pass1",
+   "olculen": [
+    0.914729,
+    0.922481,
+    0.891473,
+    0.922481,
+    0.937984
+   ],
+   "beklenen": [
+    0.914729,
+    0.922481,
+    0.891473,
+    0.922481,
+    0.937984
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "H04 alt grup yok pass1",
+   "olculen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "beklenen": [
+    0.685714,
+    0.714286,
+    0.714286,
+    0.657143,
+    0.742857
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "H04 s0 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 20, \"pass\": 142, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 s1 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 18, \"pass\": 144, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 18, \"pass\": 144, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 s2 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 140, \"runtime_error:IndexError\": 1, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 140, \"runtime_error:IndexError\": 1, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 s3 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 21, \"pass\": 142, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 21, \"pass\": 142, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 s4 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 16, \"pass\": 147, \"runtime_error:NameError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 16, \"pass\": 147, \"runtime_error:NameError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "H04 ilk pas gorunur_fail (164) = test_ilk_pas_gorunur_fail_sayisi",
+   "olculen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "beklenen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "H04 gizli pass sayisi = hata_gizli.gizli_son.pass",
+   "olculen": [
+    142,
+    144,
+    140,
+    142,
+    147
+   ],
+   "beklenen": [
+    142,
+    144,
+    140,
+    142,
+    147
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 pass oran (s0-s4)",
+   "olculen": [
+    0.835366,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "beklenen": [
+    0.835366,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 assertion_fail oran (s0-s4)",
+   "olculen": [
+    0.146341,
+    0.128049,
+    0.134146,
+    0.134146,
+    0.109756
+   ],
+   "beklenen": [
+    0.146341,
+    0.128049,
+    0.134146,
+    0.134146,
+    0.109756
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 runtime_error oran (s0-s4)",
+   "olculen": [
+    0.012195,
+    0.02439,
+    0.018293,
+    0.02439,
+    0.012195
+   ],
+   "beklenen": [
+    0.012195,
+    0.02439,
+    0.018293,
+    0.02439,
+    0.012195
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 syntax_error oran (s0-s4)",
+   "olculen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beklenen": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 timeout oran (s0-s4)",
+   "olculen": [
+    0.006098,
+    0.0,
+    0.0,
+    0.0,
+    0.006098
+   ],
+   "beklenen": [
+    0.006098,
+    0.0,
+    0.0,
+    0.0,
+    0.006098
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 alt grup var pass1",
+   "olculen": [
+    0.875969,
+    0.906977,
+    0.860465,
+    0.868217,
+    0.914729
+   ],
+   "beklenen": [
+    0.875969,
+    0.906977,
+    0.860465,
+    0.868217,
+    0.914729
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "T08@6 alt grup yok pass1",
+   "olculen": [
+    0.685714,
+    0.628571,
+    0.8,
+    0.742857,
+    0.714286
+   ],
+   "beklenen": [
+    0.685714,
+    0.628571,
+    0.8,
+    0.742857,
+    0.714286
+   ],
+   "tolerans": 1.1e-06,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json alt_grup"
+  },
+  {
+   "kontrol": "T08@6 s0 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 24, \"pass\": 137, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1, \"timeout:Timeout\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 24, \"pass\": 137, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1, \"timeout:Timeout\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 s1 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 21, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 2, \"runtime_error:ValueError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 21, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 2, \"runtime_error:ValueError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 s2 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:RecursionError\": 1, \"runtime_error:TypeError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 139, \"runtime_error:NameError\": 1, \"runtime_error:RecursionError\": 1, \"runtime_error:TypeError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 s3 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 138, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 2, \"runtime_error:ValueError\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 22, \"pass\": 138, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 2, \"runtime_error:ValueError\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 s4 gizli sinif:tur dagilimi = hata_gizli.gizli_son",
+   "olculen": "{\"assertion_fail:AssertionError\": 18, \"pass\": 143, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1, \"timeout:Timeout\": 1}",
+   "beklenen": "{\"assertion_fail:AssertionError\": 18, \"pass\": 143, \"runtime_error:NameError\": 1, \"runtime_error:TypeError\": 1, \"timeout:Timeout\": 1}",
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "T08@6 ilk pas gorunur_fail (164) = test_ilk_pas_gorunur_fail_sayisi",
+   "olculen": [
+    13,
+    13,
+    12,
+    14,
+    12
+   ],
+   "beklenen": [
+    13,
+    13,
+    12,
+    14,
+    12
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json"
+  },
+  {
+   "kontrol": "T08@6 gizli pass sayisi = hata_gizli.gizli_son.pass",
+   "olculen": [
+    137,
+    139,
+    139,
+    138,
+    143
+   ],
+   "beklenen": [
+    137,
+    139,
+    139,
+    138,
+    143
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "test_kilitli.json hata_gizli"
+  },
+  {
+   "kontrol": "baseline havuz/seed",
+   "olculen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "beklenen": [
+    9,
+    11,
+    12,
+    10,
+    12
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3 (54/820; 9/11/12/10/12)"
+  },
+  {
+   "kontrol": "H04 onarilan/seed",
+   "olculen": [
+    7,
+    9,
+    6,
+    7,
+    10
+   ],
+   "beklenen": [
+    7,
+    9,
+    6,
+    7,
+    10
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3 (39/54)"
+  },
+  {
+   "kontrol": "H03 onarilan toplam",
+   "olculen": 31,
+   "beklenen": 31,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2/§4.3"
+  },
+  {
+   "kontrol": "H04 uydurma/seed",
+   "olculen": [
+    0,
+    1,
+    2,
+    1,
+    0
+   ],
+   "beklenen": [
+    0,
+    1,
+    2,
+    1,
+    0
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "H03 uydurma toplam",
+   "olculen": 7,
+   "beklenen": 7,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2 (38/31)"
+  },
+  {
+   "kontrol": "baseline kor nokta ort/seed",
+   "olculen": 7.6,
+   "beklenen": 7.6,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2 / §4.3"
+  },
+  {
+   "kontrol": "H04 kor nokta ort/seed",
+   "olculen": 8.4,
+   "beklenen": 8.4,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "baseline yok-grubu hata ort/seed",
+   "olculen": 10.4,
+   "beklenen": 10.4,
+   "tolerans": 0.0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §4.3"
+  },
+  {
+   "kontrol": "H03 bozulan dogru/seed",
+   "olculen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beklenen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "H03 ilk pas gorunur_fail&gizli_pass",
+   "olculen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beklenen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "H04 bozulan dogru/seed",
+   "olculen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beklenen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.1"
+  },
+  {
+   "kontrol": "H04 ilk pas gorunur_fail&gizli_pass",
+   "olculen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "beklenen": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md §1.2"
+  },
+  {
+   "kontrol": "baseline pi (seed ort)",
+   "olculen": 0.376,
+   "beklenen": 0.375,
+   "tolerans": 0.0015,
+   "durum": "BILGI",
+   "kaynak": "karar.md §4.3 (pi test 0.375)"
+  },
+  {
+   "kontrol": "baseline 1d sinif toplami = 1f kor nokta",
+   "olculen": [
+    9,
+    8,
+    8,
+    7,
+    6
+   ],
+   "beklenen": [
+    9,
+    8,
+    8,
+    7,
+    6
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ic tutarlilik"
+  },
+  {
+   "kontrol": "H03 1d sinif toplami = 1f kor nokta",
+   "olculen": [
+    10,
+    9,
+    10,
+    8,
+    8
+   ],
+   "beklenen": [
+    10,
+    9,
+    10,
+    8,
+    8
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ic tutarlilik"
+  },
+  {
+   "kontrol": "H04 1d sinif toplami = 1f kor nokta",
+   "olculen": [
+    9,
+    9,
+    10,
+    8,
+    6
+   ],
+   "beklenen": [
+    9,
+    9,
+    10,
+    8,
+    6
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ic tutarlilik"
+  },
+  {
+   "kontrol": "T08@6 1d sinif toplami = 1f kor nokta",
+   "olculen": [
+    9,
+    6,
+    12,
+    12,
+    5
+   ],
+   "beklenen": [
+    9,
+    6,
+    12,
+    12,
+    5
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "ic tutarlilik"
+  },
+  {
+   "kontrol": "val baseline pass ort (hata-kirilim.csv)",
+   "olculen": 0.7292,
+   "beklenen": 0.7292,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "leaderboard / deney-gunlugu"
+  },
+  {
+   "kontrol": "val H04 pass ort (hata-kirilim-H04.csv)",
+   "olculen": 0.8389,
+   "beklenen": 0.8389,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "leaderboard / deney-gunlugu"
+  }
+ ]
+}

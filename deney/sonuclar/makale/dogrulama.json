@@ -1,0 +1,43 @@
+{
+ "zaman": "2026-10-18T22:57:59",
+ "betikler": {
+  "1_nitel_panel": {
+   "kaldi": 0,
+   "durum": "TAMAM"
+  },
+  "2_egri": {
+   "kaldi": 0,
+   "durum": "TAMAM"
+  },
+  "3_hata_kirilim": {
+   "kaldi": 0,
+   "durum": "TAMAM"
+  },
+  "4_r_ayristirma": {
+   "kaldi": 0,
+   "durum": "TAMAM"
+  },
+  "5_tur_egrisi": {
+   "kaldi": 0,
+   "durum": "TAMAM"
+  }
+ },
+ "toplam_kaldi": 0,
+ "ciktilar": [
+  "ablasyon_denetim.csv",
+  "dogrulama.json",
+  "dogrulama_egri.json",
+  "dogrulama_hata_kirilim.json",
+  "dogrulama_nitel_panel.json",
+  "dogrulama_r_ayristirma.json",
+  "dogrulama_tur_egrisi.json",
+  "egri_test.csv",
+  "egri_val.csv",
+  "hata_kirilim_birlesik.csv",
+  "hata_kirilim_test.csv",
+  "nitel_panel.json",
+  "nitel_panel.md",
+  "r_ayristirma.csv",
+  "tur_egrisi.csv"
+ ]
+}

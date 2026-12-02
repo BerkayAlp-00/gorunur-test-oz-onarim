@@ -1,0 +1,452 @@
+{
+ "betik": "hakem1_ek",
+ "kaldi": 0,
+ "toplam": 51,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "B5 val R6 s0: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.163424,
+   "beklenen": 0.163424,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261017-010705_baseline_resample6_s0/metrics.json"
+  },
+  {
+   "kontrol": "B5 val R6 s1: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.163424,
+   "beklenen": 0.163424,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261017-010906_baseline_resample6_s1/metrics.json"
+  },
+  {
+   "kontrol": "B5 val R6 s2: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.175097,
+   "beklenen": 0.175097,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261017-011038_baseline_resample6_s2/metrics.json"
+  },
+  {
+   "kontrol": "B5 val R6 s3: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.163424,
+   "beklenen": 0.163424,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261017-011255_baseline_resample6_s3/metrics.json"
+  },
+  {
+   "kontrol": "B5 val R6 s4: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.163424,
+   "beklenen": 0.163424,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261017-011513_baseline_resample6_s4/metrics.json"
+  },
+  {
+   "kontrol": "B5 val R6: n_cagri == len(denemeler)",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "problemler.jsonl"
+  },
+  {
+   "kontrol": "B5 val T08 s0: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.124514,
+   "beklenen": 0.124513,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-145953_baseline_resample6_T08_s0/metrics.json"
+  },
+  {
+   "kontrol": "B5 val T08 s1: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.155642,
+   "beklenen": 0.155642,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-150230_baseline_resample6_T08_s1/metrics.json"
+  },
+  {
+   "kontrol": "B5 val T08 s2: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.132296,
+   "beklenen": 0.132296,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-150516_baseline_resample6_T08_s2/metrics.json"
+  },
+  {
+   "kontrol": "B5 val T08 s3: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.163424,
+   "beklenen": 0.163424,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-150758_baseline_resample6_T08_s3/metrics.json"
+  },
+  {
+   "kontrol": "B5 val T08 s4: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.140078,
+   "beklenen": 0.140078,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-151125_baseline_resample6_T08_s4/metrics.json"
+  },
+  {
+   "kontrol": "B5 val T08: n_cagri == len(denemeler)",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "problemler.jsonl"
+  },
+  {
+   "kontrol": "B5 test R6 s0: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036585,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190047_K5-baseline_resample6_s0/metrics.json"
+  },
+  {
+   "kontrol": "B5 test R6 s1: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.042683,
+   "beklenen": 0.042683,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190125_K5-baseline_resample6_s1/metrics.json"
+  },
+  {
+   "kontrol": "B5 test R6 s2: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036585,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190205_K5-baseline_resample6_s2/metrics.json"
+  },
+  {
+   "kontrol": "B5 test R6 s3: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036585,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190238_K5-baseline_resample6_s3/metrics.json"
+  },
+  {
+   "kontrol": "B5 test R6 s4: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036585,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190321_K5-baseline_resample6_s4/metrics.json"
+  },
+  {
+   "kontrol": "B5 test R6: n_cagri == len(denemeler)",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "problemler.jsonl"
+  },
+  {
+   "kontrol": "B5 test T08 s0: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.042683,
+   "beklenen": 0.042683,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190410_K5-baseline_resample6_T08_s0/metrics.json"
+  },
+  {
+   "kontrol": "B5 test T08 s1: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036586,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190627_K5-baseline_resample6_T08_s1/metrics.json"
+  },
+  {
+   "kontrol": "B5 test T08 s2: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.042683,
+   "beklenen": 0.042683,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-190741_K5-baseline_resample6_T08_s2/metrics.json"
+  },
+  {
+   "kontrol": "B5 test T08 s3: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.030488,
+   "beklenen": 0.030487,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-191007_K5-baseline_resample6_T08_s3/metrics.json"
+  },
+  {
+   "kontrol": "B5 test T08 s4: 6. ornek sayisi/N = cagri_n6 - cagri_n5",
+   "olculen": 0.036585,
+   "beklenen": 0.036585,
+   "tolerans": 2e-06,
+   "durum": "BILGI",
+   "kaynak": "20261018-191135_K5-baseline_resample6_T08_s4/metrics.json"
+  },
+  {
+   "kontrol": "B5 test T08: n_cagri == len(denemeler)",
+   "olculen": 0,
+   "beklenen": 0,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "problemler.jsonl"
+  },
+  {
+   "kontrol": "B4 test H04 s0: ileti sayisi = mek_ek_cagri_sayisi",
+   "olculen": 24,
+   "beklenen": 24,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "20261018-185737_K5-H04_repl_k5_deger_s0/metrics.json"
+  },
+  {
+   "kontrol": "B4 test H04 s1: ileti sayisi = mek_ek_cagri_sayisi",
+   "olculen": 24,
+   "beklenen": 24,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "20261018-185829_K5-H04_repl_k5_deger_s1/metrics.json"
+  },
+  {
+   "kontrol": "B4 test H04 s2: ileti sayisi = mek_ek_cagri_sayisi",
+   "olculen": 43,
+   "beklenen": 43,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "20261018-185904_K5-H04_repl_k5_deger_s2/metrics.json"
+  },
+  {
+   "kontrol": "B4 test H04 s3: ileti sayisi = mek_ek_cagri_sayisi",
+   "olculen": 27,
+   "beklenen": 27,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "20261018-185946_K5-H04_repl_k5_deger_s3/metrics.json"
+  },
+  {
+   "kontrol": "B4 test H04 s4: ileti sayisi = mek_ek_cagri_sayisi",
+   "olculen": 31,
+   "beklenen": 31,
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "20261018-190009_K5-H04_repl_k5_deger_s4/metrics.json"
+  },
+  {
+   "kontrol": "Y1 val pi nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.7931,
+   "beklenen": 0.7931,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val q_H03 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.4022,
+   "beklenen": 0.4022,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val r_H03 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.319,
+   "beklenen": 0.319,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val q_H04 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.5109,
+   "beklenen": 0.5109,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val r_H04 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.4052,
+   "beklenen": 0.4052,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val q_T08 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.2754,
+   "beklenen": 0.2754,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 val r_T08 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.2155,
+   "beklenen": 0.2155,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test pi nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.375,
+   "beklenen": 0.375,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test q_H03 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.5741,
+   "beklenen": 0.5741,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test r_H03 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.2153,
+   "beklenen": 0.2153,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test q_H04 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.7222,
+   "beklenen": 0.7222,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test r_H04 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.2708,
+   "beklenen": 0.2708,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test q_T08 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.3889,
+   "beklenen": 0.3889,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test r_T08 nokta = r_ayristirma.csv havuzlanmis",
+   "olculen": 0.1389,
+   "beklenen": 0.1389,
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/makale/r_ayristirma.csv (RQ-*)"
+  },
+  {
+   "kontrol": "Y1 test havuzu problem-seed = 54 (RQ-ETKILI)",
+   "olculen": 54,
+   "beklenen": 54,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md satir 251"
+  },
+  {
+   "kontrol": "Y1 test havuzu farkli problem = 17 (RQ-ETKILI)",
+   "olculen": 17,
+   "beklenen": 17,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "karar.md satir 251"
+  },
+  {
+   "kontrol": "K15 VK-P2 seed farki ortalamasi = tur2-ek-analiz ort_problem",
+   "olculen": 13.2,
+   "beklenen": 13.2,
+   "tolerans": 1e-09,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/tur2-ek-analiz.json F_seed_duzeyi.H04_vs_T08n6"
+  },
+  {
+   "kontrol": "K15 VK-O01 ortalama pp = tur3-ek-analiz",
+   "olculen": 5.136,
+   "beklenen": 5.136,
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "sonuclar/tur3-ek-analiz.json C_O01"
+  },
+  {
+   "kontrol": "Y10 val H04 - T08@6 seed farki = on-kayitli/onceki analiz",
+   "olculen": [
+    14,
+    14,
+    11,
+    12,
+    15
+   ],
+   "beklenen": [
+    14,
+    14,
+    11,
+    12,
+    15
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "k5-istatistik.json birincil P2 (test) / VAL-H04, VAL-T08 seed degerleri (val)"
+  },
+  {
+   "kontrol": "Y10 test H04 - T08@6 seed farki = on-kayitli/onceki analiz",
+   "olculen": [
+    5,
+    5,
+    1,
+    4,
+    4
+   ],
+   "beklenen": [
+    5,
+    5,
+    1,
+    4,
+    4
+   ],
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "k5-istatistik.json birincil P2 (test) / VAL-H04, VAL-T08 seed degerleri (val)"
+  },
+  {
+   "kontrol": "K15 VK-P2 seed farklari = hakem elle hesabi {14,14,11,12,15}",
+   "olculen": [
+    14,
+    14,
+    11,
+    12,
+    15
+   ],
+   "beklenen": [
+    14,
+    14,
+    11,
+    12,
+    15
+   ],
+   "tolerans": 0,
+   "durum": "BILGI",
+   "kaynak": "notes/hakem-raporu-tur1.md bolum 0"
+  },
+  {
+   "kontrol": "Y2 IPUCU31 boyutu = 31 ve GORUNUR_YOK alt kumesi",
+   "olculen": 1,
+   "beklenen": 1,
+   "tolerans": 0,
+   "durum": "GECTI",
+   "kaynak": "data/data_manifest.md satir 69-70"
+  }
+ ]
+}

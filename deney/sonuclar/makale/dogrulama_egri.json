@@ -1,0 +1,3408 @@
+{
+ "betik": "egri",
+ "kaldi": 0,
+ "toplam": 170,
+ "uyarilar": [],
+ "kontroller": [
+  {
+   "kontrol": "val baseline (tek-pas) pass1_ort",
+   "olculen": 0.7291828,
+   "beklenen": "0.7292",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 2 (kaynak sutunu: replikasyon.md; tahlil-tur2.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 1.72e-05,
+   "olculen_kaynak_basamagina": 0.7292,
+   "seedler": [
+    0.7393,
+    0.723735,
+    0.731518,
+    0.727626,
+    0.723735
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.72916,
+   "s0": 0.7393
+  },
+  {
+   "kontrol": "val baseline (tek-pas) cagri_per_problem",
+   "olculen": 1.0,
+   "beklenen": "1.000",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 2 (kaynak sutunu: replikasyon.md; tahlil-tur2.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 0.0,
+   "olculen_kaynak_basamagina": 1.0,
+   "seedler": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0,
+   "s0": 1.0
+  },
+  {
+   "kontrol": "val baseline (tek-pas) pass1 seedler",
+   "olculen": [
+    0.7393,
+    0.7237,
+    0.7315,
+    0.7276,
+    0.7237
+   ],
+   "beklenen": [
+    0.7393,
+    0.7237,
+    0.7315,
+    0.7276,
+    0.7237
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H01 (=H03@k1) pass1_ort",
+   "olculen": 0.7821009999999999,
+   "beklenen": "0.7821",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 3 (kaynak sutunu: tahlil-tur2.md s1-2)",
+   "kaynak_basamak": 4,
+   "fark": 1e-06,
+   "olculen_kaynak_basamagina": 0.7821,
+   "seedler": [
+    0.789883,
+    0.774319,
+    0.789883,
+    0.77821,
+    0.77821
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7821,
+   "s0": 0.789883
+  },
+  {
+   "kontrol": "val H01 (=H03@k1) cagri_per_problem",
+   "olculen": 1.2147862,
+   "beklenen": "1.215",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 3 (kaynak sutunu: tahlil-tur2.md s1-2)",
+   "kaynak_basamak": 3,
+   "fark": 0.000214,
+   "olculen_kaynak_basamagina": 1.215,
+   "seedler": [
+    1.210117,
+    1.210117,
+    1.22179,
+    1.217899,
+    1.214008
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.2148,
+   "s0": 1.21012
+  },
+  {
+   "kontrol": "val H01 (=H03@k1) token_per_problem",
+   "olculen": 312.75,
+   "beklenen": "313",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 3 (kaynak sutunu: tahlil-tur2.md s1-2)",
+   "kaynak_basamak": 0,
+   "fark": 0.25,
+   "olculen_kaynak_basamagina": 313.0,
+   "seedler": [
+    310.41,
+    303.0,
+    322.93,
+    318.56,
+    308.85
+   ],
+   "yuvarlanmis_seedlerin_ort": 312.8,
+   "s0": 310.41
+  },
+  {
+   "kontrol": "val H01 (=H03@k1) pass1 seedler",
+   "olculen": [
+    0.7899,
+    0.7743,
+    0.7899,
+    0.7782,
+    0.7782
+   ],
+   "beklenen": [
+    0.7899,
+    0.7743,
+    0.7899,
+    0.7782,
+    0.7782
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H03@k2 pass1_ort",
+   "olculen": 0.7984434,
+   "beklenen": "0.7984",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 4 (kaynak sutunu: gunluk tur artislari (+1.63); tahlil-tur2.md s2.2)",
+   "kaynak_basamak": 4,
+   "fark": 4.34e-05,
+   "olculen_kaynak_basamagina": 0.7984,
+   "seedler": [
+    0.809339,
+    0.785992,
+    0.805447,
+    0.797665,
+    0.793774
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.79844,
+   "s0": 0.809339
+  },
+  {
+   "kontrol": "val H03@k2 cagri_per_problem",
+   "olculen": 1.3680936,
+   "beklenen": "1.368",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 4 (kaynak sutunu: gunluk tur artislari (+1.63); tahlil-tur2.md s2.2)",
+   "kaynak_basamak": 3,
+   "fark": 9.4e-05,
+   "olculen_kaynak_basamagina": 1.368,
+   "seedler": [
+    1.365759,
+    1.361868,
+    1.373541,
+    1.377432,
+    1.361868
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.3682,
+   "s0": 1.36576
+  },
+  {
+   "kontrol": "val H03@k2 token_per_problem",
+   "olculen": 428.388,
+   "beklenen": "428",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 4 (kaynak sutunu: gunluk tur artislari (+1.63); tahlil-tur2.md s2.2)",
+   "kaynak_basamak": 0,
+   "fark": 0.388,
+   "olculen_kaynak_basamagina": 428.0,
+   "seedler": [
+    428.01,
+    412.25,
+    431.91,
+    444.81,
+    424.96
+   ],
+   "yuvarlanmis_seedlerin_ort": 428.4,
+   "s0": 428.01
+  },
+  {
+   "kontrol": "val H03@k3 pass1_ort",
+   "olculen": 0.807782,
+   "beklenen": "0.8077",
+   "tolerans": 5e-05,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "ablasyon.csv satir 5 (kaynak sutunu: gunluk tur artislari (+0.93))",
+   "kaynak_basamak": 4,
+   "fark": 8.2e-05,
+   "olculen_kaynak_basamagina": 0.8078,
+   "seedler": [
+    0.821012,
+    0.793774,
+    0.81323,
+    0.805447,
+    0.805447
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.80776,
+   "s0": 0.821012
+  },
+  {
+   "kontrol": "val H03@k3 cagri_per_problem",
+   "olculen": 1.4972762,
+   "beklenen": "1.497",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 5 (kaynak sutunu: gunluk tur artislari (+0.93))",
+   "kaynak_basamak": 3,
+   "fark": 0.000276,
+   "olculen_kaynak_basamagina": 1.497,
+   "seedler": [
+    1.490272,
+    1.490272,
+    1.501946,
+    1.513619,
+    1.490272
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.4972,
+   "s0": 1.49027
+  },
+  {
+   "kontrol": "val H03@k4 pass1_ort",
+   "olculen": 0.8124514,
+   "beklenen": "0.8124",
+   "tolerans": 5e-05,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "ablasyon.csv satir 6 (kaynak sutunu: gunluk tur artislari (+0.47))",
+   "kaynak_basamak": 4,
+   "fark": 5.14e-05,
+   "olculen_kaynak_basamagina": 0.8125,
+   "seedler": [
+    0.824903,
+    0.797665,
+    0.824903,
+    0.805447,
+    0.809339
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81244,
+   "s0": 0.824903
+  },
+  {
+   "kontrol": "val H03@k4 cagri_per_problem",
+   "olculen": 1.6171206,
+   "beklenen": "1.617",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 6 (kaynak sutunu: gunluk tur artislari (+0.47))",
+   "kaynak_basamak": 3,
+   "fark": 0.000121,
+   "olculen_kaynak_basamagina": 1.617,
+   "seedler": [
+    1.603113,
+    1.610895,
+    1.622568,
+    1.642023,
+    1.607004
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.6172,
+   "s0": 1.60311
+  },
+  {
+   "kontrol": "val H03 (k5) pass1_ort",
+   "olculen": 0.8155644,
+   "beklenen": "0.8156",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 7 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 3.56e-05,
+   "olculen_kaynak_basamagina": 0.8156,
+   "seedler": [
+    0.828794,
+    0.797665,
+    0.828794,
+    0.809339,
+    0.81323
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81556,
+   "s0": 0.828794
+  },
+  {
+   "kontrol": "val H03 (k5) cagri_per_problem",
+   "olculen": 1.7252916,
+   "beklenen": "1.725",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 7 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 0.000292,
+   "olculen_kaynak_basamagina": 1.725,
+   "seedler": [
+    1.700389,
+    1.719844,
+    1.727626,
+    1.762646,
+    1.715953
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.7254,
+   "s0": 1.70039
+  },
+  {
+   "kontrol": "val H03 (k5) token_per_problem",
+   "olculen": 921.494,
+   "beklenen": "922",
+   "tolerans": 0.5,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "ablasyon.csv satir 7 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 0,
+   "fark": 0.506,
+   "olculen_kaynak_basamagina": 921.0,
+   "seedler": [
+    866.42,
+    916.65,
+    890.02,
+    994.13,
+    940.25
+   ],
+   "yuvarlanmis_seedlerin_ort": 921.4,
+   "s0": 866.42
+  },
+  {
+   "kontrol": "val H03 (k5) pass1 seedler",
+   "olculen": [
+    0.8288,
+    0.7977,
+    0.8288,
+    0.8093,
+    0.8132
+   ],
+   "beklenen": [
+    0.8288,
+    0.7977,
+    0.8288,
+    0.8093,
+    0.8132
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H02 (=H04@k1) pass1_ort",
+   "olculen": 0.796887,
+   "beklenen": "0.7969",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 8 (kaynak sutunu: tahlil-tur2.md s1; tahlil-tur3.md s3.3)",
+   "kaynak_basamak": 4,
+   "fark": 1.3e-05,
+   "olculen_kaynak_basamagina": 0.7969,
+   "seedler": [
+    0.797665,
+    0.793774,
+    0.809339,
+    0.789883,
+    0.793774
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7969,
+   "s0": 0.797665
+  },
+  {
+   "kontrol": "val H02 (=H04@k1) pass1 seedler",
+   "olculen": [
+    0.7977,
+    0.7938,
+    0.8093,
+    0.7899,
+    0.7938
+   ],
+   "beklenen": [
+    0.7977,
+    0.7938,
+    0.8093,
+    0.7899,
+    0.7938
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H04@k2 pass1_ort",
+   "olculen": 0.8140082,
+   "beklenen": "0.8140",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 9 (kaynak sutunu: tahlil-tur3.md s3.3)",
+   "kaynak_basamak": 4,
+   "fark": 8.2e-06,
+   "olculen_kaynak_basamagina": 0.814,
+   "seedler": [
+    0.809339,
+    0.809339,
+    0.817121,
+    0.81323,
+    0.821012
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81398,
+   "s0": 0.809339
+  },
+  {
+   "kontrol": "val H04@k3 pass1_ort",
+   "olculen": 0.8217902,
+   "beklenen": "0.8218",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 10 (kaynak sutunu: tahlil-tur3.md s3.3)",
+   "kaynak_basamak": 4,
+   "fark": 9.8e-06,
+   "olculen_kaynak_basamagina": 0.8218,
+   "seedler": [
+    0.821012,
+    0.81323,
+    0.828794,
+    0.81323,
+    0.832685
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.82178,
+   "s0": 0.821012
+  },
+  {
+   "kontrol": "val H04@k4 pass1_ort",
+   "olculen": 0.832685,
+   "beklenen": "0.8327",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 11 (kaynak sutunu: tahlil-tur3.md s3.3)",
+   "kaynak_basamak": 4,
+   "fark": 1.5e-05,
+   "olculen_kaynak_basamagina": 0.8327,
+   "seedler": [
+    0.836576,
+    0.828794,
+    0.836576,
+    0.821012,
+    0.840467
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8327,
+   "s0": 0.836576
+  },
+  {
+   "kontrol": "val H04 (k5; sampiyon) pass1_ort",
+   "olculen": 0.8389106000000001,
+   "beklenen": "0.8389",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 12 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 1.06e-05,
+   "olculen_kaynak_basamagina": 0.8389,
+   "seedler": [
+    0.848249,
+    0.836576,
+    0.844358,
+    0.824903,
+    0.840467
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83892,
+   "s0": 0.848249
+  },
+  {
+   "kontrol": "val H04 (k5; sampiyon) cagri_per_problem",
+   "olculen": 1.6334632,
+   "beklenen": "1.634",
+   "tolerans": 0.0005,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "ablasyon.csv satir 12 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 0.000537,
+   "olculen_kaynak_basamagina": 1.633,
+   "seedler": [
+    1.642023,
+    1.603113,
+    1.657588,
+    1.673152,
+    1.59144
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.6334,
+   "s0": 1.64202
+  },
+  {
+   "kontrol": "val H04 (k5; sampiyon) token_per_problem",
+   "olculen": 889.7819999999999,
+   "beklenen": "890",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 12 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 0,
+   "fark": 0.218,
+   "olculen_kaynak_basamagina": 890.0,
+   "seedler": [
+    852.39,
+    866.39,
+    949.14,
+    928.31,
+    852.68
+   ],
+   "yuvarlanmis_seedlerin_ort": 889.6,
+   "s0": 852.39
+  },
+  {
+   "kontrol": "val H04 (k5; sampiyon) pass1 seedler",
+   "olculen": [
+    0.8482,
+    0.8366,
+    0.8444,
+    0.8249,
+    0.8405
+   ],
+   "beklenen": [
+    0.8482,
+    0.8366,
+    0.8444,
+    0.8249,
+    0.8405
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val resample@2 pass1_ort",
+   "olculen": 0.7517512,
+   "beklenen": "0.7518",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 13 (kaynak sutunu: leaderboard.md)",
+   "kaynak_basamak": 4,
+   "fark": 4.88e-05,
+   "olculen_kaynak_basamagina": 0.7518,
+   "seedler": [
+    0.758755,
+    0.754864,
+    0.750973,
+    0.747082,
+    0.747082
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.75178,
+   "s0": 0.758755
+  },
+  {
+   "kontrol": "val resample6@3 pass1_ort",
+   "olculen": 0.7595332,
+   "beklenen": "0.7595",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 14 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 3.32e-05,
+   "olculen_kaynak_basamagina": 0.7595,
+   "seedler": [
+    0.762646,
+    0.758755,
+    0.758755,
+    0.754864,
+    0.762646
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.75954,
+   "s0": 0.762646
+  },
+  {
+   "kontrol": "val resample6@4 pass1_ort",
+   "olculen": 0.7610896,
+   "beklenen": "0.7611",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 15 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 1.04e-05,
+   "olculen_kaynak_basamagina": 0.7611,
+   "seedler": [
+    0.766537,
+    0.758755,
+    0.758755,
+    0.754864,
+    0.766537
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7611,
+   "s0": 0.766537
+  },
+  {
+   "kontrol": "val resample6@5 pass1_ort",
+   "olculen": 0.762646,
+   "beklenen": "0.7626",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 16 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 4.6e-05,
+   "olculen_kaynak_basamagina": 0.7626,
+   "seedler": [
+    0.766537,
+    0.758755,
+    0.762646,
+    0.758755,
+    0.766537
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.76264,
+   "s0": 0.766537
+  },
+  {
+   "kontrol": "val resample6@6 pass1_ort",
+   "olculen": 0.762646,
+   "beklenen": "0.7626",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 17 (kaynak sutunu: tahlil-tur2.md s1; k5-plani.md s6)",
+   "kaynak_basamak": 4,
+   "fark": 4.6e-05,
+   "olculen_kaynak_basamagina": 0.7626,
+   "seedler": [
+    0.766537,
+    0.758755,
+    0.762646,
+    0.758755,
+    0.766537
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.76264,
+   "s0": 0.766537
+  },
+  {
+   "kontrol": "val resample6@6 cagri_per_problem",
+   "olculen": 1.9089492000000001,
+   "beklenen": "1.879",
+   "tolerans": 0.0005,
+   "durum": "BILGI-KAYNAK-HATASI (s0 degeri)",
+   "kaynak": "ablasyon.csv satir 17 (kaynak sutunu: tahlil-tur2.md s1; k5-plani.md s6)",
+   "kaynak_basamak": 3,
+   "fark": 0.029949,
+   "olculen_kaynak_basamagina": 1.909,
+   "seedler": [
+    1.879377,
+    1.879377,
+    1.961089,
+    1.918288,
+    1.906615
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.9088,
+   "s0": 1.87938
+  },
+  {
+   "kontrol": "val resample6@6 pass1 seedler",
+   "olculen": [
+    0.7665,
+    0.7588,
+    0.7626,
+    0.7588,
+    0.7665
+   ],
+   "beklenen": [
+    0.7665,
+    0.7588,
+    0.7626,
+    0.7588,
+    0.7665
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val T08@1 pass1_ort",
+   "olculen": 0.7198441999999999,
+   "beklenen": "0.7198",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 18 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 4.42e-05,
+   "olculen_kaynak_basamagina": 0.7198,
+   "seedler": [
+    0.727626,
+    0.715953,
+    0.708171,
+    0.715953,
+    0.731518
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.71986,
+   "s0": 0.727626
+  },
+  {
+   "kontrol": "val T08@1 cagri_per_problem",
+   "olculen": 1.0,
+   "beklenen": "1.000",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 18 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 3,
+   "fark": 0.0,
+   "olculen_kaynak_basamagina": 1.0,
+   "seedler": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0,
+   "s0": 1.0
+  },
+  {
+   "kontrol": "val T08@1 token_per_problem",
+   "olculen": 211.978,
+   "beklenen": "212",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 18 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 0,
+   "fark": 0.022,
+   "olculen_kaynak_basamagina": 212.0,
+   "seedler": [
+    208.35,
+    211.19,
+    211.93,
+    213.53,
+    214.89
+   ],
+   "yuvarlanmis_seedlerin_ort": 212.0,
+   "s0": 208.35
+  },
+  {
+   "kontrol": "val T08@1 pass1 seedler",
+   "olculen": [
+    0.7276,
+    0.716,
+    0.7082,
+    0.716,
+    0.7315
+   ],
+   "beklenen": [
+    0.7276,
+    0.716,
+    0.7082,
+    0.716,
+    0.7315
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val T08@2 pass1_ort",
+   "olculen": 0.7603114,
+   "beklenen": "0.7603",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 19 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 1.14e-05,
+   "olculen_kaynak_basamagina": 0.7603,
+   "seedler": [
+    0.770428,
+    0.747082,
+    0.766537,
+    0.762646,
+    0.754864
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7603,
+   "s0": 0.770428
+  },
+  {
+   "kontrol": "val T08@2 cagri_per_problem",
+   "olculen": 1.2280156,
+   "beklenen": "1.228",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 19 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 3,
+   "fark": 1.6e-05,
+   "olculen_kaynak_basamagina": 1.228,
+   "seedler": [
+    1.214008,
+    1.233463,
+    1.241245,
+    1.241245,
+    1.210117
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.2278,
+   "s0": 1.21401
+  },
+  {
+   "kontrol": "val T08@2 token_per_problem",
+   "olculen": 266.09000000000003,
+   "beklenen": "266",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 19 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 0,
+   "fark": 0.09,
+   "olculen_kaynak_basamagina": 266.0,
+   "seedler": [
+    254.77,
+    267.96,
+    270.41,
+    272.05,
+    265.26
+   ],
+   "yuvarlanmis_seedlerin_ort": 266.0,
+   "s0": 254.77
+  },
+  {
+   "kontrol": "val T08@2 pass1 seedler",
+   "olculen": [
+    0.7704,
+    0.7471,
+    0.7665,
+    0.7626,
+    0.7549
+   ],
+   "beklenen": [
+    0.7704,
+    0.7471,
+    0.7665,
+    0.7626,
+    0.7549
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val T08@3 pass1_ort",
+   "olculen": 0.7696498,
+   "beklenen": "0.7696",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 20 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 4.98e-05,
+   "olculen_kaynak_basamagina": 0.7696,
+   "seedler": [
+    0.774319,
+    0.762646,
+    0.77821,
+    0.770428,
+    0.762646
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.76962,
+   "s0": 0.774319
+  },
+  {
+   "kontrol": "val T08@3 cagri_per_problem",
+   "olculen": 1.4093384,
+   "beklenen": "1.409",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 20 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 3,
+   "fark": 0.000338,
+   "olculen_kaynak_basamagina": 1.409,
+   "seedler": [
+    1.381323,
+    1.435798,
+    1.416342,
+    1.420233,
+    1.392996
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.4092,
+   "s0": 1.38132
+  },
+  {
+   "kontrol": "val T08@3 token_per_problem",
+   "olculen": 307.88,
+   "beklenen": "308",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 20 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 0,
+   "fark": 0.12,
+   "olculen_kaynak_basamagina": 308.0,
+   "seedler": [
+    291.62,
+    315.63,
+    309.74,
+    315.26,
+    307.15
+   ],
+   "yuvarlanmis_seedlerin_ort": 308.0,
+   "s0": 291.62
+  },
+  {
+   "kontrol": "val T08@4 pass1_ort",
+   "olculen": 0.7797664,
+   "beklenen": "0.7798",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 21 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 3.36e-05,
+   "olculen_kaynak_basamagina": 0.7798,
+   "seedler": [
+    0.793774,
+    0.770428,
+    0.789883,
+    0.774319,
+    0.770428
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.77976,
+   "s0": 0.793774
+  },
+  {
+   "kontrol": "val T08@4 cagri_per_problem",
+   "olculen": 1.5750972,
+   "beklenen": "1.575",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 21 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 3,
+   "fark": 9.7e-05,
+   "olculen_kaynak_basamagina": 1.575,
+   "seedler": [
+    1.536965,
+    1.618677,
+    1.571984,
+    1.587549,
+    1.560311
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.5752,
+   "s0": 1.53696
+  },
+  {
+   "kontrol": "val T08@4 token_per_problem",
+   "olculen": 347.246,
+   "beklenen": "347",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 21 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 0,
+   "fark": 0.246,
+   "olculen_kaynak_basamagina": 347.0,
+   "seedler": [
+    325.96,
+    359.42,
+    345.44,
+    354.88,
+    350.53
+   ],
+   "yuvarlanmis_seedlerin_ort": 347.2,
+   "s0": 325.96
+  },
+  {
+   "kontrol": "val T08@5 pass1_ort",
+   "olculen": 0.7828792,
+   "beklenen": "0.7829",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 22 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 4,
+   "fark": 2.08e-05,
+   "olculen_kaynak_basamagina": 0.7829,
+   "seedler": [
+    0.793774,
+    0.774319,
+    0.793774,
+    0.774319,
+    0.77821
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.78288,
+   "s0": 0.793774
+  },
+  {
+   "kontrol": "val T08@5 cagri_per_problem",
+   "olculen": 1.7268482,
+   "beklenen": "1.727",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 22 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 3,
+   "fark": 0.000152,
+   "olculen_kaynak_basamagina": 1.727,
+   "seedler": [
+    1.669261,
+    1.785992,
+    1.715953,
+    1.750973,
+    1.712062
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.7268,
+   "s0": 1.66926
+  },
+  {
+   "kontrol": "val T08@5 token_per_problem",
+   "olculen": 382.48,
+   "beklenen": "382",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 22 (kaynak sutunu: tahlil-tur2.md s2.1)",
+   "kaynak_basamak": 0,
+   "fark": 0.48,
+   "olculen_kaynak_basamagina": 382.0,
+   "seedler": [
+    355.29,
+    398.68,
+    377.33,
+    395.59,
+    385.51
+   ],
+   "yuvarlanmis_seedlerin_ort": 382.6,
+   "s0": 355.29
+  },
+  {
+   "kontrol": "val T08@6 pass1_ort",
+   "olculen": 0.7875484,
+   "beklenen": "0.7875",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 23 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 4.84e-05,
+   "olculen_kaynak_basamagina": 0.7875,
+   "seedler": [
+    0.793774,
+    0.782101,
+    0.801556,
+    0.77821,
+    0.782101
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.78756,
+   "s0": 0.793774
+  },
+  {
+   "kontrol": "val T08@6 cagri_per_problem",
+   "olculen": 1.8700388,
+   "beklenen": "1.870",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 23 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 3.9e-05,
+   "olculen_kaynak_basamagina": 1.87,
+   "seedler": [
+    1.793774,
+    1.941634,
+    1.848249,
+    1.914397,
+    1.85214
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.87,
+   "s0": 1.79377
+  },
+  {
+   "kontrol": "val T08@6 token_per_problem",
+   "olculen": 415.448,
+   "beklenen": "415",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 23 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 0,
+   "fark": 0.448,
+   "olculen_kaynak_basamagina": 415.0,
+   "seedler": [
+    382.67,
+    433.22,
+    406.28,
+    433.61,
+    421.46
+   ],
+   "yuvarlanmis_seedlerin_ort": 415.4,
+   "s0": 382.67
+  },
+  {
+   "kontrol": "val T08@6 pass1 seedler",
+   "olculen": [
+    0.7938,
+    0.7821,
+    0.8016,
+    0.7782,
+    0.7821
+   ],
+   "beklenen": [
+    0.7938,
+    0.7821,
+    0.8016,
+    0.7782,
+    0.7821
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H05 (taze baslangic; OLDUR) pass1_ort",
+   "olculen": 0.810895,
+   "beklenen": "0.8109",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 24 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 5e-06,
+   "olculen_kaynak_basamagina": 0.8109,
+   "seedler": [
+    0.821012,
+    0.801556,
+    0.81323,
+    0.817121,
+    0.801556
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8109,
+   "s0": 0.821012
+  },
+  {
+   "kontrol": "val H05 (taze baslangic; OLDUR) cagri_per_problem",
+   "olculen": 1.7346304,
+   "beklenen": "1.735",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 24 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 0.00037,
+   "olculen_kaynak_basamagina": 1.735,
+   "seedler": [
+    1.719844,
+    1.735409,
+    1.766537,
+    1.7393,
+    1.712062
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.7346,
+   "s0": 1.71984
+  },
+  {
+   "kontrol": "val H05 (taze baslangic; OLDUR) token_per_problem",
+   "olculen": 595.12,
+   "beklenen": "595",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 24 (kaynak sutunu: tahlil-tur2.md s1)",
+   "kaynak_basamak": 0,
+   "fark": 0.12,
+   "olculen_kaynak_basamagina": 595.0,
+   "seedler": [
+    596.49,
+    590.17,
+    588.75,
+    595.37,
+    604.82
+   ],
+   "yuvarlanmis_seedlerin_ort": 595.0,
+   "s0": 596.49
+  },
+  {
+   "kontrol": "val H05 (taze baslangic; OLDUR) pass1 seedler",
+   "olculen": [
+    0.821,
+    0.8016,
+    0.8132,
+    0.8171,
+    0.8016
+   ],
+   "beklenen": [
+    0.821,
+    0.8016,
+    0.8132,
+    0.8171,
+    0.8016
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val H06 (elestirmen; OLDUR) pass1_ort",
+   "olculen": 0.8350196,
+   "beklenen": "0.8350",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 25 (kaynak sutunu: tahlil-tur3.md s1)",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.835,
+   "seedler": [
+    0.844358,
+    0.840467,
+    0.832685,
+    0.836576,
+    0.821012
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83504,
+   "s0": 0.844358
+  },
+  {
+   "kontrol": "val H06 (elestirmen; OLDUR) cagri_per_problem",
+   "olculen": 2.8840466,
+   "beklenen": "2.884",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 25 (kaynak sutunu: tahlil-tur3.md s1)",
+   "kaynak_basamak": 3,
+   "fark": 4.7e-05,
+   "olculen_kaynak_basamagina": 2.884,
+   "seedler": [
+    2.875486,
+    2.863813,
+    2.918288,
+    2.914397,
+    2.848249
+   ],
+   "yuvarlanmis_seedlerin_ort": 2.8838,
+   "s0": 2.87549
+  },
+  {
+   "kontrol": "val H06 (elestirmen; OLDUR) token_per_problem",
+   "olculen": 1518.936,
+   "beklenen": "1519",
+   "tolerans": 0.5,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 25 (kaynak sutunu: tahlil-tur3.md s1)",
+   "kaynak_basamak": 0,
+   "fark": 0.064,
+   "olculen_kaynak_basamagina": 1519.0,
+   "seedler": [
+    1473.87,
+    1497.26,
+    1589.01,
+    1552.23,
+    1482.31
+   ],
+   "yuvarlanmis_seedlerin_ort": 1518.8,
+   "s0": 1473.87
+  },
+  {
+   "kontrol": "val H06 (elestirmen; OLDUR) pass1 seedler",
+   "olculen": [
+    0.8444,
+    0.8405,
+    0.8327,
+    0.8366,
+    0.821
+   ],
+   "beklenen": [
+    0.8444,
+    0.8405,
+    0.8327,
+    0.8366,
+    0.821
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test baseline (tek-pas) pass1_ort",
+   "olculen": 0.8243904,
+   "beklenen": "0.8244",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 27 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 9.6e-06,
+   "olculen_kaynak_basamagina": 0.8244,
+   "seedler": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.82442,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test baseline (tek-pas) cagri_per_problem",
+   "olculen": 1.0,
+   "beklenen": "1.000",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 27 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.0,
+   "olculen_kaynak_basamagina": 1.0,
+   "seedler": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0,
+   "s0": 1.0
+  },
+  {
+   "kontrol": "test baseline (tek-pas) token_per_problem",
+   "olculen": 348.622,
+   "beklenen": "348.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 27 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.022,
+   "olculen_kaynak_basamagina": 348.6,
+   "seedler": [
+    347.49,
+    342.84,
+    343.43,
+    353.92,
+    355.43
+   ],
+   "yuvarlanmis_seedlerin_ort": 348.6,
+   "s0": 347.49
+  },
+  {
+   "kontrol": "test baseline (tek-pas) pass1 seedler",
+   "olculen": [
+    0.8232,
+    0.8232,
+    0.8171,
+    0.8232,
+    0.8354
+   ],
+   "beklenen": [
+    0.8232,
+    0.8232,
+    0.8171,
+    0.8232,
+    0.8354
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H01 (=H03@k1) pass1_ort",
+   "olculen": 0.8390244,
+   "beklenen": "0.8390",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 28 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 2.44e-05,
+   "olculen_kaynak_basamagina": 0.839,
+   "seedler": [
+    0.823171,
+    0.835366,
+    0.835366,
+    0.841463,
+    0.859756
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83906,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test H01 (=H03@k1) cagri_per_problem",
+   "olculen": 1.0658538,
+   "beklenen": "1.066",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 28 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000146,
+   "olculen_kaynak_basamagina": 1.066,
+   "seedler": [
+    1.054878,
+    1.067073,
+    1.073171,
+    1.060976,
+    1.073171
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0658,
+   "s0": 1.05488
+  },
+  {
+   "kontrol": "test H01 (=H03@k1) token_per_problem",
+   "olculen": 387.936,
+   "beklenen": "387.9",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 28 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.036,
+   "olculen_kaynak_basamagina": 387.9,
+   "seedler": [
+    380.63,
+    381.01,
+    389.18,
+    390.24,
+    398.62
+   ],
+   "yuvarlanmis_seedlerin_ort": 387.92,
+   "s0": 380.63
+  },
+  {
+   "kontrol": "test H01 (=H03@k1) pass1 seedler",
+   "olculen": [
+    0.8232,
+    0.8354,
+    0.8354,
+    0.8415,
+    0.8598
+   ],
+   "beklenen": [
+    0.8232,
+    0.8354,
+    0.8354,
+    0.8415,
+    0.8598
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H03@k2 pass1_ort",
+   "olculen": 0.8487806,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 29 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 1.94e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.829268,
+    0.853659,
+    0.847561,
+    0.847561,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.829268
+  },
+  {
+   "kontrol": "test H03@k2 cagri_per_problem",
+   "olculen": 1.1109757999999998,
+   "beklenen": "1.111",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 29 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 2.4e-05,
+   "olculen_kaynak_basamagina": 1.111,
+   "seedler": [
+    1.109756,
+    1.115854,
+    1.115854,
+    1.097561,
+    1.115854
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1112,
+   "s0": 1.10976
+  },
+  {
+   "kontrol": "test H03@k2 token_per_problem",
+   "olculen": 427.56399999999996,
+   "beklenen": "427.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 29 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.036,
+   "olculen_kaynak_basamagina": 427.6,
+   "seedler": [
+    426.27,
+    420.52,
+    435.32,
+    420.51,
+    435.2
+   ],
+   "yuvarlanmis_seedlerin_ort": 427.56,
+   "s0": 426.27
+  },
+  {
+   "kontrol": "test H03@k2 pass1 seedler",
+   "olculen": [
+    0.8293,
+    0.8537,
+    0.8476,
+    0.8476,
+    0.8659
+   ],
+   "beklenen": [
+    0.8293,
+    0.8537,
+    0.8476,
+    0.8476,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H03@k3 pass1_ort",
+   "olculen": 0.8548782,
+   "beklenen": "0.8549",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 30 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 2.18e-05,
+   "olculen_kaynak_basamagina": 0.8549,
+   "seedler": [
+    0.835366,
+    0.859756,
+    0.859756,
+    0.853659,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.85492,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test H03@k3 cagri_per_problem",
+   "olculen": 1.1451218,
+   "beklenen": "1.145",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 30 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000122,
+   "olculen_kaynak_basamagina": 1.145,
+   "seedler": [
+    1.158537,
+    1.146341,
+    1.146341,
+    1.128049,
+    1.146341
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.145,
+   "s0": 1.15854
+  },
+  {
+   "kontrol": "test H03@k3 token_per_problem",
+   "olculen": 465.09999999999997,
+   "beklenen": "465.1",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 30 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.0,
+   "olculen_kaynak_basamagina": 465.1,
+   "seedler": [
+    478.63,
+    453.38,
+    469.77,
+    453.51,
+    470.21
+   ],
+   "yuvarlanmis_seedlerin_ort": 465.1,
+   "s0": 478.63
+  },
+  {
+   "kontrol": "test H03@k3 pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8598,
+    0.8598,
+    0.8537,
+    0.8659
+   ],
+   "beklenen": [
+    0.8354,
+    0.8598,
+    0.8598,
+    0.8537,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H03@k4 pass1_ort",
+   "olculen": 0.8597562,
+   "beklenen": "0.8598",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 31 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 4.38e-05,
+   "olculen_kaynak_basamagina": 0.8598,
+   "seedler": [
+    0.841463,
+    0.865854,
+    0.865854,
+    0.853659,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8598,
+   "s0": 0.841463
+  },
+  {
+   "kontrol": "test H03@k4 cagri_per_problem",
+   "olculen": 1.1719512,
+   "beklenen": "1.172",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 31 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 4.9e-05,
+   "olculen_kaynak_basamagina": 1.172,
+   "seedler": [
+    1.195122,
+    1.170732,
+    1.164634,
+    1.152439,
+    1.176829
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.172,
+   "s0": 1.19512
+  },
+  {
+   "kontrol": "test H03@k4 token_per_problem",
+   "olculen": 502.406,
+   "beklenen": "502.4",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 31 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.006,
+   "olculen_kaynak_basamagina": 502.4,
+   "seedler": [
+    525.75,
+    485.18,
+    497.7,
+    490.54,
+    512.86
+   ],
+   "yuvarlanmis_seedlerin_ort": 502.42,
+   "s0": 525.75
+  },
+  {
+   "kontrol": "test H03@k4 pass1 seedler",
+   "olculen": [
+    0.8415,
+    0.8659,
+    0.8659,
+    0.8537,
+    0.872
+   ],
+   "beklenen": [
+    0.8415,
+    0.8659,
+    0.8659,
+    0.8537,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H03 (k5) pass1_ort",
+   "olculen": 0.8621952,
+   "beklenen": "0.8622",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 32 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 4.8e-06,
+   "olculen_kaynak_basamagina": 0.8622,
+   "seedler": [
+    0.847561,
+    0.865854,
+    0.865854,
+    0.859756,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.86224,
+   "s0": 0.847561
+  },
+  {
+   "kontrol": "test H03 (k5) cagri_per_problem",
+   "olculen": 1.1939024,
+   "beklenen": "1.194",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 32 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 9.8e-05,
+   "olculen_kaynak_basamagina": 1.194,
+   "seedler": [
+    1.22561,
+    1.189024,
+    1.176829,
+    1.176829,
+    1.20122
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.194,
+   "s0": 1.22561
+  },
+  {
+   "kontrol": "test H03 (k5) token_per_problem",
+   "olculen": 538.93,
+   "beklenen": "538.9",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 32 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.03,
+   "olculen_kaynak_basamagina": 538.9,
+   "seedler": [
+    575.04,
+    515.6,
+    517.76,
+    533.34,
+    552.91
+   ],
+   "yuvarlanmis_seedlerin_ort": 538.92,
+   "s0": 575.04
+  },
+  {
+   "kontrol": "test H03 (k5) pass1 seedler",
+   "olculen": [
+    0.8476,
+    0.8659,
+    0.8659,
+    0.8598,
+    0.872
+   ],
+   "beklenen": [
+    0.8476,
+    0.8659,
+    0.8659,
+    0.8598,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H02 (=H04@k1) pass1_ort",
+   "olculen": 0.8414632,
+   "beklenen": "0.8415",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 33 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 3.68e-05,
+   "olculen_kaynak_basamagina": 0.8415,
+   "seedler": [
+    0.835366,
+    0.841463,
+    0.829268,
+    0.841463,
+    0.859756
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8415,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test H02 (=H04@k1) cagri_per_problem",
+   "olculen": 1.0658538,
+   "beklenen": "1.066",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 33 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000146,
+   "olculen_kaynak_basamagina": 1.066,
+   "seedler": [
+    1.054878,
+    1.067073,
+    1.073171,
+    1.060976,
+    1.073171
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0658,
+   "s0": 1.05488
+  },
+  {
+   "kontrol": "test H02 (=H04@k1) token_per_problem",
+   "olculen": 390.18,
+   "beklenen": "390.2",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 33 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.02,
+   "olculen_kaynak_basamagina": 390.2,
+   "seedler": [
+    382.51,
+    384.0,
+    389.73,
+    392.26,
+    402.4
+   ],
+   "yuvarlanmis_seedlerin_ort": 390.18,
+   "s0": 382.51
+  },
+  {
+   "kontrol": "test H02 (=H04@k1) pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8415,
+    0.8293,
+    0.8415,
+    0.8598
+   ],
+   "beklenen": [
+    0.8354,
+    0.8415,
+    0.8293,
+    0.8415,
+    0.8598
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H04@k2 pass1_ort",
+   "olculen": 0.8560976,
+   "beklenen": "0.8561",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 34 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 2.4e-06,
+   "olculen_kaynak_basamagina": 0.8561,
+   "seedler": [
+    0.859756,
+    0.859756,
+    0.835366,
+    0.847561,
+    0.878049
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.85612,
+   "s0": 0.859756
+  },
+  {
+   "kontrol": "test H04@k2 cagri_per_problem",
+   "olculen": 1.1109756,
+   "beklenen": "1.111",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 34 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 2.4e-05,
+   "olculen_kaynak_basamagina": 1.111,
+   "seedler": [
+    1.097561,
+    1.109756,
+    1.128049,
+    1.097561,
+    1.121951
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1112,
+   "s0": 1.09756
+  },
+  {
+   "kontrol": "test H04@k2 token_per_problem",
+   "olculen": 431.182,
+   "beklenen": "431.2",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 34 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.018,
+   "olculen_kaynak_basamagina": 431.2,
+   "seedler": [
+    421.35,
+    421.54,
+    440.42,
+    426.32,
+    446.28
+   ],
+   "yuvarlanmis_seedlerin_ort": 431.18,
+   "s0": 421.35
+  },
+  {
+   "kontrol": "test H04@k2 pass1 seedler",
+   "olculen": [
+    0.8598,
+    0.8598,
+    0.8354,
+    0.8476,
+    0.878
+   ],
+   "beklenen": [
+    0.8598,
+    0.8598,
+    0.8354,
+    0.8476,
+    0.878
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H04@k3 pass1_ort",
+   "olculen": 0.8634148,
+   "beklenen": "0.8634",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 35 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 1.48e-05,
+   "olculen_kaynak_basamagina": 0.8634,
+   "seedler": [
+    0.859756,
+    0.878049,
+    0.835366,
+    0.853659,
+    0.890244
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.86342,
+   "s0": 0.859756
+  },
+  {
+   "kontrol": "test H04@k3 cagri_per_problem",
+   "olculen": 1.1414634,
+   "beklenen": "1.142",
+   "tolerans": 0.0005,
+   "durum": "BILGI-YUVARLAMA",
+   "kaynak": "ablasyon.csv satir 35 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000537,
+   "olculen_kaynak_basamagina": 1.141,
+   "seedler": [
+    1.115854,
+    1.134146,
+    1.176829,
+    1.128049,
+    1.152439
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1414,
+   "s0": 1.11585
+  },
+  {
+   "kontrol": "test H04@k3 token_per_problem",
+   "olculen": 467.21999999999997,
+   "beklenen": "467.2",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 35 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.02,
+   "olculen_kaynak_basamagina": 467.2,
+   "seedler": [
+    444.01,
+    446.07,
+    501.39,
+    462.29,
+    482.34
+   ],
+   "yuvarlanmis_seedlerin_ort": 467.22,
+   "s0": 444.01
+  },
+  {
+   "kontrol": "test H04@k3 pass1 seedler",
+   "olculen": [
+    0.8598,
+    0.878,
+    0.8354,
+    0.8537,
+    0.8902
+   ],
+   "beklenen": [
+    0.8598,
+    0.878,
+    0.8354,
+    0.8537,
+    0.8902
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H04@k4 pass1_ort",
+   "olculen": 0.8670734,
+   "beklenen": "0.8671",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 36 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 2.66e-05,
+   "olculen_kaynak_basamagina": 0.8671,
+   "seedler": [
+    0.865854,
+    0.878049,
+    0.835366,
+    0.865854,
+    0.890244
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.86708,
+   "s0": 0.865854
+  },
+  {
+   "kontrol": "test H04@k4 cagri_per_problem",
+   "olculen": 1.1634146,
+   "beklenen": "1.163",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 36 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000415,
+   "olculen_kaynak_basamagina": 1.163,
+   "seedler": [
+    1.134146,
+    1.140244,
+    1.219512,
+    1.152439,
+    1.170732
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1634,
+   "s0": 1.13415
+  },
+  {
+   "kontrol": "test H04@k4 token_per_problem",
+   "olculen": 501.28,
+   "beklenen": "501.3",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 36 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.02,
+   "olculen_kaynak_basamagina": 501.3,
+   "seedler": [
+    476.99,
+    453.54,
+    568.66,
+    494.29,
+    512.92
+   ],
+   "yuvarlanmis_seedlerin_ort": 501.28,
+   "s0": 476.99
+  },
+  {
+   "kontrol": "test H04@k4 pass1 seedler",
+   "olculen": [
+    0.8659,
+    0.878,
+    0.8354,
+    0.8659,
+    0.8902
+   ],
+   "beklenen": [
+    0.8659,
+    0.878,
+    0.8354,
+    0.8659,
+    0.8902
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test H04 (k5; sampiyon) pass1_ort",
+   "olculen": 0.8719514,
+   "beklenen": "0.8720",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 37 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 4.86e-05,
+   "olculen_kaynak_basamagina": 0.872,
+   "seedler": [
+    0.865854,
+    0.878049,
+    0.853659,
+    0.865854,
+    0.896341
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.87196,
+   "s0": 0.865854
+  },
+  {
+   "kontrol": "test H04 (k5; sampiyon) cagri_per_problem",
+   "olculen": 1.181707,
+   "beklenen": "1.182",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 37 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000293,
+   "olculen_kaynak_basamagina": 1.182,
+   "seedler": [
+    1.146341,
+    1.146341,
+    1.262195,
+    1.164634,
+    1.189024
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1816,
+   "s0": 1.14634
+  },
+  {
+   "kontrol": "test H04 (k5; sampiyon) token_per_problem",
+   "olculen": 535.404,
+   "beklenen": "535.4",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 37 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.004,
+   "olculen_kaynak_basamagina": 535.4,
+   "seedler": [
+    504.05,
+    462.36,
+    648.71,
+    512.69,
+    549.21
+   ],
+   "yuvarlanmis_seedlerin_ort": 535.42,
+   "s0": 504.05
+  },
+  {
+   "kontrol": "test H04 (k5; sampiyon) pass1 seedler",
+   "olculen": [
+    0.8659,
+    0.878,
+    0.8537,
+    0.8659,
+    0.8963
+   ],
+   "beklenen": [
+    0.8659,
+    0.878,
+    0.8537,
+    0.8659,
+    0.8963
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test R6@2 pass1_ort",
+   "olculen": 0.8353658,
+   "beklenen": "0.8354",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 38 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 3.42e-05,
+   "olculen_kaynak_basamagina": 0.8354,
+   "seedler": [
+    0.829268,
+    0.835366,
+    0.835366,
+    0.829268,
+    0.847561
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8354,
+   "s0": 0.829268
+  },
+  {
+   "kontrol": "test R6@2 cagri_per_problem",
+   "olculen": 1.0658538,
+   "beklenen": "1.066",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 38 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000146,
+   "olculen_kaynak_basamagina": 1.066,
+   "seedler": [
+    1.054878,
+    1.067073,
+    1.073171,
+    1.060976,
+    1.073171
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0658,
+   "s0": 1.05488
+  },
+  {
+   "kontrol": "test R6@2 token_per_problem",
+   "olculen": 372.738,
+   "beklenen": "372.7",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 38 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.038,
+   "olculen_kaynak_basamagina": 372.7,
+   "seedler": [
+    368.31,
+    368.0,
+    370.77,
+    375.63,
+    380.98
+   ],
+   "yuvarlanmis_seedlerin_ort": 372.74,
+   "s0": 368.31
+  },
+  {
+   "kontrol": "test R6@2 pass1 seedler",
+   "olculen": [
+    0.8293,
+    0.8354,
+    0.8354,
+    0.8293,
+    0.8476
+   ],
+   "beklenen": [
+    0.8293,
+    0.8354,
+    0.8354,
+    0.8293,
+    0.8476
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test R6@3 (kesifsel) pass1_ort",
+   "olculen": 0.8439026000000001,
+   "beklenen": "0.8439",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 39 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 2.6e-06,
+   "olculen_kaynak_basamagina": 0.8439,
+   "seedler": [
+    0.835366,
+    0.835366,
+    0.847561,
+    0.835366,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84394,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test R6@3 (kesifsel) cagri_per_problem",
+   "olculen": 1.1170731999999999,
+   "beklenen": "1.117",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 39 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 7.3e-05,
+   "olculen_kaynak_basamagina": 1.117,
+   "seedler": [
+    1.103659,
+    1.121951,
+    1.121951,
+    1.109756,
+    1.128049
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1172,
+   "s0": 1.10366
+  },
+  {
+   "kontrol": "test R6@3 (kesifsel) token_per_problem",
+   "olculen": 391.256,
+   "beklenen": "391.3",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 39 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.044,
+   "olculen_kaynak_basamagina": 391.3,
+   "seedler": [
+    385.78,
+    388.38,
+    388.02,
+    393.22,
+    400.88
+   ],
+   "yuvarlanmis_seedlerin_ort": 391.26,
+   "s0": 385.78
+  },
+  {
+   "kontrol": "test R6@3 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8354,
+    0.8476,
+    0.8354,
+    0.8659
+   ],
+   "beklenen": [
+    0.8354,
+    0.8354,
+    0.8476,
+    0.8354,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test R6@4 (kesifsel) pass1_ort",
+   "olculen": 0.847561,
+   "beklenen": "0.8476",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 40 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 3.9e-05,
+   "olculen_kaynak_basamagina": 0.8476,
+   "seedler": [
+    0.841463,
+    0.847561,
+    0.847561,
+    0.835366,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8476,
+   "s0": 0.841463
+  },
+  {
+   "kontrol": "test R6@4 (kesifsel) cagri_per_problem",
+   "olculen": 1.159756,
+   "beklenen": "1.160",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 40 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 0.000244,
+   "olculen_kaynak_basamagina": 1.16,
+   "seedler": [
+    1.146341,
+    1.176829,
+    1.158537,
+    1.152439,
+    1.164634
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1598,
+   "s0": 1.14634
+  },
+  {
+   "kontrol": "test R6@4 (kesifsel) token_per_problem",
+   "olculen": 406.558,
+   "beklenen": "406.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 40 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.042,
+   "olculen_kaynak_basamagina": 406.6,
+   "seedler": [
+    401.37,
+    407.91,
+    401.15,
+    409.09,
+    413.27
+   ],
+   "yuvarlanmis_seedlerin_ort": 406.56,
+   "s0": 401.37
+  },
+  {
+   "kontrol": "test R6@4 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8354,
+    0.8659
+   ],
+   "beklenen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8354,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test R6@5 (kesifsel) pass1_ort",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 41 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.841463,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.841463
+  },
+  {
+   "kontrol": "test R6@5 (kesifsel) cagri_per_problem",
+   "olculen": 1.1987806,
+   "beklenen": "1.199",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 41 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 0.000219,
+   "olculen_kaynak_basamagina": 1.199,
+   "seedler": [
+    1.182927,
+    1.219512,
+    1.195122,
+    1.195122,
+    1.20122
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1988,
+   "s0": 1.18293
+  },
+  {
+   "kontrol": "test R6@5 (kesifsel) token_per_problem",
+   "olculen": 420.594,
+   "beklenen": "420.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 41 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.006,
+   "olculen_kaynak_basamagina": 420.6,
+   "seedler": [
+    413.66,
+    423.91,
+    414.02,
+    425.42,
+    425.96
+   ],
+   "yuvarlanmis_seedlerin_ort": 420.6,
+   "s0": 413.66
+  },
+  {
+   "kontrol": "test R6@5 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.8659
+   ],
+   "beklenen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test R6@6 pass1_ort",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 42 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.841463,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.841463
+  },
+  {
+   "kontrol": "test R6@6 cagri_per_problem",
+   "olculen": 1.2365852,
+   "beklenen": "1.237",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 42 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000415,
+   "olculen_kaynak_basamagina": 1.237,
+   "seedler": [
+    1.219512,
+    1.262195,
+    1.231707,
+    1.231707,
+    1.237805
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.2368,
+   "s0": 1.21951
+  },
+  {
+   "kontrol": "test R6@6 token_per_problem",
+   "olculen": 434.024,
+   "beklenen": "434.0",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 42 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.024,
+   "olculen_kaynak_basamagina": 434.0,
+   "seedler": [
+    426.28,
+    440.05,
+    426.8,
+    438.44,
+    438.55
+   ],
+   "yuvarlanmis_seedlerin_ort": 434.04,
+   "s0": 426.28
+  },
+  {
+   "kontrol": "test R6@6 pass1 seedler",
+   "olculen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.8659
+   ],
+   "beklenen": [
+    0.8415,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@1 pass1_ort",
+   "olculen": 0.812195,
+   "beklenen": "0.8122",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 43 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 5e-06,
+   "olculen_kaynak_basamagina": 0.8122,
+   "seedler": [
+    0.804878,
+    0.804878,
+    0.817073,
+    0.792683,
+    0.841463
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81222,
+   "s0": 0.804878
+  },
+  {
+   "kontrol": "test T08@1 cagri_per_problem",
+   "olculen": 1.0,
+   "beklenen": "1.000",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 43 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.0,
+   "olculen_kaynak_basamagina": 1.0,
+   "seedler": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0,
+   "s0": 1.0
+  },
+  {
+   "kontrol": "test T08@1 token_per_problem",
+   "olculen": 347.314,
+   "beklenen": "347.3",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 43 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.014,
+   "olculen_kaynak_basamagina": 347.3,
+   "seedler": [
+    350.24,
+    345.2,
+    349.25,
+    348.12,
+    343.76
+   ],
+   "yuvarlanmis_seedlerin_ort": 347.3,
+   "s0": 350.24
+  },
+  {
+   "kontrol": "test T08@1 pass1 seedler",
+   "olculen": [
+    0.8049,
+    0.8049,
+    0.8171,
+    0.7927,
+    0.8415
+   ],
+   "beklenen": [
+    0.8049,
+    0.8049,
+    0.8171,
+    0.7927,
+    0.8415
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@2 pass1_ort",
+   "olculen": 0.8317074,
+   "beklenen": "0.8317",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 44 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 7.4e-06,
+   "olculen_kaynak_basamagina": 0.8317,
+   "seedler": [
+    0.823171,
+    0.817073,
+    0.841463,
+    0.810976,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83174,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test T08@2 cagri_per_problem",
+   "olculen": 1.0780488,
+   "beklenen": "1.078",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 44 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 4.9e-05,
+   "olculen_kaynak_basamagina": 1.078,
+   "seedler": [
+    1.079268,
+    1.079268,
+    1.073171,
+    1.085366,
+    1.073171
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.0778,
+   "s0": 1.07927
+  },
+  {
+   "kontrol": "test T08@2 token_per_problem",
+   "olculen": 376.922,
+   "beklenen": "376.9",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 44 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.022,
+   "olculen_kaynak_basamagina": 376.9,
+   "seedler": [
+    377.91,
+    371.82,
+    376.47,
+    377.89,
+    380.52
+   ],
+   "yuvarlanmis_seedlerin_ort": 376.92,
+   "s0": 377.91
+  },
+  {
+   "kontrol": "test T08@2 pass1 seedler",
+   "olculen": [
+    0.8232,
+    0.8171,
+    0.8415,
+    0.811,
+    0.8659
+   ],
+   "beklenen": [
+    0.8232,
+    0.8171,
+    0.8415,
+    0.811,
+    0.8659
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@3 (kesifsel) pass1_ort",
+   "olculen": 0.8439022,
+   "beklenen": "0.8439",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 45 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 2.2e-06,
+   "olculen_kaynak_basamagina": 0.8439,
+   "seedler": [
+    0.829268,
+    0.841463,
+    0.841463,
+    0.835366,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84394,
+   "s0": 0.829268
+  },
+  {
+   "kontrol": "test T08@3 (kesifsel) cagri_per_problem",
+   "olculen": 1.1353656,
+   "beklenen": "1.135",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 45 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 0.000366,
+   "olculen_kaynak_basamagina": 1.135,
+   "seedler": [
+    1.140244,
+    1.146341,
+    1.121951,
+    1.146341,
+    1.121951
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1352,
+   "s0": 1.14024
+  },
+  {
+   "kontrol": "test T08@3 (kesifsel) token_per_problem",
+   "olculen": 398.55,
+   "beklenen": "398.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 45 (kaynak sutunu: test_kilitli.json test_pass1_n3 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.05,
+   "olculen_kaynak_basamagina": 398.6,
+   "seedler": [
+    399.65,
+    395.1,
+    400.68,
+    399.46,
+    397.86
+   ],
+   "yuvarlanmis_seedlerin_ort": 398.56,
+   "s0": 399.65
+  },
+  {
+   "kontrol": "test T08@3 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8293,
+    0.8415,
+    0.8415,
+    0.8354,
+    0.872
+   ],
+   "beklenen": [
+    0.8293,
+    0.8415,
+    0.8415,
+    0.8354,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@4 (kesifsel) pass1_ort",
+   "olculen": 0.8475608,
+   "beklenen": "0.8476",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 46 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 3.92e-05,
+   "olculen_kaynak_basamagina": 0.8476,
+   "seedler": [
+    0.835366,
+    0.841463,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8476,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test T08@4 (kesifsel) cagri_per_problem",
+   "olculen": 1.1780488,
+   "beklenen": "1.178",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 46 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 4.9e-05,
+   "olculen_kaynak_basamagina": 1.178,
+   "seedler": [
+    1.189024,
+    1.189024,
+    1.170732,
+    1.182927,
+    1.158537
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.1782,
+   "s0": 1.18902
+  },
+  {
+   "kontrol": "test T08@4 (kesifsel) token_per_problem",
+   "olculen": 415.026,
+   "beklenen": "415.0",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 46 (kaynak sutunu: test_kilitli.json test_pass1_n4 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.026,
+   "olculen_kaynak_basamagina": 415.0,
+   "seedler": [
+    417.4,
+    410.94,
+    422.14,
+    413.05,
+    411.6
+   ],
+   "yuvarlanmis_seedlerin_ort": 415.02,
+   "s0": 417.4
+  },
+  {
+   "kontrol": "test T08@4 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8415,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "beklenen": [
+    0.8354,
+    0.8415,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@5 (kesifsel) pass1_ort",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 47 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.835366,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test T08@5 (kesifsel) cagri_per_problem",
+   "olculen": 1.2170732,
+   "beklenen": "1.217",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 47 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 3,
+   "fark": 7.3e-05,
+   "olculen_kaynak_basamagina": 1.217,
+   "seedler": [
+    1.231707,
+    1.231707,
+    1.213415,
+    1.213415,
+    1.195122
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.217,
+   "s0": 1.23171
+  },
+  {
+   "kontrol": "test T08@5 (kesifsel) token_per_problem",
+   "olculen": 429.582,
+   "beklenen": "429.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 47 (kaynak sutunu: test_kilitli.json test_pass1_n5 (on-kayit disi okuma))",
+   "kaynak_basamak": 1,
+   "fark": 0.018,
+   "olculen_kaynak_basamagina": 429.6,
+   "seedler": [
+    432.27,
+    426.93,
+    439.7,
+    423.97,
+    425.04
+   ],
+   "yuvarlanmis_seedlerin_ort": 429.58,
+   "s0": 432.27
+  },
+  {
+   "kontrol": "test T08@5 (kesifsel) pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "beklenen": [
+    0.8354,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "test T08@6 pass1_ort",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 48 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.835366,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test T08@6 cagri_per_problem",
+   "olculen": 1.254878,
+   "beklenen": "1.255",
+   "tolerans": 0.0005,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 48 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 3,
+   "fark": 0.000122,
+   "olculen_kaynak_basamagina": 1.255,
+   "seedler": [
+    1.27439,
+    1.268293,
+    1.256098,
+    1.243902,
+    1.231707
+   ],
+   "yuvarlanmis_seedlerin_ort": 1.2548,
+   "s0": 1.27439
+  },
+  {
+   "kontrol": "test T08@6 token_per_problem",
+   "olculen": 444.636,
+   "beklenen": "444.6",
+   "tolerans": 0.05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv satir 48 (kaynak sutunu: k5-istatistik.json; metrics.json)",
+   "kaynak_basamak": 1,
+   "fark": 0.036,
+   "olculen_kaynak_basamagina": 444.6,
+   "seedler": [
+    447.21,
+    441.29,
+    460.98,
+    435.02,
+    438.68
+   ],
+   "yuvarlanmis_seedlerin_ort": 444.64,
+   "s0": 447.21
+  },
+  {
+   "kontrol": "test T08@6 pass1 seedler",
+   "olculen": [
+    0.8354,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "beklenen": [
+    0.8354,
+    0.8476,
+    0.8476,
+    0.8415,
+    0.872
+   ],
+   "tolerans": 5.0001000000000005e-05,
+   "durum": "GECTI",
+   "kaynak": "ablasyon.csv"
+  },
+  {
+   "kontrol": "val baseline@1 pass1_ort (gunluk/manifest)",
+   "olculen": 0.7291828,
+   "beklenen": "0.7292",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 1.72e-05,
+   "olculen_kaynak_basamagina": 0.7292,
+   "seedler": [
+    0.7393,
+    0.723735,
+    0.731518,
+    0.727626,
+    0.723735
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.72916,
+   "s0": 0.7393
+  },
+  {
+   "kontrol": "val H01@1 pass1_ort (gunluk/manifest)",
+   "olculen": 0.7821009999999999,
+   "beklenen": "0.7821",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 1e-06,
+   "olculen_kaynak_basamagina": 0.7821,
+   "seedler": [
+    0.789883,
+    0.774319,
+    0.789883,
+    0.77821,
+    0.77821
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7821,
+   "s0": 0.789883
+  },
+  {
+   "kontrol": "val H02@1 pass1_ort (gunluk/manifest)",
+   "olculen": 0.796887,
+   "beklenen": "0.7969",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 1.3e-05,
+   "olculen_kaynak_basamagina": 0.7969,
+   "seedler": [
+    0.797665,
+    0.793774,
+    0.809339,
+    0.789883,
+    0.793774
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.7969,
+   "s0": 0.797665
+  },
+  {
+   "kontrol": "val H03@5 pass1_ort (gunluk/manifest)",
+   "olculen": 0.8155644,
+   "beklenen": "0.8156",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 3.56e-05,
+   "olculen_kaynak_basamagina": 0.8156,
+   "seedler": [
+    0.828794,
+    0.797665,
+    0.828794,
+    0.809339,
+    0.81323
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81556,
+   "s0": 0.828794
+  },
+  {
+   "kontrol": "val H04@5 pass1_ort (gunluk/manifest)",
+   "olculen": 0.8389106000000001,
+   "beklenen": "0.8389",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 1.06e-05,
+   "olculen_kaynak_basamagina": 0.8389,
+   "seedler": [
+    0.848249,
+    0.836576,
+    0.844358,
+    0.824903,
+    0.840467
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83892,
+   "s0": 0.848249
+  },
+  {
+   "kontrol": "val H05@5 pass1_ort (gunluk/manifest)",
+   "olculen": 0.810895,
+   "beklenen": "0.8109",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 5e-06,
+   "olculen_kaynak_basamagina": 0.8109,
+   "seedler": [
+    0.821012,
+    0.801556,
+    0.81323,
+    0.817121,
+    0.801556
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8109,
+   "s0": 0.821012
+  },
+  {
+   "kontrol": "val H06@k5+elestiri pass1_ort (gunluk/manifest)",
+   "olculen": 0.8350196,
+   "beklenen": "0.8350",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.835,
+   "seedler": [
+    0.844358,
+    0.840467,
+    0.832685,
+    0.836576,
+    0.821012
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83504,
+   "s0": 0.844358
+  },
+  {
+   "kontrol": "val baseline_resample@2 pass1_ort (gunluk/manifest)",
+   "olculen": 0.7517512,
+   "beklenen": "0.7518",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 4.88e-05,
+   "olculen_kaynak_basamagina": 0.7518,
+   "seedler": [
+    0.758755,
+    0.754864,
+    0.750973,
+    0.747082,
+    0.747082
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.75178,
+   "s0": 0.758755
+  },
+  {
+   "kontrol": "val R6@6 pass1_ort (gunluk/manifest)",
+   "olculen": 0.762646,
+   "beklenen": "0.7626",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 4.6e-05,
+   "olculen_kaynak_basamagina": 0.7626,
+   "seedler": [
+    0.766537,
+    0.758755,
+    0.762646,
+    0.758755,
+    0.766537
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.76264,
+   "s0": 0.766537
+  },
+  {
+   "kontrol": "val T08@6 pass1_ort (gunluk/manifest)",
+   "olculen": 0.7875484,
+   "beklenen": "0.7875",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "deney-gunlugu.md / software_manifest varyant tablosu",
+   "kaynak_basamak": 4,
+   "fark": 4.84e-05,
+   "olculen_kaynak_basamagina": 0.7875,
+   "seedler": [
+    0.793774,
+    0.782101,
+    0.801556,
+    0.77821,
+    0.782101
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.78756,
+   "s0": 0.793774
+  },
+  {
+   "kontrol": "test baseline@1 pass1_ort (karar §2)",
+   "olculen": 0.8243904,
+   "beklenen": "0.8244",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 9.6e-06,
+   "olculen_kaynak_basamagina": 0.8244,
+   "seedler": [
+    0.823171,
+    0.823171,
+    0.817073,
+    0.823171,
+    0.835366
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.82442,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test H03@1 pass1_ort (karar §2)",
+   "olculen": 0.8390244,
+   "beklenen": "0.8390",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 2.44e-05,
+   "olculen_kaynak_basamagina": 0.839,
+   "seedler": [
+    0.823171,
+    0.835366,
+    0.835366,
+    0.841463,
+    0.859756
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83906,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test H04@1 pass1_ort (karar §2)",
+   "olculen": 0.8414632,
+   "beklenen": "0.8415",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 3.68e-05,
+   "olculen_kaynak_basamagina": 0.8415,
+   "seedler": [
+    0.835366,
+    0.841463,
+    0.829268,
+    0.841463,
+    0.859756
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.8415,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test H03@5 pass1_ort (karar §2)",
+   "olculen": 0.8621952,
+   "beklenen": "0.8622",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 4.8e-06,
+   "olculen_kaynak_basamagina": 0.8622,
+   "seedler": [
+    0.847561,
+    0.865854,
+    0.865854,
+    0.859756,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.86224,
+   "s0": 0.847561
+  },
+  {
+   "kontrol": "test H04@5 pass1_ort (karar §2)",
+   "olculen": 0.8719514,
+   "beklenen": "0.8720",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 4.86e-05,
+   "olculen_kaynak_basamagina": 0.872,
+   "seedler": [
+    0.865854,
+    0.878049,
+    0.853659,
+    0.865854,
+    0.896341
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.87196,
+   "s0": 0.865854
+  },
+  {
+   "kontrol": "test R6@6 pass1_ort (karar §2)",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.841463,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.841463
+  },
+  {
+   "kontrol": "test T08@6 pass1_ort (karar §2)",
+   "olculen": 0.8487804,
+   "beklenen": "0.8488",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 1.96e-05,
+   "olculen_kaynak_basamagina": 0.8488,
+   "seedler": [
+    0.835366,
+    0.847561,
+    0.847561,
+    0.841463,
+    0.871951
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.84882,
+   "s0": 0.835366
+  },
+  {
+   "kontrol": "test T08@2 pass1_ort (karar §2)",
+   "olculen": 0.8317074,
+   "beklenen": "0.8317",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 7.4e-06,
+   "olculen_kaynak_basamagina": 0.8317,
+   "seedler": [
+    0.823171,
+    0.817073,
+    0.841463,
+    0.810976,
+    0.865854
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.83174,
+   "s0": 0.823171
+  },
+  {
+   "kontrol": "test T08@1 pass1_ort (karar §2)",
+   "olculen": 0.812195,
+   "beklenen": "0.8122",
+   "tolerans": 5e-05,
+   "durum": "GECTI",
+   "kaynak": "karar.md §2",
+   "kaynak_basamak": 4,
+   "fark": 5e-06,
+   "olculen_kaynak_basamagina": 0.8122,
+   "seedler": [
+    0.804878,
+    0.804878,
+    0.817073,
+    0.792683,
+    0.841463
+   ],
+   "yuvarlanmis_seedlerin_ort": 0.81222,
+   "s0": 0.804878
+  }
+ ]
+}
